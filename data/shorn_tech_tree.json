@@ -2,19 +2,19 @@
  "meta": {
   "version": "0.1",
   "date": "2026-11-20",
-  "updated": "2026-11-27",
-  "n_cases": 499,
+  "updated": "2026-11-28",
+  "n_cases": 505,
   "n_own": 441,
-  "n_lost": 397,
-  "n_fields": 2,
-  "n_desk": 58,
+  "n_lost": 401,
+  "n_fields": 3,
+  "n_desk": 64,
   "n_unchecked": 255,
   "n_text_own": 443,
-  "n_text_rewritten": 32,
-  "n_text_ai": 24,
+  "n_text_rewritten": 33,
+  "n_text_ai": 29,
   "n_found_agents": 6,
-  "n_milaero": 299,
-  "edition": "2026-11-27T20:04Z"
+  "n_milaero": 302,
+  "edition": "2026-11-28T20:48Z"
  },
  "tiers": [
   {
@@ -635,7 +635,7 @@
   {
    "cat": "withered",
    "name": "Withered branches",
-   "total": 85,
+   "total": 86,
    "cells": [
     {
      "g": "milair",
@@ -730,10 +730,10 @@
     },
     {
      "g": "build",
-     "n": 4,
+     "n": 5,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 10
+     "d": 11
     },
     {
      "g": "industry",
@@ -1247,7 +1247,7 @@
   {
    "cat": "falsedawn",
    "name": "False first dawns",
-   "total": 29,
+   "total": 30,
    "cells": [
     {
      "g": "milair",
@@ -1300,10 +1300,10 @@
     },
     {
      "g": "civair",
-     "n": 2,
+     "n": 3,
      "full": "Civil aircraft",
      "first": true,
-     "d": 9
+     "d": 10
     },
     {
      "g": "civspace",
@@ -1706,7 +1706,7 @@
   {
    "cat": "abandoned",
    "name": "Abandoned development",
-   "total": 74,
+   "total": 76,
    "cells": [
     {
      "g": "milair",
@@ -1766,10 +1766,10 @@
     },
     {
      "g": "civspace",
-     "n": 15,
+     "n": 16,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 15
+     "d": 16
     },
     {
      "g": "land",
@@ -1829,10 +1829,10 @@
     },
     {
      "g": "enviro",
-     "n": 2,
+     "n": 3,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 9
+     "d": 10
     },
     {
      "g": "social",
@@ -2165,7 +2165,7 @@
   {
    "cat": "performative",
    "name": "Performative proposals",
-   "total": 20,
+   "total": 21,
    "cells": [
     {
      "g": "milair",
@@ -2190,10 +2190,10 @@
     },
     {
      "g": "naval",
-     "n": 1,
+     "n": 2,
      "full": "Naval (military)",
      "first": false,
-     "d": 8
+     "d": 9
     },
     {
      "g": "biochem",
@@ -2318,7 +2318,7 @@
   {
    "cat": "darkmatter",
    "name": "Depressed innovation fields",
-   "total": 2,
+   "total": 3,
    "cells": [
     {
      "g": "milair",
@@ -2413,10 +2413,10 @@
     },
     {
      "g": "build",
-     "n": 0,
+     "n": 1,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 0
+     "d": 8
     },
     {
      "g": "industry",
@@ -2788,7 +2788,7 @@
    "name": "Withered branches",
    "definition": "Technologies that saw only (very) limited societal adoption or deployment before being (almost or entirely) phased out, without being replaced by a successor technology that obviously outperforms them.",
    "def_line": 871,
-   "count": 85,
+   "count": 86,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -2919,7 +2919,8 @@
       "STT-0445",
       "STT-0446",
       "STT-0447",
-      "STT-0448"
+      "STT-0448",
+      "STT-0501"
      ]
     },
     {
@@ -3153,7 +3154,7 @@
    "name": "False first dawns",
    "definition": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "def_line": 1155,
-   "count": 29,
+   "count": 30,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3167,7 +3168,8 @@
      "name": "Civil aircraft",
      "ids": [
       "STT-0312",
-      "STT-0311"
+      "STT-0311",
+      "STT-0502"
      ]
     },
     {
@@ -3594,7 +3596,7 @@
    "name": "Abandoned development",
    "definition": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "def_line": 248,
-   "count": 74,
+   "count": 76,
    "domains": [
     {
      "name": "Civil aircraft",
@@ -3638,7 +3640,8 @@
       "STT-0096",
       "STT-0097",
       "STT-0098",
-      "STT-0099"
+      "STT-0099",
+      "STT-0503"
      ]
     },
     {
@@ -3746,7 +3749,8 @@
     {
      "name": "Fundamental science",
      "ids": [
-      "STT-0141"
+      "STT-0141",
+      "STT-0504"
      ]
     },
     {
@@ -3954,7 +3958,7 @@
    "name": "Performative proposals",
    "definition": "Technological ideas that were (likely) not presented seriously, but rather for their PR value. Such proposals are meant more to signal something about their originators, or express a vision, or shape the culture or public perceptions of other technologies (or technology generally), rather than actually being intended for development.",
    "def_line": 111,
-   "count": 20,
+   "count": 21,
    "domains": [
     {
      "name": "Civil aircraft",
@@ -3982,7 +3986,8 @@
     {
      "name": "Naval (military)",
      "ids": [
-      "STT-0009"
+      "STT-0009",
+      "STT-0505"
      ]
     },
     {
@@ -4020,8 +4025,14 @@
    "name": "Depressed innovation fields",
    "definition": "The ‘dark matter’ of lost innovation: fields where something depressed the innovation rate for broad classes of inventions, though it is hard to point at specific artifacts or projects that we were consequently denied.",
    "def_line": 1297,
-   "count": 2,
+   "count": 3,
    "domains": [
+    {
+     "name": "Construction, architecture & infrastructure",
+     "ids": [
+      "STT-0506"
+     ]
+    },
     {
      "name": "Cross-cutting",
      "ids": [
@@ -4079,7 +4090,7 @@
     {
      "key": "withered",
      "name": "Withered branches",
-     "count": 85
+     "count": 86
     },
     {
      "key": "inferior",
@@ -4099,7 +4110,7 @@
     {
      "key": "falsedawn",
      "name": "False first dawns",
-     "count": 29
+     "count": 30
     }
    ]
   },
@@ -4120,7 +4131,7 @@
     {
      "key": "abandoned",
      "name": "Abandoned development",
-     "count": 74
+     "count": 76
     },
     {
      "key": "deadends",
@@ -4141,7 +4152,7 @@
     {
      "key": "performative",
      "name": "Performative proposals",
-     "count": 20
+     "count": 21
     }
    ]
   },
@@ -4152,7 +4163,7 @@
     {
      "key": "darkmatter",
      "name": "Depressed innovation fields",
-     "count": 2
+     "count": 3
     }
    ]
   }
@@ -5206,7 +5217,7 @@
    "group": "nuclear",
    "title": "Offensive neutron bombs",
    "label": "",
-   "qualifier": "debatable",
+   "qualifier": "arguably",
    "desc_html": "No country today is known to deploy neutron bombs for offensive purposes; but Russia deploys some on ballistic missile defence interceptors. Furthermore, in practice thermonuclear dial-a-yield warheads that offer 10 kiloton or lower as an option functionally can be used as neutron bombs in use if not in name. <a href=\"https://en.wikipedia.org/wiki/Neutron_bomb#:~:text=Testing%20of%20the%20W66%20was,part%20of%20the%20Safeguard%20Program.\">Wikipedia</a>",
    "subs_html": "",
    "notes_html": "",
@@ -5216,7 +5227,7 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-27",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-28T20:48Z"
   },
   "STT-0410": {
    "id": "STT-0410",
@@ -5490,7 +5501,7 @@
    "desc_html": "Steam river tugs hauling themselves and barge strings along a steel chain laid on the riverbed, suited to shallow, fast-flowing rivers. Prototyped in M. Dietz's La Ville de Sens (c.1850), they spread across Europe until more powerful paddle steamers and canalisation displaced them.",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Chain_boat\" title=\"Chain-hauled steam river tugs\">Wikipedia</a>",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Chain_boat\" title=\"Chain-hauled steam river tugs (touage)\">Wikipedia</a>",
    "sel": "Matthijs (link collection)",
    "text_by": "AI draft, approved by Matthijs",
    "by_line": "Selected by me; description drafted with AI, approved by me",
@@ -6017,6 +6028,26 @@
    "reviewed": "",
    "added_at": "",
    "changed_at": ""
+  },
+  "STT-0501": {
+   "id": "STT-0501",
+   "kind": "candidate",
+   "cat": "withered",
+   "dom": "Construction, architecture & infrastructure",
+   "group": "build",
+   "title": "On-site automated robotic skyscraper construction factories",
+   "label": "Shimizu SMART, Taisei T-Up, Obayashi ABCS/Big Canopy, Kajima AMURAD, Akatuki-21 (mid-1980s–early 2000s)",
+   "qualifier": "",
+   "desc_html": "Climbing, covered on-site factories with automated hoists, gantries and robotic welders assembling prefabricated components floor by floor. Japan's large contractors (Shimizu SMART, Taisei T-Up, Kajima AMURAD) built them from the mid-1980s; used on at least 60 buildings, dropped over high setup costs and long paybacks.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.construction-physics.com/p/japans-skyscraper-factories\" title=\"On-site automated robotic skyscraper construction factories\">Construction Physics</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-11-27",
+   "added_at": "2026-11-28T20:48Z",
+   "changed_at": "2026-11-28T20:48Z"
   },
   "STT-0449": {
    "id": "STT-0449",
@@ -7290,11 +7321,11 @@
    "desc_html": "In 1986 US officials placed them under the 1976 Toxic Substances Control Act. Of more than 240 applications filed between 1987 and 2018, only a few were approved for wide use, partly because EPA never published its data requirements.",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://worksinprogress.co/issue/all-the-microbes-you-cant-have/\" title=\"Engineered microorganisms for open environmental use\">Works in Progress</a>",
+   "sources_html": "<a href=\"https://worksinprogress.co/issue/all-the-microbes-you-cant-have/\" title=\"Environmental release of genetically engineered microbes in the US\">Works in Progress</a>",
    "sel": "Matthijs (link collection)",
    "text_by": "Matthijs, from an AI draft",
    "by_line": "Selected by me; description by me, from an AI draft",
-   "reviewed": "",
+   "reviewed": "2026-11-27",
    "added_at": "",
    "changed_at": "2026-11-27T15:53Z"
   },
@@ -7397,6 +7428,26 @@
    "reviewed": "2026-11-17",
    "added_at": "",
    "changed_at": "2026-11-27T15:53Z"
+  },
+  "STT-0502": {
+   "id": "STT-0502",
+   "kind": "candidate",
+   "cat": "falsedawn",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Carbon-fibre composite jet engine fan blades",
+   "label": "Rolls-Royce Hyfil blades for the RB-211 (c. 1970); later GE36 and GE90 (1990s)",
+   "qualifier": "",
+   "desc_html": "Carbon-fibre composite (Hyfil) fan and compressor blades, developed by Rolls-Royce from Royal Aircraft Establishment processes for the RB-211 turbofan. The blades proved vulnerable to birdstrike, and engine difficulties nearly bankrupted the company, which turned to hollow titanium blades. General Electric later commercialised composite fan blades on the GE90.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://jordanwtaylor2.substack.com/p/how-carbon-fibre-conquered-the-world\" title=\"Carbon-fibre composite jet engine fan blades\">Incautious Optimism</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-11-27",
+   "added_at": "2026-11-28T20:48Z",
+   "changed_at": "2026-11-28T20:48Z"
   },
   "STT-0314": {
    "id": "STT-0314",
@@ -7634,7 +7685,7 @@
    "sel": "Matthijs",
    "text_by": "Matthijs, from an AI draft",
    "by_line": "Selected by me; description by me, from an AI draft",
-   "reviewed": "2026-11-08",
+   "reviewed": "2026-11-28",
    "added_at": "",
    "changed_at": "2026-11-27T20:04Z"
   },
@@ -8685,7 +8736,7 @@
    "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
    "group": "nuclear",
    "title": "Air-launched anti-satellite missiles",
-   "label": "ASM-135 ASAT, launched by F-15",
+   "label": "ASM-135 ASAT launched by F-15",
    "qualifier": "",
    "desc_html": "Air-launched anti-satellite missile carried by USAF F-15s; destroyed the Solwind P78-1 satellite in a September 1985 test. Congress banned tests against space targets in December 1985, and the Reagan Administration cancelled the programme in 1988 over technical problems, testing delays and cost growth.",
    "subs_html": "",
@@ -8694,9 +8745,9 @@
    "sel": "Matthijs",
    "text_by": "AI draft, approved by Matthijs",
    "by_line": "Selected by me; description drafted with AI, approved by me",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-11-28",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-28T20:48Z"
   },
   "STT-0254": {
    "id": "STT-0254",
@@ -9710,7 +9761,7 @@
    "desc_html": "Guelph researchers made the first Enviropig in 1999, a transgenic pig engineered to produce less-polluting waste; the project cost over $5 million. In 2012 its main industry sponsor quit funding and the university said the herd might be euthanised (<a href=\"https://doi.org/10.1038/90788\">doi.org, 2001</a>).",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://www.theglobeandmail.com/news/national/university-of-guelph-left-foraging-for-enviropig-funding/article4097328/\" title=\"Transgenic pig\">The Globe and Mail</a>, <a href=\"https://doi.org/10.1038/90788\" title=\"doi.org, 2001\">DOI</a>",
+   "sources_html": "<a href=\"https://www.theglobeandmail.com/news/national/university-of-guelph-left-foraging-for-enviropig-funding/article4097328/\" title=\"Transgenic pig that excretes less phosphorus\">The Globe and Mail</a>, <a href=\"https://doi.org/10.1038/90788\" title=\"doi.org, 2001\">DOI</a>",
    "sel": "Benjamin Brady's agents",
    "text_by": "AI draft by the agents, approved by Matthijs",
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
@@ -11458,6 +11509,26 @@
    "added_at": "",
    "changed_at": ""
   },
+  "STT-0503": {
+   "id": "STT-0503",
+   "kind": "candidate",
+   "cat": "abandoned",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Space station centrifuge module",
+   "label": "2.5 m ISS animal-research centrifuge module (built, never launched)",
+   "qualifier": "",
+   "desc_html": "A 2.5-metre centrifuge for animal experiments, built as a research module for the International Space Station to provide artificial gravity in orbit. Budget cuts at NASA kept it from being launched; the hardware now sits in the parking lot of the Japanese space agency (<a href=\"https://en.wikipedia.org/wiki/Centrifuge_Accommodations_Module\">CAM</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://mceglowski.substack.com/p/artificial-gravity\" title=\"Space station centrifuge module\">mceglowski (Substack)</a>, <a href=\"https://en.wikipedia.org/wiki/Centrifuge_Accommodations_Module\" title=\"CAM\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-11-28",
+   "added_at": "2026-11-28T20:48Z",
+   "changed_at": "2026-11-28T20:48Z"
+  },
   "STT-0100": {
    "id": "STT-0100",
    "kind": "own",
@@ -12250,7 +12321,7 @@
    "desc_html": "A 1990s USDA and Delta &amp; Pine Land system to make second-generation seeds infertile or lose traits, patented in 1998; in 2001 an FAO study found it not yet realised, though several components worked. After protest from farmers, environmental groups and development agencies, <a href=\"https://www.nature.com/articles/nbt1199_1054\">Monsanto pledged in October 1999</a> not to commercialise it. A <a href=\"https://www.cbd.int/decision/cop/?id=7147\">2000 CBD recommendation</a>, reaffirmed in 2006, asks parties to approve neither field tests nor commercial use until scientific assessments are done; <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11105.htm\">Brazil</a> bans its use, sale, registration, patenting and licensing, and <a href=\"https://www.wipo.int/wipolex/en/text/339105\">India</a> bars registering such varieties. Never commercialised, which <a href=\"https://en.wikipedia.org/wiki/Genetic_use_restriction_technology\">Wikipedia</a> ties to the political and scientific controversy.",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://www.fao.org/tempref/docrep/fao/meeting/014/y7661f.pdf\" title=\"Genetic use restriction technology (&#x27;Terminator&#x27; sterile seeds)\">fao.org</a>, <a href=\"https://www.nature.com/articles/nbt1199_1054\" title=\"Monsanto pledged in October 1999\">Nature</a>, <a href=\"https://www.cbd.int/decision/cop/?id=7147\" title=\"2000 CBD recommendation\">cbd.int</a>, <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11105.htm\" title=\"Brazil\">planalto.gov.br</a>, <a href=\"https://www.wipo.int/wipolex/en/text/339105\" title=\"India\">wipo.int</a>, <a href=\"https://en.wikipedia.org/wiki/Genetic_use_restriction_technology\" title=\"Wikipedia\">Wikipedia</a>",
+   "sources_html": "<a href=\"https://www.fao.org/tempref/docrep/fao/meeting/014/y7661f.pdf\" title=\"Genetic use restriction technology (&#x27;Terminator&#x27; sterile-seed system)\">fao.org</a>, <a href=\"https://www.nature.com/articles/nbt1199_1054\" title=\"Monsanto pledged in October 1999\">Nature</a>, <a href=\"https://www.cbd.int/decision/cop/?id=7147\" title=\"2000 CBD recommendation\">cbd.int</a>, <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11105.htm\" title=\"Brazil\">planalto.gov.br</a>, <a href=\"https://www.wipo.int/wipolex/en/text/339105\" title=\"India\">wipo.int</a>, <a href=\"https://en.wikipedia.org/wiki/Genetic_use_restriction_technology\" title=\"Wikipedia\">Wikipedia</a>",
    "sel": "Benjamin Brady's agents",
    "text_by": "AI draft by the agents, approved by Matthijs",
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
@@ -12317,6 +12388,26 @@
    "reviewed": "",
    "added_at": "",
    "changed_at": ""
+  },
+  "STT-0504": {
+   "id": "STT-0504",
+   "kind": "candidate",
+   "cat": "abandoned",
+   "dom": "Fundamental science",
+   "group": "enviro",
+   "title": "Ocean-floor drilling through the Earth's crust to the Moho discontinuity (mantle)",
+   "label": "Project Mohole, early 1960s to 1966 (Phase 1 test drilling off Guadalupe Island, March-April 1961)",
+   "qualifier": "",
+   "desc_html": "Early-1960s US attempt to drill through the Earth's crust to the Moho. A 1961 test drilled five holes, the deepest 183 m below the sea floor. The House defunded the project in 1966; second-phase drilling never took place (<a href=\"https://www.nationalacademies.org/cdn/materials/9fb9120b-1097-490d-b87f-51c67e7fa0aa\">nationalacademies.org, 1999</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Project_Mohole\" title=\"Ocean-floor drilling through the Earth&#x27;s crust to the Moho discontinuity (mantle)\">Wikipedia</a>, <a href=\"https://www.nationalacademies.org/cdn/materials/9fb9120b-1097-490d-b87f-51c67e7fa0aa\" title=\"nationalacademies.org, 1999\">nationalacademies.org</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-11-27",
+   "added_at": "2026-11-28T20:48Z",
+   "changed_at": "2026-11-28T20:48Z"
   },
   "STT-0142": {
    "id": "STT-0142",
@@ -13878,6 +13969,26 @@
    "added_at": "",
    "changed_at": "2026-11-27T20:04Z"
   },
+  "STT-0505": {
+   "id": "STT-0505",
+   "kind": "desk",
+   "cat": "performative",
+   "dom": "Naval (military)",
+   "group": "naval",
+   "title": "Stealth Trimaran Aircraft Carrier (STAC)",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "AvPro's conceptual design for a 40,000-ton stealth trimaran aircraft carrier, claimed to outperform all current carriers in speed, stability, safety and survivability, with the radar cross-section of a small ship; never built (<a href=\"http://web.archive.org/web/20020202203140/http://www.avpro.co.uk/Projects.html\">AVPRO 2002</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.secretprojects.co.uk/threads/stealth-trimaran-aircraft-carrier-stac.6441/\" title=\"Stealth Trimaran Aircraft Carrier (STAC)\">Secret Projects Forum</a>, <a href=\"http://web.archive.org/web/20020202203140/http://www.avpro.co.uk/Projects.html\" title=\"AVPRO 2002\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs, from an AI draft",
+   "by_line": "Selected by me; description by me, from an AI draft",
+   "reviewed": "2026-11-27",
+   "added_at": "2026-11-28T20:48Z",
+   "changed_at": "2026-11-28T20:48Z"
+  },
   "STT-0010": {
    "id": "STT-0010",
    "kind": "own",
@@ -14097,6 +14208,26 @@
    "reviewed": "",
    "added_at": "",
    "changed_at": ""
+  },
+  "STT-0506": {
+   "id": "STT-0506",
+   "kind": "candidate",
+   "cat": "darkmatter",
+   "dom": "Construction, architecture & infrastructure",
+   "group": "build",
+   "title": "Taller urban buildings suppressed by legal height limits",
+   "label": "Building height restrictions: Roman edicts; Chicago 1893 limit; New York 1916 zoning; Glaeser et al. 2005",
+   "qualifier": "arguably",
+   "desc_html": "Building taller towers, made feasible by steel skeletons and elevators from the 1880s, has been constrained by legal limits, from New York's 1916 zoning and Chicago's 1893 height limit onward. Glaeser et al. (2005) found Manhattan rents about twice the marginal cost of a floor.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.worksinprogress.news/p/why-skyscrapers-are-so-short\" title=\"Taller urban buildings suppressed by legal height limits\">worksinprogress.news</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-11-28",
+   "added_at": "2026-11-28T20:48Z",
+   "changed_at": "2026-11-28T20:48Z"
   },
   "STT-0472": {
    "id": "STT-0472",
