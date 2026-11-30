@@ -5,7 +5,7 @@ This page contains a long list of technologies; reading from the top may be a bi
 
 Cases are not presented strongly chronologically, but they are categorized along 'type of abandonment (high water mark)', and, for each, the type or domain of technology.
 
-**Marks in the list.** A blue dot before a case's name means it was added since your last visit; a blue ring, that it was revised since then (on a first visit, both cover the last 14 days). Your browser keeps the date of your last visit itself; nothing is sent anywhere. A tick and 'Reviewed by me' in an entry's bottom line mean I have gone through that entry myself and approved, rewritten or kept it; entries without the tick still await that pass.
+**Marks in the list.** A blue dot before a case's name means it was added since your last visit; a blue ring, that it was revised since then (on a first visit, both cover the last 14 days). Your browser keeps the date of your last visit itself; nothing is sent anywhere. A tick and 'Reviewed by me' in an entry's bottom line mean I have gone through that entry myself and approved, rewritten or kept it; entries without the tick still await that pass. The introduction and the line above the list count what was added, revised or newly reviewed since your last visit; 'Show these' lists only those.
 
 **Things to keep in mind when reading this list.** I recommend you try and read this list imagining that you don't already know the eventual outcome:
 

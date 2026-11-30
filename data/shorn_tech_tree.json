@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.1",
   "date": "2026-11-20",
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "n_cases": 505,
   "n_own": 441,
   "n_lost": 401,
@@ -14,7 +14,10 @@
   "n_text_ai": 29,
   "n_found_agents": 6,
   "n_milaero": 302,
-  "edition": "2026-11-28T20:48Z"
+  "n_reserve": 346,
+  "n_list": 851,
+  "n_candidates": 556,
+  "edition": "2026-11-30T09:58Z"
  },
  "tiers": [
   {
@@ -4187,7 +4190,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0476": {
    "id": "STT-0476",
@@ -4207,7 +4211,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0477": {
    "id": "STT-0477",
@@ -4227,7 +4232,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0478": {
    "id": "STT-0478",
@@ -4247,7 +4253,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0479": {
    "id": "STT-0479",
@@ -4267,7 +4274,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0480": {
    "id": "STT-0480",
@@ -4287,7 +4295,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0481": {
    "id": "STT-0481",
@@ -4307,7 +4316,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0483": {
    "id": "STT-0483",
@@ -4327,7 +4337,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0484": {
    "id": "STT-0484",
@@ -4347,7 +4358,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0485": {
    "id": "STT-0485",
@@ -4367,7 +4379,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0486": {
    "id": "STT-0486",
@@ -4387,7 +4400,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0487": {
    "id": "STT-0487",
@@ -4407,7 +4421,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0488": {
    "id": "STT-0488",
@@ -4427,7 +4442,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0489": {
    "id": "STT-0489",
@@ -4447,7 +4463,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0490": {
    "id": "STT-0490",
@@ -4467,7 +4484,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0491": {
    "id": "STT-0491",
@@ -4487,7 +4505,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0492": {
    "id": "STT-0492",
@@ -4507,7 +4526,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0493": {
    "id": "STT-0493",
@@ -4527,7 +4547,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0248": {
    "id": "STT-0248",
@@ -4547,7 +4568,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-27",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-27T20:04Z",
+   "reviewed_at": "2026-11-27T15:53Z"
   },
   "STT-0465": {
    "id": "STT-0465",
@@ -4567,7 +4589,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0466": {
    "id": "STT-0466",
@@ -4587,7 +4610,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0467": {
    "id": "STT-0467",
@@ -4607,7 +4631,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0468": {
    "id": "STT-0468",
@@ -4627,7 +4652,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0469": {
    "id": "STT-0469",
@@ -4647,7 +4673,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0470": {
    "id": "STT-0470",
@@ -4667,7 +4694,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0471": {
    "id": "STT-0471",
@@ -4687,7 +4715,8 @@
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
    "reviewed": "2026-11-13",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0383": {
    "id": "STT-0383",
@@ -4707,7 +4736,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0384": {
    "id": "STT-0384",
@@ -4727,7 +4757,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0385": {
    "id": "STT-0385",
@@ -4747,7 +4778,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0386": {
    "id": "STT-0386",
@@ -4767,7 +4799,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0387": {
    "id": "STT-0387",
@@ -4787,7 +4820,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0388": {
    "id": "STT-0388",
@@ -4807,7 +4841,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0389": {
    "id": "STT-0389",
@@ -4827,7 +4862,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0390": {
    "id": "STT-0390",
@@ -4847,7 +4883,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0391": {
    "id": "STT-0391",
@@ -4867,7 +4904,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0392": {
    "id": "STT-0392",
@@ -4887,7 +4925,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0393": {
    "id": "STT-0393",
@@ -4907,7 +4946,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0394": {
    "id": "STT-0394",
@@ -4927,7 +4967,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0395": {
    "id": "STT-0395",
@@ -4947,7 +4988,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0396": {
    "id": "STT-0396",
@@ -4967,7 +5009,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0397": {
    "id": "STT-0397",
@@ -4987,7 +5030,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0398": {
    "id": "STT-0398",
@@ -5007,7 +5051,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0399": {
    "id": "STT-0399",
@@ -5027,7 +5072,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0400": {
    "id": "STT-0400",
@@ -5047,7 +5093,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0401": {
    "id": "STT-0401",
@@ -5067,7 +5114,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0402": {
    "id": "STT-0402",
@@ -5087,7 +5135,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0403": {
    "id": "STT-0403",
@@ -5107,7 +5156,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0404": {
    "id": "STT-0404",
@@ -5127,7 +5177,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0405": {
    "id": "STT-0405",
@@ -5147,7 +5198,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0406": {
    "id": "STT-0406",
@@ -5167,7 +5219,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0407": {
    "id": "STT-0407",
@@ -5187,7 +5240,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0408": {
    "id": "STT-0408",
@@ -5207,7 +5261,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0409": {
    "id": "STT-0409",
@@ -5227,7 +5282,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-27",
    "added_at": "",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": "2026-11-27T15:53Z"
   },
   "STT-0410": {
    "id": "STT-0410",
@@ -5247,7 +5303,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0411": {
    "id": "STT-0411",
@@ -5267,7 +5324,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0412": {
    "id": "STT-0412",
@@ -5287,7 +5345,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0413": {
    "id": "STT-0413",
@@ -5307,7 +5366,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0414": {
    "id": "STT-0414",
@@ -5327,7 +5387,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0415": {
    "id": "STT-0415",
@@ -5347,7 +5408,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0416": {
    "id": "STT-0416",
@@ -5367,7 +5429,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0417": {
    "id": "STT-0417",
@@ -5387,7 +5450,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0418": {
    "id": "STT-0418",
@@ -5407,7 +5471,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0419": {
    "id": "STT-0419",
@@ -5427,7 +5492,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0420": {
    "id": "STT-0420",
@@ -5447,7 +5513,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0421": {
    "id": "STT-0421",
@@ -5467,7 +5534,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0422": {
    "id": "STT-0422",
@@ -5487,7 +5555,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0423": {
    "id": "STT-0423",
@@ -5507,7 +5576,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0426": {
    "id": "STT-0426",
@@ -5527,7 +5597,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0427": {
    "id": "STT-0427",
@@ -5547,7 +5618,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0428": {
    "id": "STT-0428",
@@ -5567,7 +5639,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0429": {
    "id": "STT-0429",
@@ -5587,7 +5660,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0430": {
    "id": "STT-0430",
@@ -5607,7 +5681,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0431": {
    "id": "STT-0431",
@@ -5627,7 +5702,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0425": {
    "id": "STT-0425",
@@ -5647,7 +5723,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-14",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0424": {
    "id": "STT-0424",
@@ -5667,7 +5744,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0432": {
    "id": "STT-0432",
@@ -5687,7 +5765,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0433": {
    "id": "STT-0433",
@@ -5707,7 +5786,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0434": {
    "id": "STT-0434",
@@ -5727,7 +5807,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0435": {
    "id": "STT-0435",
@@ -5747,7 +5828,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0436": {
    "id": "STT-0436",
@@ -5767,7 +5849,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0437": {
    "id": "STT-0437",
@@ -5787,7 +5870,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0438": {
    "id": "STT-0438",
@@ -5807,7 +5891,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0439": {
    "id": "STT-0439",
@@ -5827,7 +5912,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0496": {
    "id": "STT-0496",
@@ -5847,7 +5933,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-22",
    "added_at": "2026-11-24T15:01Z",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": "2026-11-22T12:00Z"
   },
   "STT-0440": {
    "id": "STT-0440",
@@ -5867,7 +5954,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0441": {
    "id": "STT-0441",
@@ -5887,7 +5975,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0442": {
    "id": "STT-0442",
@@ -5907,7 +5996,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0443": {
    "id": "STT-0443",
@@ -5927,7 +6017,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0444": {
    "id": "STT-0444",
@@ -5947,7 +6038,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0445": {
    "id": "STT-0445",
@@ -5967,7 +6059,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0446": {
    "id": "STT-0446",
@@ -5987,7 +6080,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0447": {
    "id": "STT-0447",
@@ -6007,7 +6101,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0448": {
    "id": "STT-0448",
@@ -6027,7 +6122,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0501": {
    "id": "STT-0501",
@@ -6047,7 +6143,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-27",
    "added_at": "2026-11-28T20:48Z",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": "2026-11-30T09:58Z"
   },
   "STT-0449": {
    "id": "STT-0449",
@@ -6067,7 +6164,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0450": {
    "id": "STT-0450",
@@ -6087,7 +6185,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0451": {
    "id": "STT-0451",
@@ -6107,7 +6206,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0495": {
    "id": "STT-0495",
@@ -6127,7 +6227,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-19",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0452": {
    "id": "STT-0452",
@@ -6147,7 +6248,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0453": {
    "id": "STT-0453",
@@ -6167,7 +6269,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0454": {
    "id": "STT-0454",
@@ -6187,7 +6290,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0455": {
    "id": "STT-0455",
@@ -6207,7 +6311,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0456": {
    "id": "STT-0456",
@@ -6227,7 +6332,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0457": {
    "id": "STT-0457",
@@ -6247,7 +6353,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0458": {
    "id": "STT-0458",
@@ -6267,7 +6374,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0459": {
    "id": "STT-0459",
@@ -6287,7 +6395,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0460": {
    "id": "STT-0460",
@@ -6307,7 +6416,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0461": {
    "id": "STT-0461",
@@ -6327,7 +6437,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0337": {
    "id": "STT-0337",
@@ -6345,9 +6456,10 @@
    "sel": "Matthijs",
    "text_by": "Matthijs (revised after a source check)",
    "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-11-20",
+   "reviewed": "2026-11-29",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-27T15:53Z",
+   "reviewed_at": ""
   },
   "STT-0463": {
    "id": "STT-0463",
@@ -6367,7 +6479,8 @@
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
    "reviewed": "2026-11-13",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0464": {
    "id": "STT-0464",
@@ -6387,7 +6500,8 @@
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0462": {
    "id": "STT-0462",
@@ -6407,7 +6521,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0474": {
    "id": "STT-0474",
@@ -6427,7 +6542,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0340": {
    "id": "STT-0340",
@@ -6447,7 +6563,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0341": {
    "id": "STT-0341",
@@ -6467,7 +6584,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0342": {
    "id": "STT-0342",
@@ -6487,7 +6605,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0343": {
    "id": "STT-0343",
@@ -6507,7 +6626,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0344": {
    "id": "STT-0344",
@@ -6527,7 +6647,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0345": {
    "id": "STT-0345",
@@ -6547,7 +6668,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0346": {
    "id": "STT-0346",
@@ -6567,7 +6689,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0347": {
    "id": "STT-0347",
@@ -6587,7 +6710,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0348": {
    "id": "STT-0348",
@@ -6607,7 +6731,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0349": {
    "id": "STT-0349",
@@ -6627,7 +6752,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0350": {
    "id": "STT-0350",
@@ -6647,7 +6773,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0351": {
    "id": "STT-0351",
@@ -6667,7 +6794,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0352": {
    "id": "STT-0352",
@@ -6687,7 +6815,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0353": {
    "id": "STT-0353",
@@ -6707,7 +6836,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0354": {
    "id": "STT-0354",
@@ -6727,7 +6857,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0355": {
    "id": "STT-0355",
@@ -6747,7 +6878,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0357": {
    "id": "STT-0357",
@@ -6767,7 +6899,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0358": {
    "id": "STT-0358",
@@ -6787,7 +6920,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0359": {
    "id": "STT-0359",
@@ -6807,7 +6941,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0360": {
    "id": "STT-0360",
@@ -6827,7 +6962,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0356": {
    "id": "STT-0356",
@@ -6847,7 +6983,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-16",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0361": {
    "id": "STT-0361",
@@ -6867,7 +7004,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0362": {
    "id": "STT-0362",
@@ -6887,7 +7025,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0363": {
    "id": "STT-0363",
@@ -6907,7 +7046,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0364": {
    "id": "STT-0364",
@@ -6927,7 +7067,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0365": {
    "id": "STT-0365",
@@ -6947,7 +7088,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0366": {
    "id": "STT-0366",
@@ -6967,7 +7109,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0367": {
    "id": "STT-0367",
@@ -6987,7 +7130,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0368": {
    "id": "STT-0368",
@@ -7007,7 +7151,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0369": {
    "id": "STT-0369",
@@ -7027,7 +7172,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0370": {
    "id": "STT-0370",
@@ -7047,7 +7193,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0371": {
    "id": "STT-0371",
@@ -7067,7 +7214,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0372": {
    "id": "STT-0372",
@@ -7087,7 +7235,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0373": {
    "id": "STT-0373",
@@ -7107,7 +7256,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0374": {
    "id": "STT-0374",
@@ -7127,7 +7277,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0375": {
    "id": "STT-0375",
@@ -7147,7 +7298,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0376": {
    "id": "STT-0376",
@@ -7167,7 +7319,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0377": {
    "id": "STT-0377",
@@ -7187,7 +7340,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0378": {
    "id": "STT-0378",
@@ -7207,7 +7361,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0379": {
    "id": "STT-0379",
@@ -7227,7 +7382,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0380": {
    "id": "STT-0380",
@@ -7247,7 +7403,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0381": {
    "id": "STT-0381",
@@ -7267,7 +7424,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0382": {
    "id": "STT-0382",
@@ -7287,7 +7445,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0338": {
    "id": "STT-0338",
@@ -7307,7 +7466,8 @@
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0339": {
    "id": "STT-0339",
@@ -7327,7 +7487,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-27",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-27T15:53Z",
+   "reviewed_at": "2026-11-30T09:58Z"
   },
   "STT-0309": {
    "id": "STT-0309",
@@ -7347,7 +7508,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0310": {
    "id": "STT-0310",
@@ -7367,7 +7529,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0497": {
    "id": "STT-0497",
@@ -7387,7 +7550,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "",
    "added_at": "2026-11-24T15:01Z",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0312": {
    "id": "STT-0312",
@@ -7407,7 +7571,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0311": {
    "id": "STT-0311",
@@ -7427,7 +7592,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-17",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-27T15:53Z",
+   "reviewed_at": ""
   },
   "STT-0502": {
    "id": "STT-0502",
@@ -7447,7 +7613,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-27",
    "added_at": "2026-11-28T20:48Z",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": "2026-11-30T09:58Z"
   },
   "STT-0314": {
    "id": "STT-0314",
@@ -7467,7 +7634,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0315": {
    "id": "STT-0315",
@@ -7487,7 +7655,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0313": {
    "id": "STT-0313",
@@ -7507,7 +7676,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0317": {
    "id": "STT-0317",
@@ -7527,7 +7697,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0318": {
    "id": "STT-0318",
@@ -7547,7 +7718,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0316": {
    "id": "STT-0316",
@@ -7567,7 +7739,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-17",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0319": {
    "id": "STT-0319",
@@ -7587,7 +7760,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0320": {
    "id": "STT-0320",
@@ -7607,7 +7781,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0321": {
    "id": "STT-0321",
@@ -7627,7 +7802,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0322": {
    "id": "STT-0322",
@@ -7647,7 +7823,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0323": {
    "id": "STT-0323",
@@ -7667,7 +7844,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0324": {
    "id": "STT-0324",
@@ -7687,7 +7865,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-28",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-27T20:04Z",
+   "reviewed_at": ""
   },
   "STT-0325": {
    "id": "STT-0325",
@@ -7707,7 +7886,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0326": {
    "id": "STT-0326",
@@ -7727,7 +7907,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0327": {
    "id": "STT-0327",
@@ -7747,7 +7928,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0328": {
    "id": "STT-0328",
@@ -7767,7 +7949,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0329": {
    "id": "STT-0329",
@@ -7787,7 +7970,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-25",
    "added_at": "",
-   "changed_at": "2026-11-27T09:47Z"
+   "changed_at": "2026-11-27T09:47Z",
+   "reviewed_at": "2026-11-25T12:00Z"
   },
   "STT-0330": {
    "id": "STT-0330",
@@ -7807,7 +7991,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0331": {
    "id": "STT-0331",
@@ -7827,7 +8012,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0332": {
    "id": "STT-0332",
@@ -7847,7 +8033,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0333": {
    "id": "STT-0333",
@@ -7867,7 +8054,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0334": {
    "id": "STT-0334",
@@ -7887,7 +8075,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0335": {
    "id": "STT-0335",
@@ -7907,7 +8096,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0336": {
    "id": "STT-0336",
@@ -7918,16 +8108,17 @@
    "title": "Injection-moulded plastic bicycles",
    "label": "Itera",
    "qualifier": "",
-   "desc_html": "1970s–80s injection-moulded designs such as the Itera failed commercially; though reinforced plastic composites are today used in racing bicycle frames and wheels",
+   "desc_html": "1970s–80s injection-moulded designs such as the Itera failed commercially; though reinforced plastic composites are today used in racing bicycle frames and wheels.",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Plastic_bicycle\" title=\"Injection-moulded plastic bicycles\">Wikipedia</a>, <a href=\"https://journals.sagepub.com/doi/10.1177/030631292022002011\" title=\"&#x27;Itera&#x27;\">SAGE Journals</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs (revised after a source check)",
    "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-11-20",
+   "reviewed": "2026-11-29",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-30T09:58Z",
+   "reviewed_at": ""
   },
   "STT-0211": {
    "id": "STT-0211",
@@ -7947,7 +8138,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0212": {
    "id": "STT-0212",
@@ -7967,7 +8159,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0213": {
    "id": "STT-0213",
@@ -7987,7 +8180,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0214": {
    "id": "STT-0214",
@@ -8007,7 +8201,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0215": {
    "id": "STT-0215",
@@ -8027,7 +8222,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0216": {
    "id": "STT-0216",
@@ -8047,7 +8243,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0217": {
    "id": "STT-0217",
@@ -8067,7 +8264,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0218": {
    "id": "STT-0218",
@@ -8087,7 +8285,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0219": {
    "id": "STT-0219",
@@ -8107,7 +8306,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0220": {
    "id": "STT-0220",
@@ -8127,7 +8327,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0221": {
    "id": "STT-0221",
@@ -8147,7 +8348,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0222": {
    "id": "STT-0222",
@@ -8167,7 +8369,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0223": {
    "id": "STT-0223",
@@ -8187,7 +8390,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0224": {
    "id": "STT-0224",
@@ -8207,7 +8411,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0225": {
    "id": "STT-0225",
@@ -8227,7 +8432,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0226": {
    "id": "STT-0226",
@@ -8247,7 +8453,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0227": {
    "id": "STT-0227",
@@ -8267,7 +8474,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-19",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0228": {
    "id": "STT-0228",
@@ -8287,7 +8495,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0229": {
    "id": "STT-0229",
@@ -8307,7 +8516,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0230": {
    "id": "STT-0230",
@@ -8327,7 +8537,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0231": {
    "id": "STT-0231",
@@ -8347,7 +8558,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0232": {
    "id": "STT-0232",
@@ -8367,7 +8579,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0233": {
    "id": "STT-0233",
@@ -8387,7 +8600,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0234": {
    "id": "STT-0234",
@@ -8407,7 +8621,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0235": {
    "id": "STT-0235",
@@ -8427,7 +8642,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-16",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0236": {
    "id": "STT-0236",
@@ -8436,7 +8652,7 @@
    "dom": "Military aircraft",
    "group": "milair",
    "title": "'Helicopter Plane' hybrid rotorcraft",
-   "label": "Kamov Ka-22",
+   "label": "Kamov Ka-22 & Ka-35",
    "qualifier": "",
    "desc_html": "Experimental Soviet transport aircraft with rotors above the wing tips, combining helicopter take-off with fixed-wing cruise; it set eight world records but was abandoned after two fatal crashes (1962, 1964) linked to control problems, with the Mi-6 helicopter already filling the heavy-helicopter role. See also <a href=\"https://youtube.com/watch?v=3a6sK6DENH8\">video on the Soviet hybrid helicopter-plane lineage</a>",
    "subs_html": "",
@@ -8445,9 +8661,10 @@
    "sel": "Matthijs",
    "text_by": "Matthijs, from an AI draft",
    "by_line": "Selected by me; description by me, from an AI draft",
-   "reviewed": "2026-11-11",
+   "reviewed": "2026-11-29",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-30T09:58Z",
+   "reviewed_at": ""
   },
   "STT-0238": {
    "id": "STT-0238",
@@ -8467,7 +8684,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0239": {
    "id": "STT-0239",
@@ -8487,7 +8705,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0240": {
    "id": "STT-0240",
@@ -8507,7 +8726,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0241": {
    "id": "STT-0241",
@@ -8527,7 +8747,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0242": {
    "id": "STT-0242",
@@ -8547,7 +8768,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0243": {
    "id": "STT-0243",
@@ -8567,7 +8789,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0244": {
    "id": "STT-0244",
@@ -8587,7 +8810,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0245": {
    "id": "STT-0245",
@@ -8607,7 +8831,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0246": {
    "id": "STT-0246",
@@ -8627,7 +8852,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0247": {
    "id": "STT-0247",
@@ -8647,7 +8873,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0237": {
    "id": "STT-0237",
@@ -8667,7 +8894,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-17",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0249": {
    "id": "STT-0249",
@@ -8687,7 +8915,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0250": {
    "id": "STT-0250",
@@ -8707,7 +8936,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0251": {
    "id": "STT-0251",
@@ -8727,7 +8957,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0252": {
    "id": "STT-0252",
@@ -8747,7 +8978,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-28",
    "added_at": "",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": ""
   },
   "STT-0254": {
    "id": "STT-0254",
@@ -8767,7 +8999,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0255": {
    "id": "STT-0255",
@@ -8787,7 +9020,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0256": {
    "id": "STT-0256",
@@ -8807,7 +9041,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0257": {
    "id": "STT-0257",
@@ -8827,7 +9062,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0258": {
    "id": "STT-0258",
@@ -8847,7 +9083,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0259": {
    "id": "STT-0259",
@@ -8867,7 +9104,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0253": {
    "id": "STT-0253",
@@ -8887,7 +9125,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0260": {
    "id": "STT-0260",
@@ -8907,7 +9146,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0261": {
    "id": "STT-0261",
@@ -8927,7 +9167,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0262": {
    "id": "STT-0262",
@@ -8947,7 +9188,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0263": {
    "id": "STT-0263",
@@ -8967,7 +9209,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0264": {
    "id": "STT-0264",
@@ -8987,7 +9230,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0265": {
    "id": "STT-0265",
@@ -9007,7 +9251,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0266": {
    "id": "STT-0266",
@@ -9027,7 +9272,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0267": {
    "id": "STT-0267",
@@ -9047,7 +9293,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0268": {
    "id": "STT-0268",
@@ -9067,7 +9314,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0269": {
    "id": "STT-0269",
@@ -9087,7 +9335,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0270": {
    "id": "STT-0270",
@@ -9107,7 +9356,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0271": {
    "id": "STT-0271",
@@ -9127,7 +9377,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0272": {
    "id": "STT-0272",
@@ -9147,7 +9398,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0273": {
    "id": "STT-0273",
@@ -9167,7 +9419,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0274": {
    "id": "STT-0274",
@@ -9187,7 +9440,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0275": {
    "id": "STT-0275",
@@ -9207,7 +9461,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0276": {
    "id": "STT-0276",
@@ -9227,7 +9482,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0277": {
    "id": "STT-0277",
@@ -9247,7 +9503,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0278": {
    "id": "STT-0278",
@@ -9267,7 +9524,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0279": {
    "id": "STT-0279",
@@ -9287,7 +9545,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0280": {
    "id": "STT-0280",
@@ -9307,7 +9566,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0281": {
    "id": "STT-0281",
@@ -9327,7 +9587,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0282": {
    "id": "STT-0282",
@@ -9347,7 +9608,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0283": {
    "id": "STT-0283",
@@ -9367,7 +9629,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0284": {
    "id": "STT-0284",
@@ -9387,7 +9650,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0285": {
    "id": "STT-0285",
@@ -9407,7 +9671,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0286": {
    "id": "STT-0286",
@@ -9427,7 +9692,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0287": {
    "id": "STT-0287",
@@ -9447,7 +9713,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0288": {
    "id": "STT-0288",
@@ -9467,7 +9734,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0289": {
    "id": "STT-0289",
@@ -9487,7 +9755,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0290": {
    "id": "STT-0290",
@@ -9507,7 +9776,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0291": {
    "id": "STT-0291",
@@ -9527,7 +9797,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0292": {
    "id": "STT-0292",
@@ -9547,7 +9818,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0293": {
    "id": "STT-0293",
@@ -9567,7 +9839,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0294": {
    "id": "STT-0294",
@@ -9587,7 +9860,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0295": {
    "id": "STT-0295",
@@ -9607,7 +9881,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0296": {
    "id": "STT-0296",
@@ -9627,7 +9902,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0297": {
    "id": "STT-0297",
@@ -9647,7 +9923,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0298": {
    "id": "STT-0298",
@@ -9667,7 +9944,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0299": {
    "id": "STT-0299",
@@ -9687,7 +9965,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0300": {
    "id": "STT-0300",
@@ -9707,7 +9986,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0301": {
    "id": "STT-0301",
@@ -9727,7 +10007,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0302": {
    "id": "STT-0302",
@@ -9747,7 +10028,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0303": {
    "id": "STT-0303",
@@ -9767,7 +10049,8 @@
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0304": {
    "id": "STT-0304",
@@ -9787,7 +10070,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0305": {
    "id": "STT-0305",
@@ -9807,7 +10091,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0306": {
    "id": "STT-0306",
@@ -9827,7 +10112,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0307": {
    "id": "STT-0307",
@@ -9847,7 +10133,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0308": {
    "id": "STT-0308",
@@ -9867,7 +10154,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0161": {
    "id": "STT-0161",
@@ -9887,7 +10175,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0162": {
    "id": "STT-0162",
@@ -9907,7 +10196,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0163": {
    "id": "STT-0163",
@@ -9927,7 +10217,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0164": {
    "id": "STT-0164",
@@ -9947,7 +10238,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0165": {
    "id": "STT-0165",
@@ -9967,7 +10259,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0166": {
    "id": "STT-0166",
@@ -9987,7 +10280,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0167": {
    "id": "STT-0167",
@@ -10007,7 +10301,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0168": {
    "id": "STT-0168",
@@ -10027,7 +10322,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0169": {
    "id": "STT-0169",
@@ -10047,7 +10343,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-16",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0170": {
    "id": "STT-0170",
@@ -10067,7 +10364,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0171": {
    "id": "STT-0171",
@@ -10087,7 +10385,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0172": {
    "id": "STT-0172",
@@ -10107,7 +10406,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0173": {
    "id": "STT-0173",
@@ -10127,7 +10427,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0174": {
    "id": "STT-0174",
@@ -10147,7 +10448,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0175": {
    "id": "STT-0175",
@@ -10167,7 +10469,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0176": {
    "id": "STT-0176",
@@ -10187,7 +10490,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0177": {
    "id": "STT-0177",
@@ -10207,7 +10511,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0178": {
    "id": "STT-0178",
@@ -10227,7 +10532,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0179": {
    "id": "STT-0179",
@@ -10247,7 +10553,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0180": {
    "id": "STT-0180",
@@ -10267,7 +10574,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0499": {
    "id": "STT-0499",
@@ -10287,7 +10595,8 @@
    "by_line": "Written by me; split into its own entry",
    "reviewed": "2026-11-27",
    "added_at": "2026-11-27T09:47Z",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-27T15:53Z",
+   "reviewed_at": "2026-11-26T12:00Z"
   },
   "STT-0500": {
    "id": "STT-0500",
@@ -10307,7 +10616,8 @@
    "by_line": "Written by me; split into its own entry",
    "reviewed": "2026-11-26",
    "added_at": "2026-11-27T09:47Z",
-   "changed_at": "2026-11-27T09:47Z"
+   "changed_at": "2026-11-27T09:47Z",
+   "reviewed_at": "2026-11-26T12:00Z"
   },
   "STT-0181": {
    "id": "STT-0181",
@@ -10327,7 +10637,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0182": {
    "id": "STT-0182",
@@ -10347,7 +10658,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0183": {
    "id": "STT-0183",
@@ -10367,7 +10679,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0184": {
    "id": "STT-0184",
@@ -10387,7 +10700,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0185": {
    "id": "STT-0185",
@@ -10407,7 +10721,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0186": {
    "id": "STT-0186",
@@ -10427,7 +10742,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0187": {
    "id": "STT-0187",
@@ -10447,7 +10763,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0188": {
    "id": "STT-0188",
@@ -10467,7 +10784,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0189": {
    "id": "STT-0189",
@@ -10487,7 +10805,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0190": {
    "id": "STT-0190",
@@ -10507,7 +10826,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0191": {
    "id": "STT-0191",
@@ -10527,7 +10847,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0192": {
    "id": "STT-0192",
@@ -10547,7 +10868,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0193": {
    "id": "STT-0193",
@@ -10567,7 +10889,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0194": {
    "id": "STT-0194",
@@ -10587,7 +10910,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0195": {
    "id": "STT-0195",
@@ -10607,7 +10931,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0196": {
    "id": "STT-0196",
@@ -10627,7 +10952,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0197": {
    "id": "STT-0197",
@@ -10647,7 +10973,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0198": {
    "id": "STT-0198",
@@ -10667,7 +10994,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0199": {
    "id": "STT-0199",
@@ -10687,7 +11015,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0200": {
    "id": "STT-0200",
@@ -10707,7 +11036,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0201": {
    "id": "STT-0201",
@@ -10727,7 +11057,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0202": {
    "id": "STT-0202",
@@ -10747,7 +11078,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0203": {
    "id": "STT-0203",
@@ -10767,7 +11099,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0204": {
    "id": "STT-0204",
@@ -10787,7 +11120,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0205": {
    "id": "STT-0205",
@@ -10807,7 +11141,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0206": {
    "id": "STT-0206",
@@ -10827,7 +11162,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0207": {
    "id": "STT-0207",
@@ -10847,7 +11183,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0208": {
    "id": "STT-0208",
@@ -10867,7 +11204,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0209": {
    "id": "STT-0209",
@@ -10887,7 +11225,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0210": {
    "id": "STT-0210",
@@ -10907,7 +11246,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0070": {
    "id": "STT-0070",
@@ -10927,7 +11267,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0071": {
    "id": "STT-0071",
@@ -10947,7 +11288,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0072": {
    "id": "STT-0072",
@@ -10967,7 +11309,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0073": {
    "id": "STT-0073",
@@ -10987,7 +11330,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0074": {
    "id": "STT-0074",
@@ -11007,7 +11351,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0075": {
    "id": "STT-0075",
@@ -11027,7 +11372,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0076": {
    "id": "STT-0076",
@@ -11047,7 +11393,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0077": {
    "id": "STT-0077",
@@ -11067,7 +11414,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0078": {
    "id": "STT-0078",
@@ -11087,7 +11435,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0079": {
    "id": "STT-0079",
@@ -11107,7 +11456,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0080": {
    "id": "STT-0080",
@@ -11127,7 +11477,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0081": {
    "id": "STT-0081",
@@ -11147,7 +11498,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0082": {
    "id": "STT-0082",
@@ -11167,7 +11519,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0083": {
    "id": "STT-0083",
@@ -11187,7 +11540,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0084": {
    "id": "STT-0084",
@@ -11207,7 +11561,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0085": {
    "id": "STT-0085",
@@ -11227,7 +11582,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0086": {
    "id": "STT-0086",
@@ -11247,7 +11603,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-25",
    "added_at": "",
-   "changed_at": "2026-11-27T09:47Z"
+   "changed_at": "2026-11-27T09:47Z",
+   "reviewed_at": "2026-11-25T12:00Z"
   },
   "STT-0087": {
    "id": "STT-0087",
@@ -11267,7 +11624,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0088": {
    "id": "STT-0088",
@@ -11287,7 +11645,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0089": {
    "id": "STT-0089",
@@ -11307,7 +11666,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0090": {
    "id": "STT-0090",
@@ -11327,7 +11687,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0091": {
    "id": "STT-0091",
@@ -11347,7 +11708,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0092": {
    "id": "STT-0092",
@@ -11367,7 +11729,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0093": {
    "id": "STT-0093",
@@ -11387,7 +11750,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0094": {
    "id": "STT-0094",
@@ -11407,7 +11771,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0095": {
    "id": "STT-0095",
@@ -11427,7 +11792,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0096": {
    "id": "STT-0096",
@@ -11447,7 +11813,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0097": {
    "id": "STT-0097",
@@ -11467,7 +11834,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0098": {
    "id": "STT-0098",
@@ -11487,7 +11855,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0099": {
    "id": "STT-0099",
@@ -11507,7 +11876,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0503": {
    "id": "STT-0503",
@@ -11527,7 +11897,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-28",
    "added_at": "2026-11-28T20:48Z",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": "2026-11-30T09:58Z"
   },
   "STT-0100": {
    "id": "STT-0100",
@@ -11547,7 +11918,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-20",
    "added_at": "",
-   "changed_at": "2026-11-22T10:59Z"
+   "changed_at": "2026-11-22T10:59Z",
+   "reviewed_at": ""
   },
   "STT-0101": {
    "id": "STT-0101",
@@ -11567,7 +11939,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0102": {
    "id": "STT-0102",
@@ -11587,7 +11960,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-25",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-27T20:04Z",
+   "reviewed_at": "2026-11-25T12:00Z"
   },
   "STT-0103": {
    "id": "STT-0103",
@@ -11607,7 +11981,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0104": {
    "id": "STT-0104",
@@ -11627,7 +12002,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0105": {
    "id": "STT-0105",
@@ -11647,7 +12023,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0106": {
    "id": "STT-0106",
@@ -11667,7 +12044,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0107": {
    "id": "STT-0107",
@@ -11687,7 +12065,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0108": {
    "id": "STT-0108",
@@ -11707,7 +12086,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0109": {
    "id": "STT-0109",
@@ -11727,7 +12107,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0110": {
    "id": "STT-0110",
@@ -11747,7 +12128,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0111": {
    "id": "STT-0111",
@@ -11767,7 +12149,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-20",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-27T15:53Z",
+   "reviewed_at": ""
   },
   "STT-0112": {
    "id": "STT-0112",
@@ -11787,7 +12170,8 @@
    "by_line": "Selected by me; AI-drafted description, kept with an AI check note",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0113": {
    "id": "STT-0113",
@@ -11807,7 +12191,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0114": {
    "id": "STT-0114",
@@ -11827,7 +12212,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0115": {
    "id": "STT-0115",
@@ -11847,7 +12233,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0116": {
    "id": "STT-0116",
@@ -11867,7 +12254,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0117": {
    "id": "STT-0117",
@@ -11887,7 +12275,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0118": {
    "id": "STT-0118",
@@ -11907,7 +12296,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0119": {
    "id": "STT-0119",
@@ -11927,7 +12317,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0120": {
    "id": "STT-0120",
@@ -11947,7 +12338,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0121": {
    "id": "STT-0121",
@@ -11967,7 +12359,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0122": {
    "id": "STT-0122",
@@ -11987,7 +12380,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0123": {
    "id": "STT-0123",
@@ -12007,7 +12401,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0124": {
    "id": "STT-0124",
@@ -12027,7 +12422,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0125": {
    "id": "STT-0125",
@@ -12047,7 +12443,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0126": {
    "id": "STT-0126",
@@ -12067,7 +12464,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0127": {
    "id": "STT-0127",
@@ -12087,7 +12485,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0128": {
    "id": "STT-0128",
@@ -12107,7 +12506,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0129": {
    "id": "STT-0129",
@@ -12127,7 +12527,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0130": {
    "id": "STT-0130",
@@ -12147,7 +12548,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0131": {
    "id": "STT-0131",
@@ -12167,7 +12569,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0132": {
    "id": "STT-0132",
@@ -12187,7 +12590,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0133": {
    "id": "STT-0133",
@@ -12207,7 +12611,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0134": {
    "id": "STT-0134",
@@ -12227,7 +12632,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0135": {
    "id": "STT-0135",
@@ -12247,7 +12653,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0136": {
    "id": "STT-0136",
@@ -12267,7 +12674,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0137": {
    "id": "STT-0137",
@@ -12287,7 +12695,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0138": {
    "id": "STT-0138",
@@ -12307,7 +12716,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0498": {
    "id": "STT-0498",
@@ -12327,7 +12737,8 @@
    "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
    "reviewed": "2026-11-22",
    "added_at": "2026-11-24T15:01Z",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": "2026-11-22T12:00Z"
   },
   "STT-0139": {
    "id": "STT-0139",
@@ -12347,7 +12758,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-08",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0140": {
    "id": "STT-0140",
@@ -12367,7 +12779,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0141": {
    "id": "STT-0141",
@@ -12387,7 +12800,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0504": {
    "id": "STT-0504",
@@ -12407,7 +12821,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-27",
    "added_at": "2026-11-28T20:48Z",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": "2026-11-30T09:58Z"
   },
   "STT-0142": {
    "id": "STT-0142",
@@ -12427,7 +12842,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0143": {
    "id": "STT-0143",
@@ -12447,7 +12863,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0144": {
    "id": "STT-0144",
@@ -12467,7 +12884,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0145": {
    "id": "STT-0145",
@@ -12487,7 +12905,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0146": {
    "id": "STT-0146",
@@ -12507,7 +12926,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0147": {
    "id": "STT-0147",
@@ -12527,7 +12947,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0148": {
    "id": "STT-0148",
@@ -12547,7 +12968,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0149": {
    "id": "STT-0149",
@@ -12567,7 +12989,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0150": {
    "id": "STT-0150",
@@ -12587,7 +13010,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0151": {
    "id": "STT-0151",
@@ -12607,7 +13031,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0152": {
    "id": "STT-0152",
@@ -12627,7 +13052,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0153": {
    "id": "STT-0153",
@@ -12647,7 +13073,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0154": {
    "id": "STT-0154",
@@ -12667,7 +13094,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0155": {
    "id": "STT-0155",
@@ -12687,7 +13115,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0156": {
    "id": "STT-0156",
@@ -12707,7 +13136,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0157": {
    "id": "STT-0157",
@@ -12727,7 +13157,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0158": {
    "id": "STT-0158",
@@ -12747,7 +13178,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0159": {
    "id": "STT-0159",
@@ -12767,7 +13199,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0160": {
    "id": "STT-0160",
@@ -12787,7 +13220,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0021": {
    "id": "STT-0021",
@@ -12807,7 +13241,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0022": {
    "id": "STT-0022",
@@ -12827,7 +13262,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0023": {
    "id": "STT-0023",
@@ -12847,7 +13283,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-11",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0024": {
    "id": "STT-0024",
@@ -12867,7 +13304,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0025": {
    "id": "STT-0025",
@@ -12887,7 +13325,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-26",
    "added_at": "",
-   "changed_at": "2026-11-27T09:47Z"
+   "changed_at": "2026-11-27T09:47Z",
+   "reviewed_at": "2026-11-26T12:00Z"
   },
   "STT-0026": {
    "id": "STT-0026",
@@ -12907,7 +13346,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0027": {
    "id": "STT-0027",
@@ -12927,7 +13367,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0028": {
    "id": "STT-0028",
@@ -12947,7 +13388,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0029": {
    "id": "STT-0029",
@@ -12967,7 +13409,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0030": {
    "id": "STT-0030",
@@ -12987,7 +13430,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0031": {
    "id": "STT-0031",
@@ -13007,7 +13451,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-26",
    "added_at": "",
-   "changed_at": "2026-11-27T09:47Z"
+   "changed_at": "2026-11-27T09:47Z",
+   "reviewed_at": "2026-11-26T12:00Z"
   },
   "STT-0032": {
    "id": "STT-0032",
@@ -13027,7 +13472,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0033": {
    "id": "STT-0033",
@@ -13047,7 +13493,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0034": {
    "id": "STT-0034",
@@ -13067,7 +13514,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0035": {
    "id": "STT-0035",
@@ -13087,7 +13535,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0037": {
    "id": "STT-0037",
@@ -13105,9 +13554,10 @@
    "sel": "Matthijs",
    "text_by": "Matthijs, from an AI draft",
    "by_line": "Selected by me; description by me, from an AI draft",
-   "reviewed": "2026-11-17",
+   "reviewed": "2026-11-29",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-27T20:04Z",
+   "reviewed_at": ""
   },
   "STT-0036": {
    "id": "STT-0036",
@@ -13127,7 +13577,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0038": {
    "id": "STT-0038",
@@ -13147,7 +13598,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-11",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0039": {
    "id": "STT-0039",
@@ -13167,7 +13619,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0040": {
    "id": "STT-0040",
@@ -13187,7 +13640,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0041": {
    "id": "STT-0041",
@@ -13207,7 +13661,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0042": {
    "id": "STT-0042",
@@ -13227,7 +13682,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-27",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-27T20:04Z",
+   "reviewed_at": "2026-11-27T15:53Z"
   },
   "STT-0043": {
    "id": "STT-0043",
@@ -13247,7 +13703,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0044": {
    "id": "STT-0044",
@@ -13267,7 +13724,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0494": {
    "id": "STT-0494",
@@ -13287,7 +13745,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-19",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0045": {
    "id": "STT-0045",
@@ -13307,7 +13766,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-20",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0046": {
    "id": "STT-0046",
@@ -13318,16 +13778,17 @@
    "title": "Manned combat interceptor & satellite sabotage spacecraft for \"covert space denial\"",
    "label": "",
    "qualifier": "",
-   "desc_html": "A 1964–65 Grumman study, later Navy-funded, of a modified Apollo Lunar Module to inspect and disable enemy satellites with a remote arm; more ambitious proposals included a 1963 <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=548\">manned space fighter</a> concept and a variable-geometry combat spaceplane. Such interceptors were abandoned under SALT 1.",
+   "desc_html": "A 1964–65 Grumman study, later Navy-funded, of a modified Apollo Lunar Module to inspect and disable enemy satellites with a remote arm; more ambitious proposals included a 1963 <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=548\">manned space fighter</a> concept for a variable-geometry combat spaceplane. Such interceptors were abandoned under SALT 1.",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"http://www.astronautix.com/a/apollolmcsd.html\" title=\"manned combat interceptor &amp; satellite sabotage spacecraft\">Astronautix</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=548\" title=\"manned space fighter\">Aerospace Projects Review</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs, from an AI draft",
    "by_line": "Selected by me; description by me, from an AI draft",
-   "reviewed": "2026-11-16",
+   "reviewed": "2026-11-29",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-30T09:58Z",
+   "reviewed_at": ""
   },
   "STT-0047": {
    "id": "STT-0047",
@@ -13347,7 +13808,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0048": {
    "id": "STT-0048",
@@ -13367,7 +13829,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0049": {
    "id": "STT-0049",
@@ -13387,7 +13850,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0050": {
    "id": "STT-0050",
@@ -13407,7 +13871,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0051": {
    "id": "STT-0051",
@@ -13427,7 +13892,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0052": {
    "id": "STT-0052",
@@ -13447,7 +13913,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0053": {
    "id": "STT-0053",
@@ -13467,7 +13934,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0054": {
    "id": "STT-0054",
@@ -13487,7 +13955,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-17",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0055": {
    "id": "STT-0055",
@@ -13507,7 +13976,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0056": {
    "id": "STT-0056",
@@ -13527,7 +13997,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0057": {
    "id": "STT-0057",
@@ -13547,7 +14018,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0058": {
    "id": "STT-0058",
@@ -13567,7 +14039,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0059": {
    "id": "STT-0059",
@@ -13587,7 +14060,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0060": {
    "id": "STT-0060",
@@ -13607,7 +14081,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0061": {
    "id": "STT-0061",
@@ -13627,7 +14102,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0062": {
    "id": "STT-0062",
@@ -13647,7 +14123,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-17",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0063": {
    "id": "STT-0063",
@@ -13667,7 +14144,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-20",
    "added_at": "",
-   "changed_at": "2026-11-24T15:01Z"
+   "changed_at": "2026-11-24T15:01Z",
+   "reviewed_at": ""
   },
   "STT-0064": {
    "id": "STT-0064",
@@ -13687,7 +14165,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0065": {
    "id": "STT-0065",
@@ -13707,7 +14186,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-27",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-27T15:53Z",
+   "reviewed_at": "2026-11-27T15:53Z"
   },
   "STT-0066": {
    "id": "STT-0066",
@@ -13727,7 +14207,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-20",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0067": {
    "id": "STT-0067",
@@ -13747,7 +14228,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0068": {
    "id": "STT-0068",
@@ -13767,7 +14249,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0069": {
    "id": "STT-0069",
@@ -13787,7 +14270,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0001": {
    "id": "STT-0001",
@@ -13807,7 +14291,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0002": {
    "id": "STT-0002",
@@ -13827,7 +14312,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-20",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0003": {
    "id": "STT-0003",
@@ -13847,7 +14333,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0004": {
    "id": "STT-0004",
@@ -13867,7 +14354,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-11-20",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0005": {
    "id": "STT-0005",
@@ -13887,7 +14375,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0006": {
    "id": "STT-0006",
@@ -13907,7 +14396,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-07",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0007": {
    "id": "STT-0007",
@@ -13927,7 +14417,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0008": {
    "id": "STT-0008",
@@ -13947,7 +14438,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-18",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0009": {
    "id": "STT-0009",
@@ -13958,16 +14450,17 @@
    "title": "Trump-class 'battleship'",
    "label": "",
    "qualifier": "arguably",
-   "desc_html": "Proposed nuclear-powered, guided-missile warship armed with nuclear-armed cruise missiles, hypersonic missiles, railguns, and laser cannons, along with a hangar for VTOL aircraft. Widely <a href=\"https://www.laserwars.net/p/trump-laser-battleship-mirage\">considered</a> a <a href=\"https://www.csis.org/analysis/golden-fleets-battleship-will-never-sail\">fledgling vanity project</a> that a future administration will cut before it is ever laid down",
+   "desc_html": "Proposed nuclear-powered, guided-missile warship armed with nuclear-armed cruise missiles, hypersonic missiles, railguns, and laser cannons, along with a hangar for VTOL aircraft. Widely <a href=\"https://www.laserwars.net/p/trump-laser-battleship-mirage\">considered</a> a <a href=\"https://www.csis.org/analysis/golden-fleets-battleship-will-never-sail\">fledgling vanity project</a> that a future administration will cut before it is ever laid down.",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Trump-class_battleship\" title=\"Trump-class &#x27;battleship&#x27;\">Wikipedia</a>, <a href=\"https://www.laserwars.net/p/trump-laser-battleship-mirage\" title=\"considered\">Laser Wars</a>, <a href=\"https://www.csis.org/analysis/golden-fleets-battleship-will-never-sail\" title=\"fledgling vanity project\">CSIS</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs (revised after a source check)",
    "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-11-19",
+   "reviewed": "2026-11-29",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-30T09:58Z",
+   "reviewed_at": ""
   },
   "STT-0505": {
    "id": "STT-0505",
@@ -13987,7 +14480,8 @@
    "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-27",
    "added_at": "2026-11-28T20:48Z",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": "2026-11-30T09:58Z"
   },
   "STT-0010": {
    "id": "STT-0010",
@@ -13996,7 +14490,7 @@
    "dom": "Other weapons & military systems",
    "group": "weapons",
    "title": "Leonardo da Vinci's war machines",
-   "label": "giant crossbow; aerial screw Architronito steam cannon",
+   "label": "e.g. giant crossbow; aerial screw; Architronito steam cannon",
    "qualifier": "",
    "desc_html": "",
    "subs_html": "",
@@ -14005,9 +14499,10 @@
    "sel": "Matthijs",
    "text_by": "Matthijs (revised after a source check)",
    "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-11-20",
+   "reviewed": "2026-11-29",
    "added_at": "",
-   "changed_at": "2026-11-27T20:04Z"
+   "changed_at": "2026-11-30T09:58Z",
+   "reviewed_at": ""
   },
   "STT-0011": {
    "id": "STT-0011",
@@ -14027,7 +14522,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-25",
    "added_at": "",
-   "changed_at": "2026-11-27T09:47Z"
+   "changed_at": "2026-11-27T09:47Z",
+   "reviewed_at": "2026-11-25T12:00Z"
   },
   "STT-0012": {
    "id": "STT-0012",
@@ -14047,7 +14543,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0013": {
    "id": "STT-0013",
@@ -14067,7 +14564,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0014": {
    "id": "STT-0014",
@@ -14087,7 +14585,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0015": {
    "id": "STT-0015",
@@ -14107,7 +14606,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0016": {
    "id": "STT-0016",
@@ -14127,7 +14627,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0017": {
    "id": "STT-0017",
@@ -14147,7 +14648,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0018": {
    "id": "STT-0018",
@@ -14167,7 +14669,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0019": {
    "id": "STT-0019",
@@ -14187,7 +14690,8 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-25",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z"
+   "changed_at": "2026-11-27T15:53Z",
+   "reviewed_at": "2026-11-25T12:00Z"
   },
   "STT-0020": {
    "id": "STT-0020",
@@ -14207,7 +14711,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0506": {
    "id": "STT-0506",
@@ -14227,7 +14732,8 @@
    "by_line": "Selected by me; description drafted with AI, approved by me",
    "reviewed": "2026-11-28",
    "added_at": "2026-11-28T20:48Z",
-   "changed_at": "2026-11-28T20:48Z"
+   "changed_at": "2026-11-28T20:48Z",
+   "reviewed_at": "2026-11-30T09:58Z"
   },
   "STT-0472": {
    "id": "STT-0472",
@@ -14247,7 +14753,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   },
   "STT-0473": {
    "id": "STT-0473",
@@ -14267,7 +14774,8 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": ""
+   "changed_at": "",
+   "reviewed_at": ""
   }
  }
 }

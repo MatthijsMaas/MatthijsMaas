@@ -56,16 +56,20 @@
     if (v.prev) { since = v.prev; sinceVisit = true; }
     else since = new Date(now - 14 * 86400 * 1000).toISOString().slice(0, 16) + 'Z';
   })();
-  var nFresh = 0;
+  var nFresh = 0, nAdded = 0, nRevised = 0, nTicked = 0;
   function day(stamp) { var d = new Date(stamp.slice(0, 10) + 'T12:00:00Z'); return d.getUTCDate() + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getUTCMonth()]; }
   cases.forEach(function (c) {
     var a = c.dataset.added || '', ch = c.dataset.changed || '', dot = c.querySelector('summary .stt-newdot');
     var kind = a && a > since ? 'added' : (ch && ch > since ? 'revised' : '');
-    c._fresh = !!kind;
+    // 'Reviewed by me' first shown since then (30 Nov 2026). A case added in the same period counts as added only.
+    var rv = c.dataset.revat || '', ticked = kind !== 'added' && rv && rv > since;
+    c._fresh = !!kind || !!ticked;
+    if (c._fresh) nFresh++;
+    if (kind === 'added') nAdded++; else if (kind === 'revised') nRevised++;
+    if (ticked) nTicked++;
     if (!dot) return;
     dot.hidden = !kind;
     if (!kind) return;
-    nFresh++;
     dot.classList.toggle('rev', kind === 'revised');
     var lbl = (kind === 'added' ? 'Added ' + day(a) : 'Revised ' + day(ch)) + (sinceVisit ? ', since your last visit' : '');
     dot.setAttribute('aria-label', lbl); dot.title = lbl;
@@ -75,10 +79,30 @@
   if (newline && (nFresh || sinceVisit)) {
     var nt = newline.querySelector('.stt-newtext'), nb = newline.querySelector('.stt-newonly');
     var when = sinceVisit ? 'since your last visit (' + day(since) + ')' : 'in the last 14 days';
-    nt.textContent = nFresh ? nFresh + (nFresh === 1 ? ' case' : ' cases') + ' added or revised ' + when + '.' : 'Nothing added or revised ' + when + '.';
+    nt.textContent = nFresh ? freshPhrase() + ' ' + when + '.' : 'Nothing added, revised or newly reviewed ' + when + '.';
     if (!nFresh) { nb.hidden = true; newline.querySelector('.stt-newdot').hidden = true; }
     newline.hidden = false;
     nb.addEventListener('click', function () { state.fresh = !state.fresh; apply(); });
+  }
+  // "6 cases added, 8 revised and 7 newly reviewed": the parts that are not zero.
+  function freshPhrase() {
+    var parts = [[nAdded, 'added'], [nRevised, 'revised'], [nTicked, 'newly reviewed']].filter(function (x) { return x[0]; })
+      .map(function (x, i) { return x[0] + (i ? '' : (x[0] === 1 ? ' case' : ' cases')) + ' ' + x[1]; });
+    return parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1] : parts.join('');
+  }
+  // The same count in the opening text (30 Nov 2026); its button turns the filter on and goes to the list.
+  var sinceP = document.getElementById('stt-since');
+  if (sinceP && (nFresh || sinceVisit)) {
+    var lead = sinceVisit ? 'Since your last visit (' + day(since) + '): ' : 'In the last 14 days: ';
+    sinceP.querySelector('.stt-sincetext').textContent = lead + (nFresh ? freshPhrase() : 'nothing added, revised or newly reviewed') + '.';
+    var sb = sinceP.querySelector('.stt-sinceshow');
+    if (!nFresh) { sb.hidden = true; sinceP.querySelector('.stt-newdot').hidden = true; }
+    sinceP.hidden = false;
+    sb.addEventListener('click', function () {
+      state.fresh = true; apply();
+      var t = newline || document.getElementById('stt-count');
+      if (t) t.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
   }
   function syncFresh() {
     var nb = newline && newline.querySelector('.stt-newonly');
