@@ -252,7 +252,8 @@ p.stt-dock-zone { font-size: 0.72rem; line-height: 1.2; text-transform: uppercas
 .stt-primer p.stt-since { margin-top: 0.6rem; font-size: 1.05rem; line-height: 1.45; }
 .stt-since .stt-newdot { margin-left: 0; }
 .stt-since .stt-newonly { font-size: inherit; }
-.stt-newonly { font: inherit; font-size: 0.98rem; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
+/* margin-left stands in for the space before the button: the minifier drops a space after the empty text span */
+.stt-newonly { font: inherit; font-size: 0.98rem; color: inherit; background: none; border: 0; padding: 0; margin-left: 0.3em; text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
 .stt-newonly[aria-pressed="true"] { font-style: italic; }
 /* Reviewed by me (27 Nov): a quiet tick in the entry's bottom line */
 .stt-reviewed { white-space: nowrap; }
