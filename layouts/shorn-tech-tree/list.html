@@ -8,7 +8,7 @@
 
 <section class="stt-intro">
 <div class="stt-primer"><p>{{ $primer | safeHTML }}</p>
-<p class="stt-since" id="stt-since" hidden><span class="stt-newdot" aria-hidden="true"></span><span class="stt-sincetext"></span> <button type="button" class="stt-newonly stt-sinceshow">Show these</button></p>
+<p class="stt-since" id="stt-since" hidden><span class="stt-newdot" aria-hidden="true"></span><span class="stt-sincetext"></span><button type="button" class="stt-newonly stt-sinceshow">Show these</button></p>
 {{- with site.GetPage "/shorn-tech-tree/about" }}
 <div class="stt-about">
 {{- range sort (.Resources.ByType "page") "Name" }}
@@ -71,7 +71,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 {{ if .Params.review_overlay }}<button type="button" class="button" id="stt-review" aria-pressed="false">Show review status</button>
 <select id="stt-cause" aria-label="Stated causes of abandonment (review lists)"><option value="">All entries</option><option value="A">List A: stated cause, never checked</option><option value="B">List B: cause not supported by its source</option></select>{{ end }}
 </section>
-<p class="stt-newline" id="stt-newline" hidden><span class="stt-newdot" aria-hidden="true"></span><span class="stt-newtext"></span> <button type="button" class="stt-newonly" aria-pressed="false">Show only these</button></p>
+<p class="stt-newline" id="stt-newline" hidden><span class="stt-newdot" aria-hidden="true"></span><span class="stt-newtext"></span><button type="button" class="stt-newonly" aria-pressed="false">Show only these</button></p>
 <p class="stt-key stt-listkey" id="stt-listkey"><span class="stt-key-lead">Marks in the list:</span> <span class="stt-key-item"><span class="stt-newdot" aria-hidden="true"></span>added <span class="stt-key-when">since your last visit</span></span> <span class="stt-key-item"><span class="stt-newdot rev" aria-hidden="true"></span>revised <span class="stt-key-when">since your last visit</span></span> <span class="stt-key-item"><svg class="stt-tick" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2 6.4 4.8 9.2 10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>reviewed by me</span></p>
 <p class="stt-count" id="stt-count" aria-live="polite">{{ $m.n_cases }} cases</p>
 {{ if .Params.review_overlay }}<p class="stt-legend" id="stt-legend">Review status (preview only): <span class="k k-unchecked">not checked against a source</span> <span class="k k-flagged">checked: problems flagged</span> <span class="k k-minor">checked: minor issues</span> <span class="k k-ok">checked or reviewed</span></p>{{ end }}
