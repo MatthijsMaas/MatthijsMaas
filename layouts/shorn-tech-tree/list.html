@@ -8,6 +8,7 @@
 
 <section class="stt-intro">
 <div class="stt-primer"><p>{{ $primer | safeHTML }}</p>
+<p class="stt-since" id="stt-since" hidden><span class="stt-newdot" aria-hidden="true"></span><span class="stt-sincetext"></span> <button type="button" class="stt-newonly stt-sinceshow">Show these</button></p>
 {{- with site.GetPage "/shorn-tech-tree/about" }}
 <div class="stt-about">
 {{- range sort (.Resources.ByType "page") "Name" }}
@@ -82,7 +83,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 {{ range .domains }}
 <h3 class="stt-dom">{{ .name }}</h3>
 {{ range .ids }}{{ $c := index $d.cases . }}
-<div class="stt-case" id="{{ lower $c.id }}" data-cat="{{ $c.cat }}" data-group="{{ $c.group }}" data-by="{{ if eq $c.text_by "Matthijs, from an AI draft" }}mr{{ else if hasPrefix $c.text_by "Matthijs" }}mm{{ else }}ai{{ end }}"{{ with $c.added_at }} data-added="{{ . }}"{{ end }}{{ with $c.changed_at }} data-changed="{{ . }}"{{ end }}{{ with $c.reviewed }} data-rev="{{ . }}"{{ end }}{{ if $.Params.review_overlay }} data-check="{{ $c.check }}" data-cause="{{ $c.cause_list }}"{{ end }}>
+<div class="stt-case" id="{{ lower $c.id }}" data-cat="{{ $c.cat }}" data-group="{{ $c.group }}" data-by="{{ if eq $c.text_by "Matthijs, from an AI draft" }}mr{{ else if hasPrefix $c.text_by "Matthijs" }}mm{{ else }}ai{{ end }}"{{ with $c.added_at }} data-added="{{ . }}"{{ end }}{{ with $c.changed_at }} data-changed="{{ . }}"{{ end }}{{ with $c.reviewed }} data-rev="{{ . }}"{{ end }}{{ with $c.reviewed_at }} data-revat="{{ . }}"{{ end }}{{ if $.Params.review_overlay }} data-check="{{ $c.check }}" data-cause="{{ $c.cause_list }}"{{ end }}>
 <details><summary>{{ if $c.changed_at }}<span class="stt-newdot" role="img" hidden></span>{{ end }}<span class="stt-title">{{ $c.title }}</span>{{ with $c.qualifier }} <span class="stt-qual">{{ . }}</span>{{ end }}{{ with $c.label }} <span class="stt-label">{{ . }}</span>{{ end }}</summary>
 <div class="stt-body">
 {{- with $c.desc_html }}<p>{{ . | safeHTML }}</p>{{ end }}{{ $c.subs_html | safeHTML }}{{ $c.notes_html | safeHTML }}
@@ -117,6 +118,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
+<li>30 November 2026: six new cases, among them Project Mohole’s drilling to the Earth’s mantle, Japan’s robotic skyscraper factories and the Stealth Trimaran Aircraft Carrier; a few entries revised after review. The introduction now counts the cases held in reserve and the candidate cases still to be reviewed (in place of ‘1,200 cases collected’), and says what was added, revised or newly reviewed since your last visit.</li>
 <li>27 November 2026, sixth update: ten entries take the names I gave them in review (e.g. ‘Offensive neutron bombs’).</li>
 <li>27 November 2026, fifth update: twelve entries revised after review, among them the Comanche stealth helicopter (now under procurement and deployment bungles); sources are now listed in the order the entry’s text gives them.</li>
 <li>27 November 2026, fourth update: in the ‘development hell’ glyph every earlier attempt now ends in a ‘terminated’ mark; the latest attempt is still under way.</li>

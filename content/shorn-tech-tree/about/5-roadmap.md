@@ -5,6 +5,8 @@ The categories, arranged as the tree in the figure, from the summit down: the lo
 
 The count of technologies 'abandoned or never (yet) realised' in the introduction covers Withered branches, Inferior leaps, the trunk and the roots. The other categories hold technologies that exist today, at least somewhere, or (Depressed innovation fields) whole fields rather than technologies.
 
+The cases 'held in reserve' are entries in my full list that are not on this page yet: mostly entries whose descriptions were drafted with AI and still await my check, and a few of my own that are not ready. 'Candidate cases' are suggestions for new cases (from essays, my own collection of links, and searches run with AI agents) that I have not yet accepted or rejected; not all of them will be accepted.
+
 **The narrow summit** (concentrated successes):
 
 - **Steep plateaus** – Achieved by only one or a few actors, leaving global dependence on them (EUV lithography, nuclear icebreakers, jet-engine etc.).
