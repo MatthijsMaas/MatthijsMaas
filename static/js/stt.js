@@ -395,4 +395,24 @@
   window.addEventListener('hashchange', openFromHash);
   apply();
   openFromHash();
+
+  // Category name in the left margin (1 Dec 2026): hidden while the category's own heading is on screen, and where
+  // the section (after filtering) is shorter than the name.
+  var rails = Array.prototype.slice.call(document.querySelectorAll('.stt-catrail'));
+  function sizeRails() {
+    rails.forEach(function (r) { var sp = r.firstElementChild; r.classList.toggle('short', r.clientHeight < sp.offsetHeight + 24); });
+  }
+  if (rails.length) {
+    if ('IntersectionObserver' in window) {
+      var headIO = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { e.target.parentNode.classList.toggle('headseen', e.isIntersecting); });
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('.stt-cat > .stt-cathead'), function (h) { headIO.observe(h); });
+    }
+    if ('ResizeObserver' in window) {
+      var railRO = new ResizeObserver(sizeRails);
+      rails.forEach(function (r) { railRO.observe(r); });
+    } else { window.addEventListener('resize', sizeRails); }
+    sizeRails();
+  }
 })();
