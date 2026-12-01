@@ -22,7 +22,7 @@ The cases 'held in reserve' are entries in my full list that are not on this pag
 - **Inferior leaps** – Competitions where a worse technology won, temporarily or persistently.
 - **Underpowered dreams** – i.e. technologies that arrived and persisted, but whose societal impacts proved more marginal than expected.
 - **Protracted adoption** – i.e. technologies that were initially opposed, but eventually succeeded (a control group of near-misses).
-- **False first dawns** – i.e. technologies that failed initially, then succeeded decades later under new circumstances.
+- **False dawns** – i.e. technologies that failed initially, then succeeded decades later under new circumstances.
 
 **The trunk** (researched or prototyped, never deployed):
 
