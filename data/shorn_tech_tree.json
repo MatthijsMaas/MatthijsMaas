@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.1",
   "date": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "n_cases": 505,
   "n_own": 441,
   "n_lost": 401,
@@ -1249,7 +1249,7 @@
   },
   {
    "cat": "falsedawn",
-   "name": "False first dawns",
+   "name": "False dawns",
    "total": 30,
    "cells": [
     {
@@ -3154,7 +3154,7 @@
   },
   {
    "key": "falsedawn",
-   "name": "False first dawns",
+   "name": "False dawns",
    "definition": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "def_line": 1155,
    "count": 30,
@@ -4112,7 +4112,7 @@
     },
     {
      "key": "falsedawn",
-     "name": "False first dawns",
+     "name": "False dawns",
      "count": 30
     }
    ]
