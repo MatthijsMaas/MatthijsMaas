@@ -261,3 +261,17 @@ p.stt-listkey { margin: 0.1rem 0 0.35rem; font-size: 0.92rem; }
 .stt-listkey .stt-newdot { margin-left: 0; margin-right: 0.3em; }
 .stt-listkey .stt-tick { margin-right: 0.3em; }
 .stt-tick { vertical-align: -0.05em; margin-right: 0.25em; }
+
+/* Category name down the left margin (1 Dec 2026): it travels with the reader through the category's cases. Wide
+   screens only. The rail spans the section below its heading; the name inside it is sticky. Hidden while the
+   heading itself is on screen (.headseen) and where the section is shorter than the name (.short); both set in stt.js. */
+.stt-catrail { display: none; }
+@media (min-width: 1000px) {
+    .stt-cat { position: relative; }
+    .stt-catrail { display: block; position: absolute; left: -4.4rem; width: 3rem; top: 7rem; bottom: 0.6rem; pointer-events: none; clip-path: inset(0 -1rem); }
+    .stt-catrail span { position: sticky; top: 4.5rem; display: block; width: max-content; writing-mode: vertical-rl; transform: rotate(180deg);
+        font-style: italic; font-size: 2rem; line-height: 1.2; white-space: nowrap; color: rgba(128, 128, 120, 0.9); opacity: 1; transition: opacity 0.25s ease; }
+    .stt-cat.headseen .stt-catrail span, .stt-catrail.short span { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .stt-catrail span { transition: none; } }
+@media print { .stt-catrail { display: none !important; } }
