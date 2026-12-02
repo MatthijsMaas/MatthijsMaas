@@ -1,14 +1,14 @@
 {{ define "main" }}
 {{- $d := site.Data.shorn_tech_tree -}}
 {{- $m := $d.meta -}}
-{{- /* Clusters (2 Dec 2026): data/stt_clusters.yaml groups, orders and names the export's categories. */ -}}
-{{- $L := site.Data.stt_clusters -}}
+{{- /* Four parts (2 Dec 2026): the export's `parts` group, order and name the categories; Part I is always open, the
+     others are folded shut. A category without cases still gets its row, its place in the list and in the corner menu. */ -}}
 {{- $sc := newScratch -}}
 {{- range $d.categories }}{{ $sc.SetInMap "cat" .key . }}{{ end -}}
 {{- range $d.matrix }}{{ $sc.SetInMap "row" .cat . }}{{ end -}}
 {{- $cat := $sc.Get "cat" -}}
 {{- $row := $sc.Get "row" -}}
-{{- $ncol := add 4 (len $d.groups) -}}
+{{- $ncol := add 3 (len $d.groups) -}}
 {{- $primer := .Content | replaceRE "^\\s*<p>" "" | replaceRE "</p>\\s*$" "" -}}
 <article class="stt" data-edition="{{ $m.edition }}">
 <h1 id="stt-top" tabindex="-1">{{ .Title }}</h1>
@@ -49,31 +49,25 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <div class="stt-matrix-wrap">
 <table class="stt-matrix stt-tree stt-clusters">
 <thead>
-<tr class="stt-tiers"><td class="step"></td><td colspan="3"></td>{{ range $d.tiers }}<th scope="colgroup" colspan="{{ .span }}" class="tier">{{ .name }}</th>{{ end }}</tr>
-<tr class="stt-cols"><td class="step"></td><th class="glyphhead" scope="col" colspan="2">How far it got</th><th class="num" scope="col">Cases</th>
+<tr class="stt-tiers"><td colspan="3"></td>{{ range $d.tiers }}<th scope="colgroup" colspan="{{ .span }}" class="tier">{{ .name }}</th>{{ end }}</tr>
+<tr class="stt-cols"><th class="glyphhead" scope="col" colspan="2">How far it got</th><th class="num" scope="col">Cases</th>
 {{- range $d.groups }}<th class="col{{ if .first }} t0{{ end }}" scope="col"><button type="button" class="stt-col" data-group="{{ .key }}" title="{{ .full }}"><span>{{ .name }}</span></button></th>{{ end }}</tr>
 </thead>
 <tbody>
-{{- range $ci, $cl := $L.clusters }}
-<tr class="stt-clhead cl-{{ $cl.key }}{{ if $cl.fold }} sup{{ end }}"><th colspan="{{ $ncol }}" scope="rowgroup"><span class="stt-clhead-in"><span class="stt-clnum">{{ $cl.numeral }}</span> <span class="stt-clname">{{ $cl.name }}</span> <span class="stt-clclaim">{{ $cl.short }}</span></span></th></tr>
-{{- range $ki, $k := $cl.cats }}{{ $r := index $row $k }}{{ $new := index $L.new $k }}
-{{- $nm := index $L.names $k }}{{ if not $nm }}{{ with $r }}{{ $nm = .name }}{{ end }}{{ end }}
-{{- $glyph := "" }}{{ $glabel := "" }}{{ $total := 0 }}
-{{- with $r }}{{ $glyph = .glyph }}{{ $glabel = .glyph_label }}{{ $total = .total }}{{ end }}
-{{- with $new }}{{ $glyph = .glyph }}{{ $glabel = .glyph_label }}{{ end }}
-<tr class="cl-{{ $cl.key }}{{ if $cl.fold }} sup{{ end }}{{ if not $total }} empty{{ end }}" data-cat="{{ $k }}">
-<td class="step">{{ if $cl.ladder }}{{ add $ki 1 }}{{ end }}</td>
-<td class="glyph" role="img" aria-label="{{ $glabel }}" title="{{ $glabel }}">{{ $glyph | safeHTML }}</td>
-<th class="catname" scope="row">{{ if $total }}<button type="button" class="stt-row" data-cat="{{ $k }}">{{ $nm }}</button>{{ else }}<span class="stt-row stt-row-empty">{{ $nm }}</span>{{ end }}</th><td class="num">{{ $total }}</td>
-{{- if $r }}{{ range $r.cells }}<td class="cell{{ if .first }} t0{{ end }}{{ if .n }} has{{ end }}" data-group="{{ .g }}"{{ if .n }} tabindex="0" role="button" title="{{ $nm }}, {{ .full }}: {{ .n }}" aria-label="{{ $nm }}, {{ .full }}: {{ .n }} cases"{{ end }}>{{ if .n }}<span class="dot" style="width:{{ .d }}px;height:{{ .d }}px"></span>{{ end }}</td>{{ end }}
-{{- else }}{{ range $d.groups }}<td class="cell{{ if .first }} t0{{ end }}" data-group="{{ .key }}"></td>{{ end }}{{ end }}</tr>
+{{- range $pt := $d.parts }}
+<tr class="stt-clhead cl-{{ $pt.key }}{{ if $pt.fold }} sup{{ end }}"><th colspan="{{ $ncol }}" scope="rowgroup"><span class="stt-clhead-in"><span class="stt-clnum">{{ $pt.numeral }}</span> <span class="stt-clname">{{ $pt.name }}</span> <span class="stt-clclaim">{{ $pt.short }}</span></span></th></tr>
+{{- range $pt.cats }}{{ $r := index $row .key }}{{ $nm := $r.name }}
+<tr class="cl-{{ $pt.key }}{{ if $pt.fold }} sup{{ end }}{{ if not $r.total }} empty{{ end }}" data-cat="{{ $r.cat }}">
+<td class="glyph" role="img" aria-label="{{ $r.glyph_label }}" title="{{ $r.glyph_label }}">{{ $r.glyph | safeHTML }}</td>
+<th class="catname" scope="row">{{ if $r.total }}<button type="button" class="stt-row" data-cat="{{ $r.cat }}">{{ $nm }}</button>{{ else }}<a class="stt-row stt-row-empty" href="#cat-{{ $r.cat }}" title="No cases listed yet: go to its definition">{{ $nm }}</a>{{ end }}</th><td class="num">{{ $r.total }}</td>
+{{- range $r.cells }}<td class="cell{{ if .first }} t0{{ end }}{{ if .n }} has{{ end }}" data-group="{{ .g }}"{{ if .n }} tabindex="0" role="button" title="{{ $nm }}, {{ .full }}: {{ .n }}" aria-label="{{ $nm }}, {{ .full }}: {{ .n }} cases"{{ end }}>{{ if .n }}<span class="dot" style="width:{{ .d }}px;height:{{ .d }}px"></span>{{ end }}</td>{{ end }}</tr>
 {{- end }}
 {{- end }}
 </tbody>
 </table>
 </div>
 <figcaption>
-<details class="stt-fold stt-fold-caption"><summary>How to read this figure</summary><div class="stt-fold-body"><p>Rows are kinds of cases, in four groups. Group I is the core of the catalogue: technologies that were given up, numbered in order of how far each got before it stopped, from ideas that never left paper, through development and prototypes, to technologies that were deployed and then abandoned or lost. Groups II to IV support the argument from the side (late arrivals, empty promises, frictions and fumbles); they are themes, not stages. The line beside each row sketches the typical path, with ticks for the checkpoints it passed (key above). A yellow post where the line leaves the ground marks the decision to pursue it; Crushed seeds and Performative proposals have none, since they were never pursued, and Delayed inventions gets one only where its idea finally arrives. Columns are domains; dot area shows the number of cases. Click a row, a column or a dot to filter the list below. While you search, the dots and counts show only the matching cases.</p></div></details>
+<details class="stt-fold stt-fold-caption"><summary>How to read this figure</summary><div class="stt-fold-body"><p>Rows are kinds of cases, in four groups. Group I is the core of the catalogue: technologies that were given up, roughly in order of how far each got before it stopped, from ideas that never left paper, through development and prototypes, to technologies that were deployed and then withdrawn or lost. Groups II to IV support the argument from the side (late arrivals, overpromises, frictions and fumbles); they are themes, not stages. The line beside each row sketches the typical path, with ticks for the checkpoints it passed (key above). A yellow post where the line leaves the ground marks the decision to pursue it; Crushed seeds and Performative proposals have none, since they were never pursued, and Delayed inventions gets one only where its idea finally arrives. Columns are domains; dot area shows the number of cases. Click a row, a column or a dot to filter the list below; a row with a dashed name has no cases yet and leads to its definition. While you search, the dots and counts show only the matching cases.</p></div></details>
 <details class="stt-fold stt-fold-caption"><summary>A note on case selection</summary><div class="stt-fold-body"><p>{{ $m.n_milaero }} of the {{ $m.n_cases }} cases are military, nuclear or aerospace projects. That reflects the sources used so far (cancelled defence and space projects are unusually well documented) and should not be read as a finding. For the same reason, an empty or thin cell says little about whether such cases exist; biotechnology in particular is probably under-represented.</p></div></details>
 </figcaption>
 </figure>
@@ -92,27 +86,27 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <p class="stt-count" id="stt-count" aria-live="polite">{{ $m.n_cases }} cases</p>
 {{ if .Params.review_overlay }}<p class="stt-legend" id="stt-legend">Review status (preview only): <span class="k k-unchecked">not checked against a source</span> <span class="k k-flagged">checked: problems flagged</span> <span class="k k-minor">checked: minor issues</span> <span class="k k-ok">checked or reviewed</span></p>{{ end }}
 
-{{ range $ci, $cl := $L.clusters }}
-{{- $n := 0 }}{{ range $cl.cats }}{{ with index $cat . }}{{ $n = add $n .count }}{{ end }}{{ end }}
-{{- if $cl.fold }}
-<details class="stt-part" id="part-{{ $cl.key }}" data-n="{{ $n }}">
-<summary><div class="stt-parthead"><div class="stt-parttitle-wrap"><h2 class="stt-parttitle"><span class="stt-partnum">Part {{ $cl.numeral }}</span>{{ $cl.name }} <span class="stt-catcount stt-partcount">{{ $n }}</span></h2>
-<p class="stt-partcats">{{ $first := true }}{{ range $cl.cats }}{{ $k := . }}{{ with index $cat . }}{{ if .count }}{{ if not $first }} · {{ end }}{{ $first = false }}{{ index $L.names $k | default .name }} <span class="n">{{ .count }}</span>{{ end }}{{ end }}{{ end }}</p>
+{{ range $pt := $d.parts }}
+{{- if $pt.fold }}
+<details class="stt-part" id="part-{{ $pt.key }}">
+<summary><div class="stt-parthead"><div class="stt-parttitle-wrap"><h2 class="stt-parttitle"><span class="stt-partnum">Part {{ $pt.numeral }}</span>{{ $pt.name }} <span class="stt-catcount stt-partcount">{{ $pt.count }}</span></h2>
+<p class="stt-partcats">{{ range $i, $c := $pt.cats }}{{ if $i }} · {{ end }}{{ $c.name }} <span class="n">{{ $c.count }}</span>{{ end }}</p>
 </div>
-<p class="stt-partclaim">{{ $cl.claim }}</p>
+<p class="stt-partclaim">{{ $pt.claim }}</p>
 <p class="stt-partcue"><span class="stt-partcue-btn"></span></p></div></summary>
 {{- else }}
-<div class="stt-part stt-part-main" id="part-{{ $cl.key }}">
-<div class="stt-parthead"><div class="stt-parttitle-wrap"><h2 class="stt-parttitle"><span class="stt-partnum">Part {{ $cl.numeral }}</span>{{ $cl.name }} <span class="stt-catcount stt-partcount">{{ $n }}</span></h2></div>
-<p class="stt-partclaim">{{ $cl.claim }}</p></div>
+<div class="stt-part stt-part-main" id="part-{{ $pt.key }}">
+<div class="stt-parthead"><div class="stt-parttitle-wrap"><h2 class="stt-parttitle"><span class="stt-partnum">Part {{ $pt.numeral }}</span>{{ $pt.name }} <span class="stt-catcount stt-partcount">{{ $pt.count }}</span></h2></div>
+<p class="stt-partclaim">{{ $pt.claim }}</p></div>
 {{- end }}
-{{ range $cl.cats }}{{ $k := . }}{{ with index $cat . }}{{ if .count }}{{ $nm := index $L.names $k | default .name }}
-<section class="stt-cat" id="cat-{{ .key }}" data-cat="{{ .key }}">
-<div class="stt-cathead"><div class="stt-cattitle"><span class="stt-catglyph" role="img" aria-label="{{ .glyph_label }}" title="{{ .glyph_label }}">{{ .glyph | safeHTML }}</span><h2>{{ $nm }} <span class="stt-catcount">{{ .count }}</span></h2></div>
-<p class="stt-catdef">{{ .definition }}</p></div>
-<div class="stt-catrail" aria-hidden="true"><span>{{ $nm }}</span></div>
+{{ range $pt.cats }}{{ with index $cat .key }}
+<section class="stt-cat{{ if not .count }} stt-cat-empty{{ end }}" id="cat-{{ .key }}" data-cat="{{ .key }}">
+<div class="stt-cathead"><div class="stt-cattitle"><span class="stt-catglyph" role="img" aria-label="{{ .glyph_label }}" title="{{ .glyph_label }}">{{ .glyph | safeHTML }}</span><h3>{{ .name }} <span class="stt-catcount">{{ .count }}</span></h3></div>
+<p class="stt-catdef">{{ .definition }}</p>{{ if not .count }}<p class="stt-catnone">No cases listed yet.</p>{{ end }}</div>
+{{- if .count }}
+<div class="stt-catrail" aria-hidden="true"><span>{{ .name }}</span></div>
 {{ range .domains }}
-<h3 class="stt-dom">{{ .name }}</h3>
+<h4 class="stt-dom">{{ .name }}</h4>
 {{ range .ids }}{{ $c := index $d.cases . }}
 <div class="stt-case" id="{{ lower $c.id }}" data-cat="{{ $c.cat }}" data-group="{{ $c.group }}" data-by="{{ if eq $c.text_by "Matthijs, from an AI draft" }}mr{{ else if hasPrefix $c.text_by "Matthijs" }}mm{{ else }}ai{{ end }}"{{ with $c.added_at }} data-added="{{ . }}"{{ end }}{{ with $c.changed_at }} data-changed="{{ . }}"{{ end }}{{ with $c.reviewed }} data-rev="{{ . }}"{{ end }}{{ with $c.reviewed_at }} data-revat="{{ . }}"{{ end }}{{ if $.Params.review_overlay }} data-check="{{ $c.check }}" data-cause="{{ $c.cause_list }}"{{ end }}>
 <details><summary>{{ if $c.changed_at }}<span class="stt-newdot" role="img" hidden></span>{{ end }}<span class="stt-title">{{ $c.title }}</span>{{ with $c.qualifier }} <span class="stt-qual">{{ . }}</span>{{ end }}{{ with $c.label }} <span class="stt-label">{{ . }}</span>{{ end }}</summary>
@@ -123,9 +117,10 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 </details>
 </div>
 {{ end }}{{ end }}
+{{- end }}
 </section>
-{{ end }}{{ end }}{{ end }}
-{{ if $cl.fold }}</details>{{ else }}</div>{{ end }}
+{{ end }}{{ end }}
+{{ if $pt.fold }}</details>{{ else }}</div>{{ end }}
 {{ end }}
 
 {{- /* Corner navigation: shown by stt.js once the reader is past the intro; without JavaScript it stays hidden.
@@ -139,9 +134,9 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <button type="button" class="stt-dock-cur" aria-expanded="false" aria-controls="stt-dock-panel"><span class="stt-dock-curname">Categories</span></button>
 <div class="stt-dock-panel" id="stt-dock-panel" hidden>
 <button type="button" class="stt-dock-fold-p stt-fold-all">Open all</button>
-{{- range $cl := $L.clusters }}
-<p class="stt-dock-zone">{{ $cl.numeral }} · {{ $cl.name }}</p>
-<ul>{{ range $cl.cats }}{{ $k := . }}{{ with index $cat . }}{{ if .count }}<li><a href="#cat-{{ .key }}" data-cat="{{ .key }}"><span class="t">{{ index $L.names $k | default .name }}</span><span class="n">{{ .count }}</span></a></li>{{ end }}{{ end }}{{ end }}</ul>
+{{- range $pt := $d.parts }}
+<p class="stt-dock-zone">{{ $pt.numeral }} · {{ $pt.name }}</p>
+<ul>{{ range $pt.cats }}<li><a href="#cat-{{ .key }}" data-cat="{{ .key }}"{{ if not .count }} class="empty"{{ end }}><span class="t">{{ .name }}</span><span class="n">{{ .count }}</span></a></li>{{ end }}</ul>
 {{- end }}
 </div>
 <button type="button" class="stt-dock-next" aria-label="Next category"><svg class="stt-chev" viewBox="0 0 10 16" width="9" height="14" aria-hidden="true" focusable="false"><path d="M2.5 2.5 7.5 8l-5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -151,7 +146,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
-<li>2 December 2026, second update: the categories are regrouped. Part I holds the core categories of abandoned and forgone technologies, in order of how far each got; three supporting parts (late arrivals, empty promises, frictions and fumbles) follow, folded shut until opened. The figure follows the same order and no longer draws a tree. Several categories have new names.</li>
+<li>2 December 2026: the page is no longer organised as a tree. The categories now stand in four parts. Part I holds the core categories of abandoned and forgone technologies, roughly in order of how far each got; three supporting parts (late arrivals, overpromises, frictions and fumbles) follow, folded shut until opened. The figure follows the same order. Working names for seven categories: Repeated development failures (was Development hell), Withdrawn technologies (Withered branches), Underpowered impact (Underpowered dreams), Delayed adoption (Protracted adoption), Delayed inventions (Overhanging fruit), Bungled procurement (Procurement and deployment bungles) and Locally abandoned (Locally atrophied branches). A new category, Lost innovations, has no cases yet. The introduction counts the cases in the core categories. No cases added, removed or changed.</li>
 <li>1 December 2026, second update: on wide screens, the name of the category you are reading runs down the left margin.</li>
 <li>1 December 2026: the category ‘False first dawns’ is now called ‘False dawns’: they are first dawns of a technology, but that is not what is false about them.</li>
 <li>30 November 2026: six new cases, among them Project Mohole’s drilling to the Earth’s mantle, Japan’s robotic skyscraper factories and the Stealth Trimaran Aircraft Carrier; a few entries revised after review. The introduction now counts the cases held in reserve and the candidate cases still to be reviewed (in place of ‘1,200 cases collected’), and says what was added, revised or newly reviewed since your last visit.</li>

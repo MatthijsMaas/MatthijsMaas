@@ -81,7 +81,8 @@ body.stt-review .stt-legend { display: block; }
 
 /* Categories and cases */
 .stt-cat { margin-top: 2.6rem; }
-.stt-cat h2 { margin-bottom: 0.2rem; }
+/* category titles are h3 since 2 Dec (the part titles are the h2); sized as the h2 they were */
+.stt-cat h3 { font-size: 2.2rem; margin-top: 2.1rem; margin-bottom: 0.2rem; line-height: 1; }
 .stt-catcount { font-size: 1rem; color: var(--stt-faint); font-style: normal; }
 .stt-cathead { display: grid; grid-template-columns: 55% 5.5% 27.5%; align-items: start; margin-bottom: 0.4rem; }
 .stt-cattitle { grid-column: 1; display: flex; align-items: baseline; gap: 0.9rem; }
@@ -89,7 +90,13 @@ body.stt-review .stt-legend { display: block; }
 .stt-catglyph { flex: none; }
 .stt-catglyph .stt-glyph { width: 120px; height: 40px; }
 p.stt-catdef { grid-column: 3; width: auto; font-size: 1.05rem; line-height: 1.45; margin: 0; padding-top: 2.3rem; }
-h3.stt-dom { font-size: 1.15rem; font-style: italic; margin: 1.6rem 0 0.3rem; opacity: 0.7; }
+h4.stt-dom { font-size: 1.15rem; font-style: italic; font-weight: 400; line-height: 1; margin: 1.6rem 0 0.3rem; opacity: 0.7; }
+/* a category without cases: its heading and definition, and one line */
+/* the line sits under the title, in the text column, while the definition runs beside both */
+.stt-cat-empty .stt-cattitle { grid-row: 1; }
+.stt-cat-empty p.stt-catdef { grid-row: 1 / span 2; }
+p.stt-catnone { grid-column: 1; grid-row: 2; width: auto; margin: 0.5rem 0 0; font-size: 1.1rem; font-style: italic; color: var(--stt-faint); }
+.stt-cat-empty .stt-catglyph, .stt-cat-empty h3 { opacity: 0.6; }
 .stt-case { width: 55%; margin: 0.12rem 0; }
 .stt-case details > summary { cursor: pointer; font-size: 1.2rem; line-height: 1.65; list-style-position: outside; margin-left: 1.1rem; }
 .stt-case details > summary::marker { color: var(--stt-faint); }
@@ -204,7 +211,7 @@ p.stt-key { width: auto; display: flex; flex-wrap: wrap; align-items: center; ga
 .stt-dock-bar > a:hover, .stt-dock-bar > button:not(:disabled):hover, .stt-dock-panel a:hover { background: var(--stt-wash); }
 .stt-dock a:focus-visible, .stt-dock button:focus-visible { outline: 2px solid var(--stt-accent); outline-offset: -2px; }
 .stt-dock-panel { position: absolute; right: -1px; bottom: calc(100% + 0.45rem); width: 19.5rem; max-width: calc(100vw - 1.8rem);
-    max-height: min(72vh, 36rem); overflow-y: auto; overscroll-behavior: contain; background: var(--stt-bg); border: 1px solid var(--stt-rule);
+    max-height: min(calc(100vh - 5.5rem), 44rem); overflow-y: auto; overscroll-behavior: contain; background: var(--stt-bg); border: 1px solid var(--stt-rule);
     border-radius: 3px; box-shadow: 0 2px 14px rgba(0, 0, 0, 0.16); padding: 0.3rem 0.55rem 0.55rem; font-style: normal; }
 p.stt-dock-zone { font-size: 0.72rem; line-height: 1.2; text-transform: uppercase; letter-spacing: 0.1em; color: var(--stt-faint);
     width: auto; margin: 0.7rem 0.4rem 0.2rem; padding: 0; -webkit-padding-start: 0; }
@@ -215,6 +222,7 @@ p.stt-dock-zone { font-size: 0.72rem; line-height: 1.2; text-transform: uppercas
 .stt-dock-panel a[aria-current] { font-style: italic; box-shadow: inset 2px 0 0 var(--stt-accent); }
 .stt-dock-panel .n { flex: none; color: var(--stt-faint); font-size: 0.88rem; font-style: normal; font-variant-numeric: tabular-nums; }
 .stt-dock-panel a.none { opacity: 0.38; pointer-events: none; }
+.stt-dock-panel a.empty .t { color: var(--stt-faint); }
 #stt-top:focus, section.stt-cat:focus { outline: none; }
 @media (max-width: 760px) {
     .stt-dock { right: max(0.5rem, env(safe-area-inset-right)); bottom: max(0.5rem, env(safe-area-inset-bottom)); }
@@ -276,22 +284,22 @@ p.stt-listkey { margin: 0.1rem 0 0.35rem; font-size: 0.92rem; }
 @media (prefers-reduced-motion: reduce) { .stt-catrail span { transition: none; } }
 @media print { .stt-catrail { display: none !important; } }
 
-/* ---- Clusters (2 Dec 2026, mock-up): the figure and the list follow data/stt_clusters.yaml. Group I is a ladder of
-   stages, numbered; groups II to IV are themes, set smaller and folded shut in the list. ---- */
-.stt-clusters td.step { width: 1.5rem; padding: 0 0.5rem 0 0; text-align: right; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--stt-faint); }
+/* ---- Four parts (2 Dec 2026): the figure and the list follow the export's `parts`. Group I holds the core categories;
+   groups II to IV are themes, set smaller in the figure and folded shut in the list. ---- */
 .stt-clusters tr.stt-clhead > th { text-align: left; padding: 1.05rem 0 0.4rem 0; border-top: 1px solid var(--stt-rule); white-space: nowrap; }
 .stt-clusters tbody tr.stt-clhead:first-child > th { border-top: 0; padding-top: 0.2rem; }
-.stt-clnum { display: inline-block; min-width: 1.5rem; padding-right: 0.5rem; text-align: right; font-size: 0.8rem; letter-spacing: 0.08em; color: var(--stt-faint); }
+.stt-clnum { display: inline-block; padding-right: 0.5rem; font-size: 0.8rem; letter-spacing: 0.08em; color: var(--stt-faint); }
 .stt-clname { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; }
 .stt-clclaim { font-style: italic; color: var(--stt-faint); padding-left: 0.6rem; }
 .stt-clusters tr.sup td.glyph { border-left-color: transparent; }
 .stt-clusters tr.sup td.glyph .stt-glyph { width: 96px; height: 32px; opacity: 0.85; }
 .stt-clusters tr.sup button.stt-row, .stt-clusters tr.sup .stt-row-empty { font-size: 0.9rem; padding-top: 0.18rem; padding-bottom: 0.18rem; }
 .stt-clusters tr.sup td.cell { height: 1.85rem; }
-.stt-clusters .stt-row-empty { box-sizing: border-box; }
+.stt-clusters .stt-row-empty { box-sizing: border-box; text-decoration: none; background: none; text-shadow: none; }
+.stt-clusters a.stt-row-empty:hover, .stt-clusters a.stt-row-empty:focus-visible { color: inherit; border-color: var(--stt-accent); }
 .stt-clhead-in { display: inline-block; position: sticky; left: 0; }
-@media (max-width: 760px) { .stt-clusters td.step { display: none; } .stt-clclaim { display: block; padding: 0.15rem 0 0 0; }
-    .stt-clhead-in { max-width: 82vw; white-space: normal; } .stt-clnum { min-width: 0; } }
+@media (max-width: 760px) { .stt-clclaim { display: block; padding: 0.15rem 0 0 0; }
+    .stt-clhead-in { max-width: 72vw; white-space: normal; } }
 
 .stt-part { margin-top: 3.2rem; padding-top: 0.9rem; background: linear-gradient(var(--stt-rule), var(--stt-rule)) top left / 88% 1px no-repeat; }   /* a rule as wide as the text and its margin column */
 @media (max-width: 760px) { .stt-part { background-size: 100% 1px; } }
@@ -314,6 +322,7 @@ details.stt-part > summary:focus { outline: none; }
 details.stt-part[open] > summary .stt-partcats { display: none; }
 details.stt-part:not([open]) { padding-bottom: 0.6rem; }
 .stt-part .stt-cat:first-of-type { margin-top: 1.6rem; }
+@media (max-width: 760px) { .stt-cat-empty .stt-cattitle, .stt-cat-empty p.stt-catdef, p.stt-catnone { grid-row: auto; } }
 @media (max-width: 760px) {
     .stt-parthead { grid-template-columns: 1fr; }
     .stt-parttitle-wrap, p.stt-partclaim, p.stt-partcue { grid-column: 1; grid-row: auto; }

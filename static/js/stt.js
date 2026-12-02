@@ -168,15 +168,17 @@
       c.classList.toggle('stt-hidden', !ok);
       if (ok) shown++;
     });
-    each('h3.stt-dom', function (h) {
+    each('.stt-dom', function (h) {
       var el = h.nextElementSibling, any = false;
       while (el && el.classList.contains('stt-case')) { if (!el.classList.contains('stt-hidden')) any = true; el = el.nextElementSibling; }
       h.classList.toggle('stt-hidden', !any);
     });
-    each('section.stt-cat', function (s) {
-      s.classList.toggle('stt-hidden', !s.querySelector('.stt-case:not(.stt-hidden)'));
-    });
     var filtering = !!(state.cat || state.group || state.by || state.q || state.cause || state.fresh);
+    each('section.stt-cat', function (s) {
+      // a category without cases shows its definition in the full list, and steps aside while a filter or search is on
+      if (s.classList.contains('stt-cat-empty')) s.classList.toggle('stt-hidden', filtering);
+      else s.classList.toggle('stt-hidden', !s.querySelector('.stt-case:not(.stt-hidden)'));
+    });
     parts.forEach(function (p) {
       var n = p.querySelectorAll('.stt-case:not(.stt-hidden)').length, cnt = p.querySelector('.stt-partcount');
       p.classList.toggle('stt-hidden', !n);
@@ -232,6 +234,14 @@
   if (cause) cause.addEventListener('change', function () { state.cause = cause.value; apply(); });
   var clear = document.getElementById('stt-clear');
   if (clear) clear.addEventListener('click', function () { state = { cat: '', group: '', by: '', q: '', cause: '' }; qs.forEach(function (box) { box.value = ''; }); if (by) by.value = ''; if (cause) cause.value = ''; apply(); });
+  // A row of the figure without cases is a link to its definition in the list. That definition steps aside while a
+  // filter or search is on, so the filters are cleared first.
+  each('.stt-matrix a.stt-row-empty', function (a) {
+    a.addEventListener('click', function () {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t && t.classList.contains('stt-hidden') && clear) clear.click();
+    });
+  });
   // Open all / Close all: the button above the list and the one in the corner bar share one state. They act on the
   // entries the filters show, and the label follows what is open, including entries opened or closed by hand.
   var foldBtns = Array.prototype.slice.call(document.querySelectorAll('.stt-fold-all'));
@@ -397,8 +407,9 @@
         if (!a) return;
         var n = s.querySelectorAll('.stt-case:not(.stt-hidden)').length;
         a.querySelector('.n').textContent = n;
-        a.classList.toggle('none', !n);
-        if (n) { a.removeAttribute('tabindex'); a.removeAttribute('aria-disabled'); }
+        var reach = s.classList.contains('stt-cat-empty') ? !s.classList.contains('stt-hidden') : !!n;   // an empty category: reachable while its definition shows
+        a.classList.toggle('none', !reach);
+        if (reach) { a.removeAttribute('tabindex'); a.removeAttribute('aria-disabled'); }
         else { a.setAttribute('tabindex', '-1'); a.setAttribute('aria-disabled', 'true'); }
       });
       onScroll();

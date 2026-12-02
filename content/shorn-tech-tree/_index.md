@@ -10,7 +10,7 @@ review_overlay: false
 # Address for corrections. It is shown as name[at]domain[dot]org; the mail link is assembled in the browser on click.
 report_email_user: "matthijs.maas"
 report_email_domain: "law-ai.org"
-# The counts in the primer ({{< stt-count >}}, "lost", "reserve", "candidates") come from data/shorn_tech_tree.json
+# The counts in the primer ({{< stt-count >}}, "core", "reserve", "candidates") come from data/shorn_tech_tree.json
 # (meta), written by the export; they need no editing. See layouts/shortcodes/stt-count.html.
 # The fold-out sections in the margin (scope, how to read, sources, ...) are the files in content/shorn-tech-tree/about/.
 ---
