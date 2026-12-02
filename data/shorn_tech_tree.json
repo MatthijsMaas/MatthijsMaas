@@ -3,21 +3,21 @@
   "version": "0.1",
   "date": "2026-11-20",
   "updated": "2026-12-02",
-  "n_cases": 511,
-  "n_own": 441,
-  "n_core": 368,
+  "n_cases": 538,
+  "n_own": 440,
+  "n_core": 395,
   "n_fields": 3,
-  "n_desk": 70,
+  "n_desk": 98,
   "n_unchecked": 242,
-  "n_text_own": 443,
+  "n_text_own": 470,
   "n_text_rewritten": 34,
   "n_text_ai": 34,
-  "n_found_agents": 9,
-  "n_milaero": 304,
+  "n_found_agents": 10,
+  "n_milaero": 331,
   "n_reserve": 346,
-  "n_list": 857,
+  "n_list": 884,
   "n_candidates": 585,
-  "edition": "2026-12-02T21:38Z"
+  "edition": "2026-12-02T21:53Z"
  },
  "tiers": [
   {
@@ -179,35 +179,35 @@
   {
    "cat": "crushed",
    "name": "Crushed seeds",
-   "total": 53,
+   "total": 78,
    "cells": [
     {
      "g": "milair",
      "n": 13,
      "full": "Military aircraft",
      "first": true,
-     "d": 15
+     "d": 13
     },
     {
      "g": "milspace",
      "n": 10,
      "full": "Military space systems",
      "first": false,
-     "d": 13
+     "d": 12
     },
     {
      "g": "nuclear",
-     "n": 4,
+     "n": 29,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 10
+     "d": 17
     },
     {
      "g": "naval",
      "n": 5,
      "full": "Naval (military)",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "biochem",
@@ -228,35 +228,35 @@
      "n": 2,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "civair",
      "n": 4,
      "full": "Civil aircraft",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "civspace",
      "n": 8,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 13
+     "d": 11
     },
     {
      "g": "land",
      "n": 3,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "maritime",
      "n": 1,
      "full": "Civil maritime",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "energy",
@@ -270,14 +270,14 @@
      "n": 1,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "build",
      "n": 1,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "industry",
@@ -305,7 +305,7 @@
      "n": 1,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "social",
@@ -331,70 +331,70 @@
   {
    "cat": "abandoned",
    "name": "Abandoned development",
-   "total": 76,
+   "total": 77,
    "cells": [
     {
      "g": "milair",
      "n": 11,
      "full": "Military aircraft",
      "first": true,
-     "d": 14
+     "d": 12
     },
     {
      "g": "milspace",
      "n": 5,
      "full": "Military space systems",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "nuclear",
-     "n": 9,
+     "n": 10,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 13
+     "d": 12
     },
     {
      "g": "naval",
      "n": 4,
      "full": "Naval (military)",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "biochem",
      "n": 4,
      "full": "Biological & chemical weapons",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "intel",
      "n": 2,
      "full": "Surveillance, intelligence & espionage",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "weapons",
      "n": 12,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 14
+     "d": 13
     },
     {
      "g": "civair",
      "n": 4,
      "full": "Civil aircraft",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "civspace",
      "n": 16,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 16
+     "d": 14
     },
     {
      "g": "land",
@@ -415,21 +415,21 @@
      "n": 1,
      "full": "Energy",
      "first": true,
-     "d": 8
+     "d": 7
     },
     {
      "g": "computing",
      "n": 1,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "build",
      "n": 1,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "industry",
@@ -443,21 +443,21 @@
      "n": 1,
      "full": "Agriculture",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "health",
      "n": 1,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "enviro",
      "n": 3,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "social",
@@ -471,7 +471,7 @@
      "n": 1,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 8
+     "d": 7
     }
    ],
    "part": "core",
@@ -490,14 +490,14 @@
      "n": 1,
      "full": "Military aircraft",
      "first": true,
-     "d": 8
+     "d": 7
     },
     {
      "g": "milspace",
      "n": 1,
      "full": "Military space systems",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "nuclear",
@@ -532,77 +532,77 @@
      "n": 4,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "civair",
      "n": 5,
      "full": "Civil aircraft",
      "first": true,
-     "d": 11
+     "d": 10
     },
     {
      "g": "civspace",
      "n": 13,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 15
+     "d": 13
     },
     {
      "g": "land",
      "n": 3,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "maritime",
      "n": 1,
      "full": "Civil maritime",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "energy",
      "n": 8,
      "full": "Energy",
      "first": true,
-     "d": 13
+     "d": 11
     },
     {
      "g": "computing",
      "n": 5,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "build",
      "n": 1,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "industry",
      "n": 1,
      "full": "Industrial, manufacturing & materials",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "agri",
      "n": 1,
      "full": "Agriculture",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "health",
      "n": 5,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "enviro",
@@ -616,14 +616,14 @@
      "n": 2,
      "full": "Organizational & social technologies",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "consumer",
      "n": 1,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 8
+     "d": 7
     }
    ],
    "part": "core",
@@ -635,35 +635,35 @@
   {
    "cat": "forlorn",
    "name": "Forlorn prototypes",
-   "total": 98,
+   "total": 99,
    "cells": [
     {
      "g": "milair",
      "n": 13,
      "full": "Military aircraft",
      "first": true,
-     "d": 15
+     "d": 13
     },
     {
      "g": "milspace",
      "n": 1,
      "full": "Military space systems",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "nuclear",
-     "n": 8,
+     "n": 9,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 13
+     "d": 12
     },
     {
      "g": "naval",
      "n": 4,
      "full": "Naval (military)",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "biochem",
@@ -677,70 +677,70 @@
      "n": 4,
      "full": "Surveillance, intelligence & espionage",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "weapons",
      "n": 20,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 17
+     "d": 15
     },
     {
      "g": "civair",
      "n": 15,
      "full": "Civil aircraft",
      "first": true,
-     "d": 15
+     "d": 14
     },
     {
      "g": "civspace",
      "n": 2,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "land",
      "n": 10,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 13
+     "d": 12
     },
     {
      "g": "maritime",
      "n": 6,
      "full": "Civil maritime",
      "first": false,
-     "d": 12
+     "d": 10
     },
     {
      "g": "energy",
      "n": 3,
      "full": "Energy",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "computing",
      "n": 3,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "build",
      "n": 1,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "industry",
      "n": 2,
      "full": "Industrial, manufacturing & materials",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "agri",
@@ -754,14 +754,14 @@
      "n": 1,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "enviro",
      "n": 4,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "social",
@@ -775,7 +775,7 @@
      "n": 1,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 8
+     "d": 7
     }
    ],
    "part": "core",
@@ -794,7 +794,7 @@
      "n": 3,
      "full": "Military aircraft",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "milspace",
@@ -808,126 +808,126 @@
      "n": 4,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "naval",
      "n": 5,
      "full": "Naval (military)",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "biochem",
      "n": 5,
      "full": "Biological & chemical weapons",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "intel",
      "n": 1,
      "full": "Surveillance, intelligence & espionage",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "weapons",
      "n": 9,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 13
+     "d": 12
     },
     {
      "g": "civair",
      "n": 10,
      "full": "Civil aircraft",
      "first": true,
-     "d": 13
+     "d": 12
     },
     {
      "g": "civspace",
      "n": 3,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "land",
      "n": 7,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 12
+     "d": 11
     },
     {
      "g": "maritime",
      "n": 4,
      "full": "Civil maritime",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "energy",
      "n": 7,
      "full": "Energy",
      "first": true,
-     "d": 12
+     "d": 11
     },
     {
      "g": "computing",
      "n": 5,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "build",
      "n": 5,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "industry",
      "n": 2,
      "full": "Industrial, manufacturing & materials",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "agri",
      "n": 2,
      "full": "Agriculture",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "health",
      "n": 1,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "enviro",
      "n": 2,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "social",
      "n": 1,
      "full": "Organizational & social technologies",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "consumer",
      "n": 11,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 14
+     "d": 12
     }
    ],
    "part": "core",
@@ -1009,7 +1009,7 @@
      "n": 1,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "maritime",
@@ -1030,7 +1030,7 @@
      "n": 1,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "build",
@@ -1514,7 +1514,7 @@
      "n": 2,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "enviro",
@@ -1554,7 +1554,7 @@
      "n": 3,
      "full": "Military aircraft",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "milspace",
@@ -1568,7 +1568,7 @@
      "n": 1,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "naval",
@@ -1596,28 +1596,28 @@
      "n": 1,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "civair",
      "n": 2,
      "full": "Civil aircraft",
      "first": true,
-     "d": 9
+     "d": 8
     },
     {
      "g": "civspace",
      "n": 3,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "land",
      "n": 4,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "maritime",
@@ -1631,21 +1631,21 @@
      "n": 4,
      "full": "Energy",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "computing",
      "n": 5,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "build",
      "n": 2,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "industry",
@@ -1659,35 +1659,35 @@
      "n": 1,
      "full": "Agriculture",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "health",
      "n": 2,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "enviro",
      "n": 1,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "social",
      "n": 1,
      "full": "Organizational & social technologies",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "consumer",
      "n": 1,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 8
+     "d": 7
     }
    ],
    "part": "late",
@@ -1713,7 +1713,7 @@
      "n": 2,
      "full": "Military space systems",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "nuclear",
@@ -1727,7 +1727,7 @@
      "n": 2,
      "full": "Naval (military)",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "biochem",
@@ -1748,21 +1748,21 @@
      "n": 2,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "civair",
      "n": 2,
      "full": "Civil aircraft",
      "first": true,
-     "d": 9
+     "d": 8
     },
     {
      "g": "civspace",
      "n": 4,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "land",
@@ -1797,7 +1797,7 @@
      "n": 8,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 13
+     "d": 11
     },
     {
      "g": "industry",
@@ -1839,7 +1839,7 @@
      "n": 1,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 8
+     "d": 7
     }
    ],
    "part": "promises",
@@ -1872,7 +1872,7 @@
      "n": 1,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "naval",
@@ -1886,21 +1886,21 @@
      "n": 2,
      "full": "Biological & chemical weapons",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "intel",
      "n": 1,
      "full": "Surveillance, intelligence & espionage",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "weapons",
      "n": 2,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "civair",
@@ -1914,7 +1914,7 @@
      "n": 5,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 11
+     "d": 10
     },
     {
      "g": "land",
@@ -1935,7 +1935,7 @@
      "n": 5,
      "full": "Energy",
      "first": true,
-     "d": 11
+     "d": 10
     },
     {
      "g": "computing",
@@ -1956,14 +1956,14 @@
      "n": 1,
      "full": "Industrial, manufacturing & materials",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "agri",
      "n": 1,
      "full": "Agriculture",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "health",
@@ -2010,7 +2010,7 @@
      "n": 2,
      "full": "Military aircraft",
      "first": true,
-     "d": 9
+     "d": 8
     },
     {
      "g": "milspace",
@@ -2024,7 +2024,7 @@
      "n": 1,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "naval",
@@ -2045,84 +2045,84 @@
      "n": 1,
      "full": "Surveillance, intelligence & espionage",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "weapons",
      "n": 1,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "civair",
      "n": 1,
      "full": "Civil aircraft",
      "first": true,
-     "d": 8
+     "d": 7
     },
     {
      "g": "civspace",
      "n": 3,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "land",
      "n": 6,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 12
+     "d": 10
     },
     {
      "g": "maritime",
      "n": 1,
      "full": "Civil maritime",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "energy",
      "n": 5,
      "full": "Energy",
      "first": true,
-     "d": 11
+     "d": 10
     },
     {
      "g": "computing",
      "n": 7,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 12
+     "d": 11
     },
     {
      "g": "build",
      "n": 3,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "industry",
      "n": 1,
      "full": "Industrial, manufacturing & materials",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "agri",
      "n": 3,
      "full": "Agriculture",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "health",
      "n": 4,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "enviro",
@@ -2136,14 +2136,14 @@
      "n": 1,
      "full": "Organizational & social technologies",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "consumer",
      "n": 2,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 9
+     "d": 8
     }
    ],
    "part": "promises",
@@ -2253,7 +2253,7 @@
      "n": 1,
      "full": "Construction, architecture & infrastructure",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "industry",
@@ -2288,14 +2288,14 @@
      "n": 1,
      "full": "Organizational & social technologies",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "consumer",
      "n": 1,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 8
+     "d": 7
     }
    ],
    "part": "frictions",
@@ -2314,7 +2314,7 @@
      "n": 3,
      "full": "Military aircraft",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "milspace",
@@ -2328,21 +2328,21 @@
      "n": 2,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "naval",
      "n": 2,
      "full": "Naval (military)",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "biochem",
      "n": 1,
      "full": "Biological & chemical weapons",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "intel",
@@ -2356,28 +2356,28 @@
      "n": 3,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "civair",
      "n": 3,
      "full": "Civil aircraft",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "civspace",
      "n": 1,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "land",
      "n": 1,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "maritime",
@@ -2391,7 +2391,7 @@
      "n": 1,
      "full": "Energy",
      "first": true,
-     "d": 8
+     "d": 7
     },
     {
      "g": "computing",
@@ -2426,7 +2426,7 @@
      "n": 1,
      "full": "Health, medicine & biotechnology",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "enviro",
@@ -2466,7 +2466,7 @@
      "n": 1,
      "full": "Military aircraft",
      "first": true,
-     "d": 8
+     "d": 7
     },
     {
      "g": "milspace",
@@ -2660,7 +2660,7 @@
      "n": 2,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "civair",
@@ -2695,14 +2695,14 @@
      "n": 1,
      "full": "Energy",
      "first": true,
-     "d": 8
+     "d": 7
     },
     {
      "g": "computing",
      "n": 1,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 8
+     "d": 7
     },
     {
      "g": "build",
@@ -2716,7 +2716,7 @@
      "n": 3,
      "full": "Industrial, manufacturing & materials",
      "first": false,
-     "d": 10
+     "d": 9
     },
     {
      "g": "agri",
@@ -2795,19 +2795,19 @@
    "fold": false,
    "short": "given up: the core cases, roughly in order of how far each got",
    "claim": "Technologies that were proposed, developed, built or used, and then given up. These make the strongest case that where technology ends up is not inevitable. Roughly in order of how far each got.",
-   "count": 368,
+   "count": 395,
    "cats": [
     {
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 53
+     "count": 78
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 76
+     "count": 77
     },
     {
      "key": "devhell",
@@ -2819,7 +2819,7 @@
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 98
+     "count": 99
     },
     {
      "key": "withered",
@@ -2941,7 +2941,7 @@
    "name": "Crushed seeds",
    "definition": "Technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "def_line": 156,
-   "count": 53,
+   "count": 78,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3012,6 +3012,31 @@
       "STT-0055",
       "STT-0056",
       "STT-0057",
+      "STT-0513",
+      "STT-0514",
+      "STT-0515",
+      "STT-0516",
+      "STT-0517",
+      "STT-0518",
+      "STT-0519",
+      "STT-0520",
+      "STT-0521",
+      "STT-0522",
+      "STT-0523",
+      "STT-0524",
+      "STT-0525",
+      "STT-0526",
+      "STT-0527",
+      "STT-0528",
+      "STT-0529",
+      "STT-0530",
+      "STT-0531",
+      "STT-0532",
+      "STT-0533",
+      "STT-0534",
+      "STT-0535",
+      "STT-0536",
+      "STT-0537",
       "STT-0058"
      ]
     },
@@ -3067,7 +3092,7 @@
    "name": "Abandoned development",
    "definition": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "def_line": 248,
-   "count": 76,
+   "count": 77,
    "domains": [
     {
      "name": "Civil aircraft",
@@ -3136,7 +3161,8 @@
       "STT-0110",
       "STT-0111",
       "STT-0112",
-      "STT-0113"
+      "STT-0113",
+      "STT-0538"
      ]
     },
     {
@@ -3381,7 +3407,7 @@
    "name": "Forlorn prototypes",
    "definition": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "def_line": 518,
-   "count": 98,
+   "count": 99,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3452,6 +3478,7 @@
     {
      "name": "Nuclear & strategic weapons, delivery systems & countermeasures",
      "ids": [
+      "STT-0539",
       "STT-0252",
       "STT-0254",
       "STT-0255",
@@ -4411,13 +4438,13 @@
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 53
+     "count": 78
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 76
+     "count": 77
     },
     {
      "key": "devhell",
@@ -4429,7 +4456,7 @@
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 98
+     "count": 99
     },
     {
      "key": "withered",
@@ -5361,24 +5388,549 @@
   },
   "STT-0057": {
    "id": "STT-0057",
-   "kind": "own",
+   "kind": "split",
    "cat": "crushed",
    "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
    "group": "nuclear",
-   "title": "Numerous proposals for the survivable basing of ICBMs",
-   "label": "",
+   "title": "Survivable ICBM basing: externally mounted on the hull of micro-submarines",
+   "label": "Shallow Underwater Missile (SUM)",
    "qualifier": "",
-   "desc_html": "Including ideas for basing them:",
-   "subs_html": "<ul><li><em>At sea</em>: on micro-submarines, in pods floating on the ocean surface; in '<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\">seabed bottom launchers</a>' in fixed silos anchored at the bottom of the ocean seabed, or on mobile ocean-floor crawler platforms; on large amphibious aircraft</li><li><em>In the air</em>: mounted under wide-body jets or slung under dirigibles</li><li><em>On land</em>: hidden in super-hard '<a href=\"https://archive.org/details/DTIC_ADA091976/page/24/mode/2up\">deep-underground bases</a>' and subterranean tunnels (e.g. <a href=\"https://archive.org/details/DTIC_ADA092013/page/n3/mode/2up\">1,200-1,500m down in bedrock</a>); or in networks of (radar-opaque) pools of water; or on river-going ship barges</li><li><em>On vehicles</em>: mounted on <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2723\">'Big Wheel' off-road monster trucks</a>, <a href=\"https://news.usni.org/2013/10/02/floating-shell-game-tom-clancys-1982-plan-fire-nuclear-weapons-hovercraft\">modified assault hovercraft</a> or purpose-built <a href=\"https://x.com/UnwantedBlog/status/1839167165280215087\">giant armoured hovercraft</a></li><li><em>In space</em>: in orbit; secreted in <a href=\"https://www.thespacereview.com/article/3826/1\">missile bases on the moon</a>; <a href=\"https://archive.org/details/issn_77-100107\">hidden</a> <a href=\"https://nss.org/reaching-for-the-high-frontier-chapter-11/\">in deep space</a></li></ul>",
+   "desc_html": "ICBMs externally mounted on the hull of cheap micro-submarines, the 'Shallow Underwater Missile (SUM)' concept (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://apps.dtic.mil/sti/tr/pdf/ADA956443.pdf\" title=\"survivable basing of ICBMs\">DTIC</a>, <a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\" title=\"seabed bottom launchers\">SIPRI</a>, Internet Archive <a href=\"https://archive.org/details/DTIC_ADA091976/page/24/mode/2up\" title=\"deep-underground bases\">1</a> <a href=\"https://archive.org/details/DTIC_ADA092013/page/n3/mode/2up\" title=\"1,200-1,500m down in bedrock\">2</a> <a href=\"https://archive.org/details/issn_77-100107\" title=\"hidden\">3</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2723\" title=\"&#x27;Big Wheel&#x27; off-road monster trucks\">Aerospace Projects Review</a>, <a href=\"https://news.usni.org/2013/10/02/floating-shell-game-tom-clancys-1982-plan-fire-nuclear-weapons-hovercraft\" title=\"modified assault hovercraft\">USNI News</a>, <a href=\"https://x.com/UnwantedBlog/status/1839167165280215087\" title=\"giant armored hovercraft\">X</a>, <a href=\"https://www.thespacereview.com/article/3826/1\" title=\"missile bases on the moon\">The Space Review</a>, <a href=\"https://nss.org/reaching-for-the-high-frontier-chapter-11/\" title=\"in deep space\">National Space Society</a>",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0513": {
+   "id": "STT-0513",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: floating surface pods",
+   "label": "Hydra",
+   "qualifier": "",
+   "desc_html": "Survivable ICBM basing in pods floating on the ocean surface ('Hydra' concept) (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0514": {
+   "id": "STT-0514",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: fixed seabed silos",
+   "label": "Orca",
+   "qualifier": "",
+   "desc_html": "Survivable ICBM basing on '<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\">seabed bottom launchers</a>', i.e. in fixed silos or capsules anchored at the bottom of the ocean seabed, capable of unmooring and floating to the surface for launch ('ORCA concept') (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\" title=\"seabed bottom launchers\">SIPRI</a>, <a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0515": {
+   "id": "STT-0515",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: mobile ocean-floor crawlers",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "On mobile ocean-floor crawler platforms (<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\">SIPRI Yearbook 1969/70</a>) (<a href=\"https://academic.oup.com/isq/article/70/4/sqag079/8845586\">Canfil, 2026</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\" title=\"SIPRI Yearbook 1969/70\">SIPRI</a>, <a href=\"https://academic.oup.com/isq/article/70/4/sqag079/8845586\" title=\"Canfil, 2026\">Oxford University Press</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0516": {
+   "id": "STT-0516",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: large amphibious aircraft",
+   "label": "Sea Sitter",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0517": {
+   "id": "STT-0517",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: under modified wide-body jets",
+   "label": "'Wide-Body-Jet (W.B.J.)'",
+   "qualifier": "",
+   "desc_html": "Survivable ICBM basing, missiles mounted under &amp; air-launched from wide-body jets that are modified from existing aircraft (747, C-5A) (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0518": {
+   "id": "STT-0518",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: under dirigibles",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "Slung under dirigibles (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0519": {
+   "id": "STT-0519",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: deep-underground bases",
+   "label": "'Deep-Based Missile (DBM)'",
+   "qualifier": "",
+   "desc_html": "Hidden in super-hard '<a href=\"https://archive.org/details/DTIC_ADA091976/page/24/mode/2up\">deep-underground bases</a>' and subterranean tunnels (e.g. <a href=\"https://archive.org/details/DTIC_ADA092013/page/n3/mode/2up\">1,200-1,500m down in bedrock</a>) (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "Internet Archive <a href=\"https://archive.org/details/DTIC_ADA091976/page/24/mode/2up\" title=\"deep-underground bases\">1</a> <a href=\"https://archive.org/details/DTIC_ADA092013/page/n3/mode/2up\" title=\"1,200-1,500m down in bedrock\">2</a> <a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">3</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0520": {
+   "id": "STT-0520",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: radar-opaque pools of water",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "In networks of (radar-opaque) pools of water (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0521": {
+   "id": "STT-0521",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: river barges",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "On river-going ship barges moving randomly along inland and coastal waterways (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0522": {
+   "id": "STT-0522",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: off-road heavy trucks",
+   "label": "'Big Wheel'",
+   "qualifier": "",
+   "desc_html": "Mounted on <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2723\">'Big Wheel' off-road trucks</a> (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2723\" title=\"&#x27;Big Wheel&#x27; off-road trucks\">Aerospace Projects Review</a>, <a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0523": {
+   "id": "STT-0523",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: modified assault hovercraft",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://news.usni.org/2013/10/02/floating-shell-game-tom-clancys-1982-plan-fire-nuclear-weapons-hovercraft\" title=\"modified assault hovercraft\">USNI News</a>, <a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0524": {
+   "id": "STT-0524",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: giant armoured hovercraft",
+   "label": "'Ground Effect Machine (GEM)'",
+   "qualifier": "",
+   "desc_html": "Purpose-built <a href=\"https://x.com/UnwantedBlog/status/1839167165280215087\">giant armoured hovercraft</a> (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://x.com/UnwantedBlog/status/1839167165280215087\" title=\"giant armored hovercraft\">X</a>, <a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0525": {
+   "id": "STT-0525",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: launched into holding orbit on warning",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "Launched into holding orbit on warning (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>). Though note, this concept has overlap with the idea of fractional orbital bombardment systems, which the Soviet Union did deploy (R-36O, operational from 1968, withdrawn by 1983).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0526": {
+   "id": "STT-0526",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: missile bases on the Moon",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "Secreted in <a href=\"https://www.thespacereview.com/article/3826/1\">missile bases on the moon</a>",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.thespacereview.com/article/3826/1\" title=\"missile bases on the moon\">The Space Review</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0527": {
+   "id": "STT-0527",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: hidden in deep space",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://archive.org/details/issn_77-100107\" title=\"hidden\">Internet Archive</a>, <a href=\"https://nss.org/reaching-for-the-high-frontier-chapter-11/\" title=\"in deep space\">National Space Society</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0528": {
+   "id": "STT-0528",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: ocean-going surface ships",
+   "label": "Ship-Ocean",
+   "qualifier": "",
+   "desc_html": "On special surface ships cruising the high seas (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0529": {
+   "id": "STT-0529",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: short-takeoff aircraft",
+   "label": "STOL",
+   "qualifier": "",
+   "desc_html": "On short-takeoff aircraft carrying one missile each, dispersed across many airfields (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0530": {
+   "id": "STT-0530",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: vertical-takeoff aircraft",
+   "label": "VTOL",
+   "qualifier": "",
+   "desc_html": "On small vertical-takeoff aircraft, each carrying a single-warhead missile (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0531": {
+   "id": "STT-0531",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: thousands of small missiles in scattered silos",
+   "label": "Midgetman (1980 concept)",
+   "qualifier": "",
+   "desc_html": "As thousands of small single-warhead missiles, each in a scattered silo of its own (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>). \"The 1972 Interim SALT agreement and the SALT II negotiating process limits the number of strategic launchers of all kinds to 2,250. For this reason, Midgetman was not considered as a viable alternative to M-X.\"",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0532": {
+   "id": "STT-0532",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: silos in hard rock",
+   "label": "Hard Rock Silo",
+   "qualifier": "",
+   "desc_html": "In missile silos drilled into granite outcrops (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0533": {
+   "id": "STT-0533",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: silos under south-facing cliffs",
+   "label": "South Side Basing",
+   "qualifier": "",
+   "desc_html": "In silos dug at the foot of south-facing mesas and cliffs (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0534": {
+   "id": "STT-0534",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: capsules buried in sand-filled shafts",
+   "label": "Sandy Silo",
+   "qualifier": "",
+   "desc_html": "In capsules buried in sand-filled shafts, floated up through the fluidised sand to launch (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0535": {
+   "id": "STT-0535",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: dash to shelter",
+   "label": "Dash to Shelter",
+   "qualifier": "",
+   "desc_html": "On transporters held at a central base, dashing on warning to one of several thousand hardened shelters (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0536": {
+   "id": "STT-0536",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: warheads shuffled between many interchangeable boosters",
+   "label": "Mobile Front End",
+   "qualifier": "",
+   "desc_html": "With only the missile's front end (guidance and warheads) shuttled among silos that each hold a booster (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
+  "STT-0537": {
+   "id": "STT-0537",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: Minuteman shuffled among many silos",
+   "label": "Minuteman/MPS",
+   "qualifier": "",
+   "desc_html": "By shuffling existing Minuteman III missiles among several thousand silos, old and new (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
   },
   "STT-0058": {
    "id": "STT-0058",
@@ -6577,6 +7129,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0538": {
+   "id": "STT-0538",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: M-X missiles hidden among multiple protective shelters",
+   "label": "M-X/MPS",
+   "qualifier": "",
+   "desc_html": "By hiding 200 M-X missiles among 4,600 horizontal shelters ('multiple protective shelters'), the scheme the Carter administration adopted and President Reagan cancelled on 2 October 1981 (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>; <a href=\"https://www.presidency.ucsb.edu/node/247833\">Reagan, 1981</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>, <a href=\"https://www.presidency.ucsb.edu/node/247833\" title=\"Reagan, 1981\">presidency.ucsb.edu</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
+  },
   "STT-0114": {
    "id": "STT-0114",
    "kind": "own",
@@ -7199,9 +7772,9 @@
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Project_Mohole\" title=\"Ocean-floor drilling through the Earth&#x27;s crust to the Moho discontinuity (mantle)\">Wikipedia</a>, <a href=\"https://www.nationalacademies.org/cdn/materials/9fb9120b-1097-490d-b87f-51c67e7fa0aa\" title=\"nationalacademies.org, 1999\">nationalacademies.org</a>",
-   "sel": "Matthijs",
-   "text_by": "AI draft, approved by Matthijs",
-   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "sel": "Benjamin Brady's agents",
+   "text_by": "AI draft by the agents, approved by Matthijs",
+   "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
    "reviewed": "2026-11-27",
    "added_at": "2026-11-28T20:48Z",
    "changed_at": "2026-11-28T20:48Z",
@@ -9180,6 +9753,27 @@
    "added_at": "",
    "changed_at": "2026-12-02T21:38Z",
    "reviewed_at": "2026-12-02T21:38Z"
+  },
+  "STT-0539": {
+   "id": "STT-0539",
+   "kind": "split",
+   "cat": "forlorn",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Survivable ICBM basing: moving along covered trenches",
+   "label": "Covered Trench; Hybrid Trench",
+   "qualifier": "",
+   "desc_html": "On launchers moving unseen along long covered trenches; in the late 1970s the Air Force had trench-laying machines and roof-breakout mechanisms built and demonstrated, then dropped the concept (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>; <a href=\"https://www.minutemanmissile.com/documents/EnvironmentalImpactStatementMXBuriedTrenchConstruction.pdf\">Air Force, 1977</a>; <a href=\"https://www.onemine.org/documents/the-mx-trench-construction-project\">Riddle, 1979</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>, <a href=\"https://www.minutemanmissile.com/documents/EnvironmentalImpactStatementMXBuriedTrenchConstruction.pdf\" title=\"Air Force, 1977\">minutemanmissile.com</a>, <a href=\"https://www.onemine.org/documents/the-mx-trench-construction-project\" title=\"Riddle, 1979\">onemine.org</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-02T21:53Z",
+   "reviewed_at": "2026-12-02T21:53Z"
   },
   "STT-0252": {
    "id": "STT-0252",
@@ -12841,10 +13435,10 @@
    "cat": "falsedawn",
    "dom": "Health & medicine",
    "group": "health",
-   "title": "GPL-1 class of drugs for diabetes and obesity",
+   "title": "GLP-1 class of drugs for diabetes and obesity",
    "label": "",
    "qualifier": "",
-   "desc_html": "The <a href=\"https://muse.jhu.edu/article/936213\">GLP-1 class of drugs</a> for diabetes and obesity",
+   "desc_html": "",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://muse.jhu.edu/article/936213\" title=\"GLP-1 class of drugs\">Project MUSE</a>",
@@ -12853,7 +13447,7 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:53Z",
    "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0333": {
@@ -13597,10 +14191,10 @@
    "cat": "deadends",
    "dom": "Surveillance, intelligence & espionage",
    "group": "intel",
-   "title": "Psychic and telephatic remote viewing for military intelligence",
+   "title": "Psychic and telepathic remote viewing for military intelligence",
    "label": "",
    "qualifier": "",
-   "desc_html": "Psychic and telepathic remote viewing for military intelligence; the CIA began funding various programmes from the early 1970s in response to claims that the Soviet programme had produced results in 'psychotronic' research, such as its own remote viewing research ('SCANATE'), started in 1972. A 1973 <a href=\"https://www.wired.com/2007/12/rand-russians-t/\">RAND Corporation report</a> <a href=\"https://gizmodo.com/the-10-maddest-of-the-mad-science-projects-funded-by-da-1597799224\">examining</a> Soviet \"advances\" in the fields of telepathy, precognition, telekinesis and dermo-optics (the \"dermal sensing of visual information\") prompted further attention; the <a href=\"https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)\">Stargate</a> unit itself was established in 1977; in 1991 all the various projects were consolidated and collectively renamed as the \"Stargate Project\". The project was terminated and declassified in 1995 after a CIA review concluded that it was never useful in any intelligence operation.",
+   "desc_html": "The CIA began funding various programmes from the early 1970s in response to claims that the Soviet programme had produced results in 'psychotronic' research, such as its own remote viewing research ('SCANATE'), started in 1972. A 1973 <a href=\"https://www.wired.com/2007/12/rand-russians-t/\">RAND Corporation report</a> <a href=\"https://gizmodo.com/the-10-maddest-of-the-mad-science-projects-funded-by-da-1597799224\">examining</a> Soviet \"advances\" in the fields of telepathy, precognition, telekinesis and dermo-optics (the \"dermal sensing of visual information\") prompted further attention; the <a href=\"https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)\">Stargate</a> unit itself was established in 1977; in 1991 all the various projects were consolidated and collectively renamed as the \"Stargate Project\". The project was terminated and declassified in 1995 after a CIA review concluded that it was never useful in any intelligence operation.",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://www.wired.com/2007/12/rand-russians-t/\" title=\"RAND Corporation report\">Wired</a>, <a href=\"https://gizmodo.com/the-10-maddest-of-the-mad-science-projects-funded-by-da-1597799224\" title=\"examining\">gizmodo.com</a>, <a href=\"https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)\" title=\"Stargate\">Wikipedia</a>",
@@ -13609,7 +14203,7 @@
    "by_line": "Written by me, revised after a source check",
    "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:53Z",
    "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0154": {
@@ -14038,10 +14632,10 @@
    "cat": "underpowered",
    "dom": "Civil maritime",
    "group": "maritime",
-   "title": "Fletner rotor sails",
+   "title": "Flettner rotor sails",
    "label": "",
    "qualifier": "",
-   "desc_html": "<a href=\"https://www.bbc.com/news/articles/c1dqznvxylqo\">Flettner rotor sails</a>",
+   "desc_html": "",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://www.bbc.com/news/articles/c1dqznvxylqo\" title=\"Flettner rotor sails\">BBC</a>",
@@ -14050,7 +14644,7 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:53Z",
    "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0354": {
