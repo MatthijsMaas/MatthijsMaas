@@ -20,6 +20,15 @@
   var count = document.getElementById('stt-count');
   var cause = document.getElementById('stt-cause');
   var total = cases.length;
+  // Parts (2 Dec 2026): the list is in four parts; parts II to IV are <details>, shut until the reader opens them.
+  // Anything that points into a shut part opens it: a filter or search with matches there, a click in the figure or
+  // the corner menu, a link to a case or category, 'Show these', 'Open all', printing. A part opened this way stays open.
+  var parts = Array.prototype.slice.call(document.querySelectorAll('.stt-part'));
+  function openPartOf(el) {
+    var p = el && el.closest ? el.closest('details.stt-part') : null;
+    if (p && !p.open) { p.open = true; return true; }
+    return false;
+  }
 
   // Search covers title, label and description, not the sources and authorship line.
   cases.forEach(function (c) {
@@ -159,13 +168,22 @@
       c.classList.toggle('stt-hidden', !ok);
       if (ok) shown++;
     });
-    each('h3.stt-dom', function (h) {
+    each('.stt-dom', function (h) {
       var el = h.nextElementSibling, any = false;
       while (el && el.classList.contains('stt-case')) { if (!el.classList.contains('stt-hidden')) any = true; el = el.nextElementSibling; }
       h.classList.toggle('stt-hidden', !any);
     });
+    var filtering = !!(state.cat || state.group || state.by || state.q || state.cause || state.fresh);
     each('section.stt-cat', function (s) {
-      s.classList.toggle('stt-hidden', !s.querySelector('.stt-case:not(.stt-hidden)'));
+      // a category without cases shows its definition in the full list, and steps aside while a filter or search is on
+      if (s.classList.contains('stt-cat-empty')) s.classList.toggle('stt-hidden', filtering);
+      else s.classList.toggle('stt-hidden', !s.querySelector('.stt-case:not(.stt-hidden)'));
+    });
+    parts.forEach(function (p) {
+      var n = p.querySelectorAll('.stt-case:not(.stt-hidden)').length, cnt = p.querySelector('.stt-partcount');
+      p.classList.toggle('stt-hidden', !n);
+      if (cnt) cnt.textContent = n;
+      if (filtering && n && p.tagName === 'DETAILS') p.open = true;
     });
     shapeMatrix();
     each('.stt-matrix tr[data-cat]', function (r) { r.classList.toggle('on', r.dataset.cat === state.cat); });
@@ -216,6 +234,14 @@
   if (cause) cause.addEventListener('change', function () { state.cause = cause.value; apply(); });
   var clear = document.getElementById('stt-clear');
   if (clear) clear.addEventListener('click', function () { state = { cat: '', group: '', by: '', q: '', cause: '' }; qs.forEach(function (box) { box.value = ''; }); if (by) by.value = ''; if (cause) cause.value = ''; apply(); });
+  // A row of the figure without cases is a link to its definition in the list. That definition steps aside while a
+  // filter or search is on, so the filters are cleared first.
+  each('.stt-matrix a.stt-row-empty', function (a) {
+    a.addEventListener('click', function () {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t && t.classList.contains('stt-hidden') && clear) clear.click();
+    });
+  });
   // Open all / Close all: the button above the list and the one in the corner bar share one state. They act on the
   // entries the filters show, and the label follows what is open, including entries opened or closed by hand.
   var foldBtns = Array.prototype.slice.call(document.querySelectorAll('.stt-fold-all'));
@@ -240,6 +266,7 @@
         var r = s[i].getBoundingClientRect();
         if (r.bottom > 0) { anchor = s[i]; before = r.top; break; }
       }
+      if (open) parts.forEach(function (p) { if (p.tagName === 'DETAILS' && !p.classList.contains('stt-hidden')) p.open = true; });
       s.forEach(function (d) { d.open = open; });
       if (anchor && b.closest('.stt-dock')) window.scrollBy(0, anchor.getBoundingClientRect().top - before);
       syncFold();
@@ -257,7 +284,8 @@
   // Printing (or saving as PDF from the browser) shows every entry the filters show, then restores the page.
   var openedForPrint = [];
   window.addEventListener('beforeprint', function () {
-    openedForPrint = shownDetails().filter(function (d) { return !d.open; });
+    openedForPrint = shownDetails().concat(parts.filter(function (p) { return p.tagName === 'DETAILS' && !p.classList.contains('stt-hidden'); }))
+      .filter(function (d) { return !d.open; });
     openedForPrint.forEach(function (d) { d.open = true; });
   });
   window.addEventListener('afterprint', function () {
@@ -306,6 +334,7 @@
     function visible() { return sections.filter(function (s) { return !s.classList.contains('stt-hidden'); }); }
     function go(s, focus) {
       if (!s) return;
+      openPartOf(s);
       pinned = s; pinnedAt = Date.now();
       s.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
       window.setTimeout(onScroll, hold + 100);   // re-check once the scroll has had time to finish
@@ -322,10 +351,14 @@
       dock.classList.toggle('on', on);
       if (!on && !panel.hidden) setOpen(false);
       var vh = window.innerHeight, vis = visible(), line = vh * 0.3, idx = -1;
-      for (var i = 0; i < vis.length; i++) { if (vis[i].getBoundingClientRect().top <= line) idx = i; else break; }
+      // a category inside a shut part has no box on the page: it is skipped here, and reached with next or the menu
+      for (var i = 0; i < vis.length; i++) {
+        if (!vis[i].getClientRects().length) continue;
+        if (vis[i].getBoundingClientRect().top <= line) idx = i; else break;
+      }
       var atBottom = window.scrollY + vh >= document.documentElement.scrollHeight - 4;
       if (atBottom) {   // at the end of the page, the last category on screen is the current one
-        for (var j = vis.length - 1; j > idx; j--) { if (vis[j].getBoundingClientRect().top < vh * 0.85) { idx = j; break; } }
+        for (var j = vis.length - 1; j > idx; j--) { if (vis[j].getClientRects().length && vis[j].getBoundingClientRect().top < vh * 0.85) { idx = j; break; } }
       }
       if (pinned) {
         var pi = vis.indexOf(pinned), r = pinned.getBoundingClientRect();
@@ -374,20 +407,28 @@
         if (!a) return;
         var n = s.querySelectorAll('.stt-case:not(.stt-hidden)').length;
         a.querySelector('.n').textContent = n;
-        a.classList.toggle('none', !n);
-        if (n) { a.removeAttribute('tabindex'); a.removeAttribute('aria-disabled'); }
+        var reach = s.classList.contains('stt-cat-empty') ? !s.classList.contains('stt-hidden') : !!n;   // an empty category: reachable while its definition shows
+        a.classList.toggle('none', !reach);
+        if (reach) { a.removeAttribute('tabindex'); a.removeAttribute('aria-disabled'); }
         else { a.setAttribute('tabindex', '-1'); a.setAttribute('aria-disabled', 'true'); }
       });
       onScroll();
     });
+    parts.forEach(function (p) { p.addEventListener('toggle', onScroll); });
     update();
   })();
 
   function openFromHash() {
     var id = (location.hash || '').slice(1);
+    if (/^(cat|part)-[a-z]+$/.test(id)) {   // a category or part: open the part it is in, then go there
+      var t = document.getElementById(id);
+      if (t && (openPartOf(t) || (t.tagName === 'DETAILS' && !t.open && (t.open = true)))) t.scrollIntoView({ block: 'start' });
+      return;
+    }
     if (!/^stt-\d{4}$/.test(id)) return;
     var c = document.getElementById(id);
     if (!c) return;
+    openPartOf(c);
     var d = c.querySelector('details');
     if (d) d.open = true;
     c.scrollIntoView({ block: 'center' });
