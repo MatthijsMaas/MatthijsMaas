@@ -275,3 +275,49 @@ p.stt-listkey { margin: 0.1rem 0 0.35rem; font-size: 0.92rem; }
 }
 @media (prefers-reduced-motion: reduce) { .stt-catrail span { transition: none; } }
 @media print { .stt-catrail { display: none !important; } }
+
+/* ---- Clusters (2 Dec 2026, mock-up): the figure and the list follow data/stt_clusters.yaml. Group I is a ladder of
+   stages, numbered; groups II to IV are themes, set smaller and folded shut in the list. ---- */
+.stt-clusters td.step { width: 1.5rem; padding: 0 0.5rem 0 0; text-align: right; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--stt-faint); }
+.stt-clusters tr.stt-clhead > th { text-align: left; padding: 1.05rem 0 0.4rem 0; border-top: 1px solid var(--stt-rule); white-space: nowrap; }
+.stt-clusters tbody tr.stt-clhead:first-child > th { border-top: 0; padding-top: 0.2rem; }
+.stt-clnum { display: inline-block; min-width: 1.5rem; padding-right: 0.5rem; text-align: right; font-size: 0.8rem; letter-spacing: 0.08em; color: var(--stt-faint); }
+.stt-clname { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.stt-clclaim { font-style: italic; color: var(--stt-faint); padding-left: 0.6rem; }
+.stt-clusters tr.sup td.glyph { border-left-color: transparent; }
+.stt-clusters tr.sup td.glyph .stt-glyph { width: 96px; height: 32px; opacity: 0.85; }
+.stt-clusters tr.sup button.stt-row, .stt-clusters tr.sup .stt-row-empty { font-size: 0.9rem; padding-top: 0.18rem; padding-bottom: 0.18rem; }
+.stt-clusters tr.sup td.cell { height: 1.85rem; }
+.stt-clusters .stt-row-empty { box-sizing: border-box; }
+.stt-clhead-in { display: inline-block; position: sticky; left: 0; }
+@media (max-width: 760px) { .stt-clusters td.step { display: none; } .stt-clclaim { display: block; padding: 0.15rem 0 0 0; }
+    .stt-clhead-in { max-width: 82vw; white-space: normal; } .stt-clnum { min-width: 0; } }
+
+.stt-part { margin-top: 3.2rem; padding-top: 0.9rem; background: linear-gradient(var(--stt-rule), var(--stt-rule)) top left / 88% 1px no-repeat; }   /* a rule as wide as the text and its margin column */
+@media (max-width: 760px) { .stt-part { background-size: 100% 1px; } }
+.stt-part-main { margin-top: 1.4rem; }
+.stt-parthead { display: grid; grid-template-columns: 55% 5.5% 27.5%; align-items: start; }
+.stt-parttitle-wrap { grid-column: 1; grid-row: 1; }
+h2.stt-parttitle { font-style: normal; font-size: 2.3rem; line-height: 1.1; margin: 0.3rem 0 0.4rem; }
+.stt-partnum { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--stt-faint); margin-bottom: 0.45rem; }
+p.stt-partclaim { grid-column: 3; grid-row: 1 / span 2; width: auto; font-size: 1.05rem; line-height: 1.45; margin: 0; padding-top: 1.75rem; }
+p.stt-partcats { width: auto; font-size: 1.1rem; line-height: 1.5; margin: 0.2rem 0 0.5rem; }
+.stt-partcats .n { font-size: 0.85em; color: var(--stt-faint); }
+p.stt-partcue { grid-column: 1; grid-row: 2; width: auto; margin: 0.5rem 0 0.2rem; font-size: 1rem; line-height: 1.3; }
+.stt-partcue-btn { display: inline-block; padding: 0.22rem 0.75rem; border: 1px solid var(--stt-rule); border-radius: 6px; }
+.stt-partcue-btn::before { content: "Show these cases"; }
+details.stt-part[open] > summary .stt-partcue-btn::before { content: "Hide these cases"; }
+details.stt-part > summary { display: block; list-style: none; cursor: pointer; }
+details.stt-part > summary::-webkit-details-marker { display: none; }
+details.stt-part > summary:hover .stt-partcue-btn, details.stt-part > summary:focus-visible .stt-partcue-btn { color: var(--stt-accent); border-color: var(--stt-accent); }
+details.stt-part > summary:focus { outline: none; }
+details.stt-part[open] > summary .stt-partcats { display: none; }
+details.stt-part:not([open]) { padding-bottom: 0.6rem; }
+.stt-part .stt-cat:first-of-type { margin-top: 1.6rem; }
+@media (max-width: 760px) {
+    .stt-parthead { grid-template-columns: 1fr; }
+    .stt-parttitle-wrap, p.stt-partclaim, p.stt-partcue { grid-column: 1; grid-row: auto; }
+    p.stt-partclaim { padding-top: 0; margin-bottom: 0.3rem; }
+    h2.stt-parttitle { font-size: 1.9rem; }
+}
+@media print { details.stt-part > summary .stt-partcue { display: none; } }

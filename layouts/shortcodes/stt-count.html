@@ -3,11 +3,13 @@
      {{< stt-count "lost" >}}       the technologies abandoned or never (yet) realised (the export's LOST_CATS);
      {{< stt-count "reserve" >}}    cases in the full list (the master) that are not on the page yet;
      {{< stt-count "list" >}}       cases in the full list: on the page plus in reserve;
-     {{< stt-count "candidates" >}} candidate cards for new cases on the review desk, not yet decided. */ -}}
+     {{< stt-count "candidates" >}} candidate cards for new cases on the review desk, not yet decided;
+     {{< stt-count "core" >}}       cases in the first cluster of data/stt_clusters.yaml (counted here, not by the export). */ -}}
 {{- $m := site.Data.shorn_tech_tree.meta -}}
 {{- $n := $m.n_cases -}}
 {{- if eq (.Get 0) "lost" }}{{ $n = $m.n_lost }}{{ end -}}
 {{- if eq (.Get 0) "reserve" }}{{ $n = $m.n_reserve }}{{ end -}}
 {{- if eq (.Get 0) "list" }}{{ $n = $m.n_list }}{{ end -}}
 {{- if eq (.Get 0) "candidates" }}{{ $n = $m.n_candidates }}{{ end -}}
+{{- if eq (.Get 0) "core" }}{{ $n = 0 }}{{ $core := index site.Data.stt_clusters.clusters 0 }}{{ range site.Data.shorn_tech_tree.categories }}{{ if in $core.cats .key }}{{ $n = add $n .count }}{{ end }}{{ end }}{{ end -}}
 {{- lang.NumFmt 0 $n "- . ," -}}
