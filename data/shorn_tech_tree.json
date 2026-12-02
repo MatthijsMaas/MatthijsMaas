@@ -3,21 +3,21 @@
   "version": "0.1",
   "date": "2026-11-20",
   "updated": "2026-12-02",
-  "n_cases": 505,
+  "n_cases": 511,
   "n_own": 441,
-  "n_core": 362,
+  "n_core": 368,
   "n_fields": 3,
-  "n_desk": 64,
-  "n_unchecked": 255,
+  "n_desk": 70,
+  "n_unchecked": 242,
   "n_text_own": 443,
-  "n_text_rewritten": 33,
-  "n_text_ai": 29,
-  "n_found_agents": 6,
-  "n_milaero": 302,
+  "n_text_rewritten": 34,
+  "n_text_ai": 34,
+  "n_found_agents": 9,
+  "n_milaero": 304,
   "n_reserve": 346,
-  "n_list": 851,
-  "n_candidates": 562,
-  "edition": "2026-11-30T09:58Z"
+  "n_list": 857,
+  "n_candidates": 585,
+  "edition": "2026-12-02T21:38Z"
  },
  "tiers": [
   {
@@ -179,7 +179,7 @@
   {
    "cat": "crushed",
    "name": "Crushed seeds",
-   "total": 50,
+   "total": 53,
    "cells": [
     {
      "g": "milair",
@@ -232,17 +232,17 @@
     },
     {
      "g": "civair",
-     "n": 2,
+     "n": 4,
      "full": "Civil aircraft",
      "first": true,
-     "d": 9
+     "d": 10
     },
     {
      "g": "civspace",
-     "n": 7,
+     "n": 8,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 12
+     "d": 13
     },
     {
      "g": "land",
@@ -635,7 +635,7 @@
   {
    "cat": "forlorn",
    "name": "Forlorn prototypes",
-   "total": 97,
+   "total": 98,
    "cells": [
     {
      "g": "milair",
@@ -702,7 +702,7 @@
     },
     {
      "g": "land",
-     "n": 9,
+     "n": 10,
      "full": "Transport & land vehicles",
      "first": false,
      "d": 13
@@ -787,7 +787,7 @@
   {
    "cat": "withered",
    "name": "Withdrawn technologies",
-   "total": 86,
+   "total": 87,
    "cells": [
     {
      "g": "milair",
@@ -924,10 +924,10 @@
     },
     {
      "g": "consumer",
-     "n": 10,
+     "n": 11,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 13
+     "d": 14
     }
    ],
    "part": "core",
@@ -939,7 +939,7 @@
   {
    "cat": "inferior",
    "name": "Inferior leaps",
-   "total": 1,
+   "total": 2,
    "cells": [
     {
      "g": "milair",
@@ -1006,10 +1006,10 @@
     },
     {
      "g": "land",
-     "n": 0,
+     "n": 1,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 0
+     "d": 8
     },
     {
      "g": "maritime",
@@ -1547,7 +1547,7 @@
   {
    "cat": "falsedawn",
    "name": "False dawns",
-   "total": 30,
+   "total": 31,
    "cells": [
     {
      "g": "milair",
@@ -1600,10 +1600,10 @@
     },
     {
      "g": "civair",
-     "n": 3,
+     "n": 2,
      "full": "Civil aircraft",
      "first": true,
-     "d": 10
+     "d": 9
     },
     {
      "g": "civspace",
@@ -1614,7 +1614,7 @@
     },
     {
      "g": "land",
-     "n": 3,
+     "n": 4,
      "full": "Transport & land vehicles",
      "first": false,
      "d": 10
@@ -1635,10 +1635,10 @@
     },
     {
      "g": "computing",
-     "n": 4,
+     "n": 5,
      "full": "Computing, digital & communications",
      "first": false,
-     "d": 10
+     "d": 11
     },
     {
      "g": "build",
@@ -2003,7 +2003,7 @@
   {
    "cat": "underpowered",
    "name": "Underpowered impact",
-   "total": 43,
+   "total": 42,
    "cells": [
     {
      "g": "milair",
@@ -2140,10 +2140,10 @@
     },
     {
      "g": "consumer",
-     "n": 3,
+     "n": 2,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 10
+     "d": 9
     }
    ],
    "part": "promises",
@@ -2285,17 +2285,17 @@
     },
     {
      "g": "social",
-     "n": 2,
+     "n": 1,
      "full": "Organizational & social technologies",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "consumer",
-     "n": 0,
+     "n": 1,
      "full": "Consumer products & novelties",
      "first": false,
-     "d": 0
+     "d": 8
     }
    ],
    "part": "frictions",
@@ -2795,13 +2795,13 @@
    "fold": false,
    "short": "given up: the core cases, roughly in order of how far each got",
    "claim": "Technologies that were proposed, developed, built or used, and then given up. These make the strongest case that where technology ends up is not inevitable. Roughly in order of how far each got.",
-   "count": 362,
+   "count": 368,
    "cats": [
     {
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 50
+     "count": 53
     },
     {
      "key": "abandoned",
@@ -2819,19 +2819,19 @@
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 97
+     "count": 98
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 86
+     "count": 87
     },
     {
      "key": "inferior",
      "name": "Inferior leaps",
      "slug": "inferior-leaps",
-     "count": 1
+     "count": 2
     },
     {
      "key": "lost",
@@ -2848,7 +2848,7 @@
    "fold": true,
    "short": "stalled or set aside for a long time, then taken up after all",
    "claim": "Ideas and technologies that stalled, or were set aside, for a long time before they took off. They speak to the view that a delayed technology arrives in the end.",
-   "count": 32,
+   "count": 33,
    "cats": [
     {
      "key": "overhanging",
@@ -2866,7 +2866,7 @@
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 30
+     "count": 31
     }
    ]
   },
@@ -2877,7 +2877,7 @@
    "fold": true,
    "short": "announced with fanfare; hit a wall, or delivered far less",
    "claim": "Proposals announced with much fanfare that ran into fundamental limits, were mostly about the fanfare, or arrived with far less effect than promised. Not every proposed technology was a serious plan to build something, and advocates err too.",
-   "count": 82,
+   "count": 81,
    "cats": [
     {
      "key": "performative",
@@ -2895,7 +2895,7 @@
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 43
+     "count": 42
     }
    ]
   },
@@ -2941,7 +2941,7 @@
    "name": "Crushed seeds",
    "definition": "Technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "def_line": 156,
-   "count": 50,
+   "count": 53,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -2955,7 +2955,9 @@
      "name": "Civil aircraft",
      "ids": [
       "STT-0024",
-      "STT-0025"
+      "STT-0025",
+      "STT-0311",
+      "STT-0507"
      ]
     },
     {
@@ -2985,7 +2987,8 @@
       "STT-0042",
       "STT-0043",
       "STT-0044",
-      "STT-0494"
+      "STT-0494",
+      "STT-0508"
      ]
     },
     {
@@ -3378,7 +3381,7 @@
    "name": "Forlorn prototypes",
    "definition": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "def_line": 518,
-   "count": 97,
+   "count": 98,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3391,7 +3394,8 @@
       "STT-0216",
       "STT-0217",
       "STT-0218",
-      "STT-0219"
+      "STT-0219",
+      "STT-0509"
      ]
     },
     {
@@ -3418,7 +3422,6 @@
      "name": "Military aircraft",
      "ids": [
       "STT-0235",
-      "STT-0236",
       "STT-0238",
       "STT-0239",
       "STT-0240",
@@ -3429,7 +3432,8 @@
       "STT-0245",
       "STT-0246",
       "STT-0247",
-      "STT-0237"
+      "STT-0237",
+      "STT-0236"
      ]
     },
     {
@@ -3573,7 +3577,7 @@
    "name": "Withdrawn technologies",
    "definition": "Technologies that saw only (very) limited societal adoption or deployment before being (almost or entirely) phased out, without being replaced by a successor technology that obviously outperforms them.",
    "def_line": 871,
-   "count": 86,
+   "count": 87,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3753,7 +3757,8 @@
       "STT-0337",
       "STT-0463",
       "STT-0464",
-      "STT-0462"
+      "STT-0462",
+      "STT-0382"
      ]
     }
    ],
@@ -3767,8 +3772,14 @@
    "name": "Inferior leaps",
    "definition": "Competitions where a worse technology won, temporarily or persistently.",
    "def_line": 98,
-   "count": 1,
+   "count": 2,
    "domains": [
+    {
+     "name": "Transport & land vehicles",
+     "ids": [
+      "STT-0510"
+     ]
+    },
     {
      "name": "Computing, digital & communications",
      "ids": [
@@ -3784,8 +3795,8 @@
   {
    "key": "lost",
    "name": "Lost innovations",
-   "definition": "Technologies that were once made or used, and that later could not be rebuilt even by those who tried, because the principles or the know-how were no longer understood: today, or for a long stretch of history.",
-   "def_line": 0,
+   "definition": "Technologies that were once made or used and then could not be rebuilt, even by those who tried, or that nobody recovered for centuries, because the principles or the know-how were no longer understood: today, or for a long stretch of history.",
+   "def_line": 1020,
    "count": 0,
    "domains": [],
    "part": "core",
@@ -3835,21 +3846,21 @@
    "name": "False dawns",
    "definition": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "def_line": 1155,
-   "count": 30,
+   "count": 31,
    "domains": [
     {
      "name": "Transport & land vehicles",
      "ids": [
       "STT-0309",
       "STT-0310",
-      "STT-0497"
+      "STT-0497",
+      "STT-0511"
      ]
     },
     {
      "name": "Civil aircraft",
      "ids": [
       "STT-0312",
-      "STT-0311",
       "STT-0502"
      ]
     },
@@ -3896,7 +3907,8 @@
       "STT-0325",
       "STT-0326",
       "STT-0327",
-      "STT-0328"
+      "STT-0328",
+      "STT-0512"
      ]
     },
     {
@@ -4088,7 +4100,7 @@
    "name": "Underpowered impact",
    "definition": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "def_line": 1056,
-   "count": 43,
+   "count": 42,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -4209,8 +4221,7 @@
      "name": "Consumer products & novelties",
      "ids": [
       "STT-0380",
-      "STT-0381",
-      "STT-0382"
+      "STT-0381"
      ]
     }
    ],
@@ -4233,10 +4244,15 @@
      ]
     },
     {
+     "name": "Consumer products & novelties",
+     "ids": [
+      "STT-0473"
+     ]
+    },
+    {
      "name": "Cross-cutting",
      "ids": [
-      "STT-0472",
-      "STT-0473"
+      "STT-0472"
      ]
     }
    ],
@@ -4395,7 +4411,7 @@
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 50
+     "count": 53
     },
     {
      "key": "abandoned",
@@ -4413,19 +4429,19 @@
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 97
+     "count": 98
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 86
+     "count": 87
     },
     {
      "key": "inferior",
      "name": "Inferior leaps",
      "slug": "inferior-leaps",
-     "count": 1
+     "count": 2
     }
    ]
   },
@@ -4443,7 +4459,7 @@
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 30
+     "count": 31
     }
    ]
   },
@@ -4467,7 +4483,7 @@
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 43
+     "count": 42
     }
    ]
   },
@@ -4593,7 +4609,7 @@
    "cat": "crushed",
    "dom": "Civil aircraft",
    "group": "civair",
-   "title": "Aerial relay system",
+   "title": "An aerial relay system using air-docking 'liner' and 'feeder' airliners",
    "label": "ARS",
    "qualifier": "",
    "desc_html": "A <a href=\"https://scispace.com/pdf/the-u-s-aviation-system-to-the-year-2000-2pxg1zeb5i.pdf\">concept</a> for a more efficient airline travel system that reduces major hub airport congestion, using an aerial relay system, whereby <a href=\"https://dspace.mit.edu/handle/1721.1/67997\">a series of airborne 'liners' continuously cruise at set altitudes and predetermined schedules</a>, and are met by small 'feeder' aircraft carrying aloft passengers and fuel, which dock the liners for in-flight exchange of passengers, baggage and fuel, as well as accepting passengers for its own base.",
@@ -4603,10 +4619,52 @@
    "sel": "Matthijs",
    "text_by": "Matthijs (revised after a source check)",
    "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-11-26",
+   "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "2026-11-27T09:47Z",
+   "changed_at": "2026-12-02T21:38Z",
    "reviewed_at": "2026-11-26T12:00Z"
+  },
+  "STT-0311": {
+   "id": "STT-0311",
+   "kind": "desk",
+   "cat": "crushed",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Stratocruiser-based outsized cargo aircraft",
+   "label": "Aero Spacelines six-engine 'Super Guppy' (1968)",
+   "qualifier": "",
+   "desc_html": "Aero Spacelines concept, circa 1968, for an oversize six-engine variant of the Super Guppy to carry 747 components from Wichita, Kansas, to Everett, Washington. It did not come to pass; some thirty years later Boeing instead modified a 747 to carry 787 components.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1300\" title=\"Stratocruiser-based outsized cargo aircraft\">Aerospace Projects Review</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs, from an AI draft",
+   "by_line": "Selected by me; description by me, from an AI draft",
+   "reviewed": "2026-12-01",
+   "added_at": "",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": ""
+  },
+  "STT-0507": {
+   "id": "STT-0507",
+   "kind": "candidate",
+   "cat": "crushed",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Open-hold 'flatbed' transport aircraft",
+   "label": "Lockheed Flatbed, 1980",
+   "qualifier": "",
+   "desc_html": "Lockheed-Georgia design study for NASA of a transport with an open platform behind the cockpit, taking cargo, passenger modules or outsize vehicles on one airframe. The study found it feasible; it went no further than research (<a href=\"https://www.flyingmag.com/the-fizzled-out-promise-of-the-lockheed-flatbed/\">Flying</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://ntrs.nasa.gov/citations/19800023869\" title=\"Open-hold &#x27;flatbed&#x27; transport aircraft\">NASA NTRS</a>, <a href=\"https://www.flyingmag.com/the-fizzled-out-promise-of-the-lockheed-flatbed/\" title=\"Flying\">flyingmag.com</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0026": {
    "id": "STT-0026",
@@ -5027,6 +5085,27 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0508": {
+   "id": "STT-0508",
+   "kind": "candidate",
+   "cat": "crushed",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Mars aeroplane",
+   "label": "Ad hoc Mars Airplane Science Working Group, JPL, 1978; MiniSniffer-derived",
+   "qualifier": "",
+   "desc_html": "Robotic aeroplane to survey Mars from the air, reviewed by an ad hoc science working group at JPL in May 1978, based on NASA Dryden's MiniSniffer and folded inside a Viking-type aeroshell. The effort fell victim to post-Viking disenchantment with Mars.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://spaceflighthistory.blogspot.com/2020/05/mars-airplane-1978.html\" title=\"Mars airplane\">spaceflighthistory (Blogspot)</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0045": {
    "id": "STT-0045",
@@ -5905,7 +5984,7 @@
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "2026-11-25",
+   "reviewed": "2026-12-02",
    "added_at": "",
    "changed_at": "2026-11-27T09:47Z",
    "reviewed_at": "2026-11-25T12:00Z"
@@ -6262,7 +6341,7 @@
    "sel": "Matthijs",
    "text_by": "Matthijs (revised after a source check)",
    "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-11-25",
+   "reviewed": "2026-12-02",
    "added_at": "",
    "changed_at": "2026-11-27T20:04Z",
    "reviewed_at": "2026-11-25T12:00Z"
@@ -6294,20 +6373,20 @@
    "cat": "abandoned",
    "dom": "Military space systems",
    "group": "milspace",
-   "title": "Small and cheap 'stealth satellite launch' capability",
-   "label": "",
+   "title": "Airborne (stealthy) satellite launch capability",
+   "label": "Airborne Launch Assist Space Access (ALASA)",
    "qualifier": "",
-   "desc_html": "Using <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2495\">small launch vehicles carried by F-15 fighter jets</a> (abandoned over safety concerns with the propellant)",
+   "desc_html": "Small and cheap '<a href=\"https://en.wikipedia.org/wiki/Airborne_Launch_Assist_Space_Access\">stealth satellite launch</a>' capability, using <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2495\">small launch vehicles carried by F-15 fighter jets</a> (abandoned over safety concerns with the propellant)",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Airborne_Launch_Assist_Space_Access\" title=\"stealth satellite launch\">Wikipedia</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2495\" title=\"small launch vehicles carried by F-15 fighter jets\">Aerospace Projects Review</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0105": {
    "id": "STT-0105",
@@ -6693,20 +6772,20 @@
    "cat": "abandoned",
    "dom": "Other weapons & military systems",
    "group": "weapons",
-   "title": "Nuclear-powered amphibious tanks",
-   "label": "e.g. Chrysler TV-8",
+   "title": "Nuclear-powered amphibious tank",
+   "label": "Chrysler TV-8",
    "qualifier": "",
-   "desc_html": "",
+   "desc_html": "S (e.g. <a href=\"https://nationalinterest.org/blog/buzz/chryslers-tv-8-tank-was-science-fiction-not-reality-bw\">Chrysler TV-8</a>)",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://nationalinterest.org/blog/buzz/chryslers-tv-8-tank-was-science-fiction-not-reality-bw\" title=\"Chrysler TV-8\">The National Interest</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0124": {
    "id": "STT-0124",
@@ -6924,20 +7003,20 @@
    "cat": "abandoned",
    "dom": "Surveillance, intelligence & espionage",
    "group": "intel",
-   "title": "Insectothopter",
-   "label": "miniature unmanned aerial vehicle disquised as a dragonfly",
+   "title": "Miniature unmanned aerial vehicle disguised as a dragonfly",
+   "label": "Insectothopter",
    "qualifier": "",
-   "desc_html": "",
+   "desc_html": "e.g. <a href=\"https://en.wikipedia.org/wiki/Insectothopter\">'Insectothopter'</a>, a 1970s CIA programme, abandoned when it was found to be too difficult to control in crosswinds.",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Insectothopter\" title=\"Insectothopter\">Wikipedia</a>",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Insectothopter\" title=\"&#x27;Insectothopter&#x27;\">Wikipedia</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0135": {
    "id": "STT-0135",
@@ -7596,19 +7675,19 @@
    "cat": "devhell",
    "dom": "Civil space systems & space exploration",
    "group": "civspace",
-   "title": "US nuclear spacecraft propulsion: nuclear-electric",
+   "title": "Nuclear spacecraft propulsion: nuclear-electric",
    "label": "Project Prometheus",
    "qualifier": "",
-   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Project_Prometheus\">2003-2005 'Project Prometheus'</a>, aimed at developing nuclear-electric spacecraft propulsion systems (i.e. nuclear-energy-powered ion engines) for long-duration space missions. Cancelled because of budgetary pressures on NASA. (see also <a href=\"https://www.scientificamerican.com/video/nasas-nuclear-option-may-be-crucial-for-getting-humans-to-mars/\">source</a>).",
+   "desc_html": "e.g. <a href=\"https://en.wikipedia.org/wiki/Project_Prometheus\">2003-2005 'Project Prometheus'</a>, aimed at developing nuclear-electric spacecraft propulsion systems (i.e. nuclear-energy-powered ion engines) for long-duration space missions. Cancelled because of budgetary pressures on NASA. (see also <a href=\"https://www.scientificamerican.com/video/nasas-nuclear-option-may-be-crucial-for-getting-humans-to-mars/\">source</a>).",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Project_Prometheus\" title=\"2003-2005 &#x27;Project Prometheus&#x27;\">Wikipedia</a>, <a href=\"https://www.scientificamerican.com/video/nasas-nuclear-option-may-be-crucial-for-getting-humans-to-mars/\" title=\"source\">Scientific American</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Written by me; split into its own entry",
-   "reviewed": "2026-11-26",
+   "reviewed": "2026-12-02",
    "added_at": "2026-11-27T09:47Z",
-   "changed_at": "2026-11-27T09:47Z",
+   "changed_at": "2026-12-02T21:38Z",
    "reviewed_at": "2026-11-26T12:00Z"
   },
   "STT-0181": {
@@ -8430,6 +8509,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0509": {
+   "id": "STT-0509",
+   "kind": "candidate",
+   "cat": "forlorn",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "Car-styled ground-effect vehicle",
+   "label": "Curtiss-Wright Model 2500 Air Car, c.1959–62",
+   "qualifier": "arguably",
+   "desc_html": "Air-cushion vehicle styled as a car, lifted by two Lycoming aircraft engines. The US Army Transportation Research Command bought two in 1960, tested them for two years and judged them unsatisfactory for Army use (<a href=\"https://www.thedrive.com/news/37085/curtiss-wrights-hovering-air-cars-were-the-future-of-transportation-in-1960\">The Drive</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://unwritten-record.blogs.archives.gov/?p=32156\" title=\"Car-styled ground-effect vehicle\">unwritten-record.blogs.archives.gov</a>, <a href=\"https://www.thedrive.com/news/37085/curtiss-wrights-hovering-air-cars-were-the-future-of-transportation-in-1960\" title=\"The Drive\">The Drive</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
+  },
   "STT-0220": {
    "id": "STT-0220",
    "kind": "own",
@@ -8520,20 +8620,20 @@
    "cat": "forlorn",
    "dom": "Civil aircraft",
    "group": "civair",
-   "title": "All-terrain",
-   "label": "",
+   "title": "'All-terrain' (i.e. runway-free) aeroplanes",
+   "label": "Soviet Bella-1",
    "qualifier": "",
-   "desc_html": "(i.e. runway-free) aeroplanes (e.g. <a href=\"https://www.youtube.com/watch?v=u9MH-n3qeok\">Soviet Bella-1</a>)",
+   "desc_html": "",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://www.youtube.com/watch?v=u9MH-n3qeok\" title=\"Soviet Bella-1\">YouTube</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0225": {
    "id": "STT-0225",
@@ -8764,27 +8864,6 @@
    "reviewed": "2026-11-16",
    "added_at": "",
    "changed_at": "",
-   "reviewed_at": ""
-  },
-  "STT-0236": {
-   "id": "STT-0236",
-   "kind": "desk",
-   "cat": "forlorn",
-   "dom": "Military aircraft",
-   "group": "milair",
-   "title": "'Helicopter Plane' hybrid rotorcraft",
-   "label": "Kamov Ka-22 & Ka-35",
-   "qualifier": "",
-   "desc_html": "Experimental Soviet transport aircraft with rotors above the wing tips, combining helicopter take-off with fixed-wing cruise; it set eight world records but was abandoned after two fatal crashes (1962, 1964) linked to control problems, with the Mi-6 helicopter already filling the heavy-helicopter role. See also <a href=\"https://youtube.com/watch?v=3a6sK6DENH8\">video on the Soviet hybrid helicopter-plane lineage</a>",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Kamov_Ka-22\" title=\"Soviet hybrid rotorcraft\">Wikipedia</a>, <a href=\"https://youtube.com/watch?v=3a6sK6DENH8\" title=\"video on the Soviet hybrid helicopter-plane lineage\">YouTube</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs, from an AI draft",
-   "by_line": "Selected by me; description by me, from an AI draft",
-   "reviewed": "2026-11-29",
-   "added_at": "",
-   "changed_at": "2026-11-30T09:58Z",
    "reviewed_at": ""
   },
   "STT-0238": {
@@ -9018,6 +9097,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0236": {
+   "id": "STT-0236",
+   "kind": "desk",
+   "cat": "forlorn",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "'Helicopter Plane' hybrid rotorcraft",
+   "label": "Kamov Ka-22 & Ka-35",
+   "qualifier": "",
+   "desc_html": "Experimental Soviet transport aircraft with rotors above the wing tips, combining helicopter take-off with fixed-wing cruise; it set eight world records but was abandoned after two fatal crashes (1962, 1964) linked to control problems, with the Mi-6 helicopter already filling the heavy-helicopter role. See also <a href=\"https://youtube.com/watch?v=3a6sK6DENH8\">video on the Soviet hybrid helicopter-plane lineage</a>",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Kamov_Ka-22\" title=\"Soviet hybrid rotorcraft\">Wikipedia</a>, <a href=\"https://youtube.com/watch?v=3a6sK6DENH8\" title=\"video on the Soviet hybrid helicopter-plane lineage\">YouTube</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs, from an AI draft",
+   "by_line": "Selected by me; description by me, from an AI draft",
+   "reviewed": "2026-11-29",
+   "added_at": "",
+   "changed_at": "2026-11-30T09:58Z",
+   "reviewed_at": ""
+  },
   "STT-0249": {
    "id": "STT-0249",
    "kind": "own",
@@ -9066,20 +9166,20 @@
    "cat": "forlorn",
    "dom": "Military space systems",
    "group": "milspace",
-   "title": "Soviet armed military space station",
-   "label": "",
+   "title": "Armed military space station",
+   "label": "Soviet Almaz programme",
    "qualifier": "",
-   "desc_html": "(<a href=\"https://en.wikipedia.org/wiki/Almaz_program\">Almaz</a> only test-fired once by the USSR",
+   "desc_html": "Soviet <a href=\"https://nationalinterest.org/blog/reboot/1974-soviet-space-station-went-orbit-secret-it-was-armed-189277\">armed</a> military space station (<a href=\"https://en.wikipedia.org/wiki/Almaz_program\">Almaz</a>), whose gun was test-fired only once, before the Soviet Ministry of Defense judged in 1978 that resources required for station maintenance were outweighed by the benefits of automatic reconnaissance satellites.",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://nationalinterest.org/blog/reboot/1974-soviet-space-station-went-orbit-secret-it-was-armed-189277\" title=\"armed\">The National Interest</a>, <a href=\"https://en.wikipedia.org/wiki/Almaz_program\" title=\"Almaz\">Wikipedia</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
+   "text_by": "Matthijs (revised after a source check)",
+   "by_line": "Written by me, revised after a source check",
+   "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0252": {
    "id": "STT-0252",
@@ -9171,20 +9271,20 @@
    "cat": "forlorn",
    "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
    "group": "nuclear",
-   "title": "US proposals for the survivable basing of ICBMs based on rail networks …",
-   "label": "",
+   "title": "Rail- and road-mobile ICBM basing (US)",
+   "label": "Peacekeeper Rail Garrison; Hard Mobile Launcher",
    "qualifier": "",
-   "desc_html": "US proposals for the <a href=\"https://apps.dtic.mil/sti/tr/pdf/ADA956443.pdf\">survivable basing of ICBMs</a> based on <a href=\"https://en.wikipedia.org/wiki/Peacekeeper_Rail_Garrison\">rail networks</a> or deployed on <a href=\"https://warhistory.org/@msw/article/icbm-hard-mobile-launcher\">road-mobile</a> <a href=\"https://en.wikipedia.org/wiki/Hard_Mobile_Launcher\">transporter-erector-launcher</a> vehicles (e.g. <a href=\"https://www.jstor.org/stable/2538820\">'Hard Mobile Launcher'</a>), <a href=\"https://www.amazon.com/Untaken-Road-Strategy-Technology-Transforming/dp/1612519733\">amongst other proposals</a>",
-   "subs_html": "",
+   "desc_html": "On <a href=\"https://en.wikipedia.org/wiki/Peacekeeper_Rail_Garrison\">rail networks</a> or on <a href=\"https://warhistory.org/@msw/article/icbm-hard-mobile-launcher\">road-mobile</a> <a href=\"https://en.wikipedia.org/wiki/Hard_Mobile_Launcher\">transporter-erector-launcher</a> vehicles, <a href=\"https://www.amazon.com/Untaken-Road-Strategy-Technology-Transforming/dp/1612519733\">amongst other proposals</a>.",
+   "subs_html": "<ul><li>For comparison: railroad ICBMs were deployed by the Soviet Union (e.g. <a href=\"https://en.wikipedia.org/wiki/RT-23_Molodets\">RT-23</a> from 1987, until decommissioned in 2005); then briefly <a href=\"https://www.army-technology.com/news/newsrussia-develop-new-rail-mobile-icbm-system/\">reconsidered by Russia in 2013</a>, and again <a href=\"https://jamestown.org/russia-terminates-development-new-rail-mobile-ballistic-missile/\">abandoned in 2017</a>. They have also been briefly <a href=\"https://en.wikipedia.org/wiki/Railcar-launched_ICBM\">tested by China</a> in <a href=\"https://missilethreat.csis.org/missile/df-41/\">2015</a>, though not adopted.</li></ul>",
    "notes_html": "",
-   "sources_html": "<a href=\"https://apps.dtic.mil/sti/tr/pdf/ADA956443.pdf\" title=\"survivable basing of ICBMs\">DTIC</a>, Wikipedia <a href=\"https://en.wikipedia.org/wiki/Peacekeeper_Rail_Garrison\" title=\"rail networks\">1</a> <a href=\"https://en.wikipedia.org/wiki/Hard_Mobile_Launcher\" title=\"transporter-erector-launcher\">2</a>, <a href=\"https://warhistory.org/@msw/article/icbm-hard-mobile-launcher\" title=\"road-mobile\">warhistory.org</a>, <a href=\"https://www.jstor.org/stable/2538820\" title=\"&#x27;Hard Mobile Launcher&#x27;\">JSTOR</a>, <a href=\"https://www.amazon.com/Untaken-Road-Strategy-Technology-Transforming/dp/1612519733\" title=\"amongst other proposals\">Amazon (book)</a>",
+   "sources_html": "<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"US proposals for rail- and road-mobile ICBM basing\">Internet Archive</a>, <a href=\"https://www.jstor.org/stable/2538820\" title=\"Hard Mobile Launcher\">JSTOR</a>, Wikipedia <a href=\"https://en.wikipedia.org/wiki/Peacekeeper_Rail_Garrison\" title=\"rail networks\">1</a> <a href=\"https://en.wikipedia.org/wiki/Hard_Mobile_Launcher\" title=\"transporter-erector-launcher\">2</a> <a href=\"https://en.wikipedia.org/wiki/RT-23_Molodets\" title=\"RT-23\">3</a> <a href=\"https://en.wikipedia.org/wiki/Railcar-launched_ICBM\" title=\"tested by China\">4</a>, <a href=\"https://warhistory.org/@msw/article/icbm-hard-mobile-launcher\" title=\"road-mobile\">warhistory.org</a>, <a href=\"https://www.amazon.com/Untaken-Road-Strategy-Technology-Transforming/dp/1612519733\" title=\"amongst other proposals\">Amazon (book)</a>, <a href=\"https://www.army-technology.com/news/newsrussia-develop-new-rail-mobile-icbm-system/\" title=\"reconsidered by Russia in 2013\">army-technology.com</a>, <a href=\"https://jamestown.org/russia-terminates-development-new-rail-mobile-ballistic-missile/\" title=\"abandoned in 2017\">jamestown.org</a>, <a href=\"https://missilethreat.csis.org/missile/df-41/\" title=\"2015\">CSIS</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0258": {
    "id": "STT-0258",
@@ -9444,20 +9544,20 @@
    "cat": "forlorn",
    "dom": "Civil maritime",
    "group": "maritime",
-   "title": "Very large floating structure",
-   "label": "VLSF",
+   "title": "Kilometer-scale offshore floating platforms",
+   "label": "Very Large Floating Structures; 1995-2001 Yokosuka Mega-Float runway",
    "qualifier": "",
-   "desc_html": "Kilometre-scale offshore floating platforms, using pontoons or semi-submersible floats, for airports or offshore cities (e.g. 1995-2001 Yokosuka Mega-Float runway)",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Very_large_floating_structure\">Very large floating structure</a> (i.e. <a href=\"https://www.sciencedirect.com/science/article/pii/S1877705811010848\">'VLFS'</a>): kilometre-scale offshore floating platforms, using pontoons or semi-submersible floats, for airports or offshore cities. For instance, a Yokosuka Mega-Float floating airport prototype of 1km length was constructed in Tokyo Bay from 1998 to 1999, as a test vehicle for a proposed Kansai International Airport floating runway, which was not built.",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Very_large_floating_structure\" title=\"Very large floating structure\">Wikipedia</a>, <a href=\"https://www.sciencedirect.com/science/article/pii/S1877705811010848\" title=\"VLSF\">ScienceDirect</a>",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Very_large_floating_structure\" title=\"Very large floating structure\">Wikipedia</a>, <a href=\"https://www.sciencedirect.com/science/article/pii/S1877705811010848\" title=\"&#x27;VLFS&#x27;\">ScienceDirect</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
+   "text_by": "Matthijs (revised after a source check)",
+   "by_line": "Written by me, revised after a source check",
+   "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0270": {
    "id": "STT-0270",
@@ -9780,19 +9880,19 @@
    "cat": "forlorn",
    "dom": "Other weapons & military systems",
    "group": "weapons",
-   "title": "Aerial gunship-mounted tactical laser weapon",
-   "label": "",
+   "title": "Aerial gunship-mounted tactical laser weapons ('long-range blow torch')",
+   "label": "Advanced Tactical Laser (NC-130H); AHEL (AC-130J)",
    "qualifier": "",
-   "desc_html": "('<a href=\"https://web.archive.org/web/20121109171020/http://www.wired.com/dangerroom/2012/08/ncis-vs-danger-room/all\">long-range blow torch</a>'), to provide a '<a href=\"https://web.archive.org/web/20130508213433/http://www.wired.com/dangerroom/2008/08/will-new-laser/\">deniable</a>' weapon with tactical range of 20 km (discontinued after succesful tests)",
-   "subs_html": "",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Advanced_Tactical_Laser\">Aerial gunship-mounted tactical laser weapon</a> for attacking ground targets. Concepts focused on a so-called '<a href=\"https://web.archive.org/web/20121109171020/http://www.wired.com/dangerroom/2012/08/ncis-vs-danger-room/all\">long-range blow torch</a>', to provide a '<a href=\"https://web.archive.org/web/20130508213433/http://www.wired.com/dangerroom/2008/08/will-new-laser/\">deniable</a>' weapon with tactical range of up to 20 km. At least two known attempts:",
+   "subs_html": "<ul><li>Advanced Tactical Laser (ATL; SOCOM, USAF 46th Test Wing and Boeing, mounted on an NC-130H): 100 kW chemical laser tested at White Sands in 2008, which reportedly successfully defeated a ground target in 2009; abandoned when the Air Force judged it 'not viable' (<a href=\"https://www.laserwars.net/p/marine-corps-iraq-laser-weapon-pasdew\">Laser Wars</a>; <a href=\"https://www.laserwars.net/p/air-force-airborne-laser-weapon-programs-cancelled\">Laser Wars</a>).</li><li>Airborne High Energy Laser (AHEL; Air Force Special Operations Command, AC-130J Ghostrider): ended around 2023-24 before flight testing, officials citing technical challenges; no follow-on was announced (<a href=\"https://www.laserwars.net/p/us-military-laser-weapon-program-problems\">Laser Wars</a>).</li></ul>",
    "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Advanced_Tactical_Laser\" title=\"aerial gunship-mounted tactical laser weapon\">Wikipedia</a>, Internet Archive <a href=\"https://web.archive.org/web/20121109171020/http://www.wired.com/dangerroom/2012/08/ncis-vs-danger-room/all\" title=\"long-range blow torch\">1</a> <a href=\"https://web.archive.org/web/20130508213433/http://www.wired.com/dangerroom/2008/08/will-new-laser/\" title=\"deniable\">2</a>",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Advanced_Tactical_Laser\" title=\"aerial gunship-mounted tactical laser weapon\">Wikipedia</a>, Internet Archive <a href=\"https://web.archive.org/web/20121109171020/http://www.wired.com/dangerroom/2012/08/ncis-vs-danger-room/all\" title=\"long-range blow torch\">1</a> <a href=\"https://web.archive.org/web/20130508213433/http://www.wired.com/dangerroom/2008/08/will-new-laser/\" title=\"deniable\">2</a>, Laser Wars <a href=\"https://www.laserwars.net/p/marine-corps-iraq-laser-weapon-pasdew\" title=\"Laser Wars\">1</a> <a href=\"https://www.laserwars.net/p/air-force-airborne-laser-weapon-programs-cancelled\" title=\"Laser Wars\">2</a> <a href=\"https://www.laserwars.net/p/us-military-laser-weapon-program-problems\" title=\"Laser Wars\">3</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": "",
+   "changed_at": "2026-12-02T21:38Z",
    "reviewed_at": ""
   },
   "STT-0286": {
@@ -9802,7 +9902,7 @@
    "dom": "Other weapons & military systems",
    "group": "weapons",
    "title": "Robotic pack animals",
-   "label": "Big-dog, alphadog, ls3",
+   "label": "BigDog, AlphaDog, LS3",
    "qualifier": "",
    "desc_html": "",
    "subs_html": "",
@@ -9811,10 +9911,10 @@
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0287": {
    "id": "STT-0287",
@@ -11670,20 +11770,20 @@
    "cat": "withered",
    "dom": "Construction, architecture & infrastructure",
    "group": "build",
-   "title": "Moonlight towers",
-   "label": "",
+   "title": "Urban district illumination using arc light towers",
+   "label": "'Moonlight Towers'",
    "qualifier": "",
-   "desc_html": "1880s-1890s 100-300ft towers topped with ar lights, aimed to illuminate entire neighbourhoods",
+   "desc_html": "<a href=\"https://solar.lowtechmagazine.com/2009/01/moonlight-towers-light-pollution-in-the-1800s/\">Moonlight towers</a>: 1880s-1890s 100-300ft towers topped with arc lights, aimed to illuminate entire neighbourhoods",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://solar.lowtechmagazine.com/2009/01/moonlight-towers-light-pollution-in-the-1800s/\" title=\"Moonlight towers\">Low-Tech Magazine</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0501": {
    "id": "STT-0501",
@@ -11943,20 +12043,20 @@
    "cat": "withered",
    "dom": "Consumer products & novelties",
    "group": "consumer",
-   "title": "Coloured, dyed toilet paper was a popular fad in 1950s America",
+   "title": "Coloured toilet paper",
    "label": "",
    "qualifier": "",
-   "desc_html": "",
+   "desc_html": "Coloured, dyed toilet paper first appeared in the 1950s as a new fashion, but the coordinated-bathroom aesthetic that sustained it predominated in the 1960s and 1970s. It began disappearing from shelves around the 1980s",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://www.apartmenttherapy.com/colored-toilet-paper-history-255476\" title=\"coloured, dyed toilet paper\">apartmenttherapy.com</a>",
+   "sources_html": "<a href=\"https://www.apartmenttherapy.com/colored-toilet-paper-history-255476\" title=\"coloured toilet paper\">apartmenttherapy.com</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
+   "text_by": "Matthijs (revised after a source check)",
+   "by_line": "Written by me, revised after a source check",
+   "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0460": {
    "id": "STT-0460",
@@ -11964,20 +12064,20 @@
    "cat": "withered",
    "dom": "Consumer products & novelties",
    "group": "consumer",
-   "title": "Microsoft Kin was a 'social networking'-focused mobile phone that cost 1BN to develop",
-   "label": "",
-   "qualifier": "",
-   "desc_html": "And which <a href=\"https://en.wikipedia.org/wiki/Microsoft_Kin\">flopped after its introduction in 2010</a>;...but obviously people use their mobile phones for social networking",
+   "title": "A 'social networking'-dedicated mobile phone",
+   "label": "Microsoft Kin",
+   "qualifier": "arguably",
+   "desc_html": "The <a href=\"https://www.wired.com/2010/06/four-reasons-why-microsofts-kin-phone-failed/\">Microsoft Kin</a>: a 'social networking'-focused mobile phone that cost $1 billion to develop, and which <a href=\"https://en.wikipedia.org/wiki/Microsoft_Kin\">flopped after its introduction in 2010</a>. However, while 'limited feature phones' have since then developed more in the opposite direction, of restricting social media use, general mobile phones still obviously support social networking.",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://www.wired.com/2010/06/four-reasons-why-microsofts-kin-phone-failed/\" title=\"Microsoft Kin\">Wired</a>, <a href=\"https://en.wikipedia.org/wiki/Microsoft_Kin\" title=\"flopped after its introduction in 2010\">Wikipedia</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0461": {
    "id": "STT-0461",
@@ -12083,6 +12183,48 @@
    "added_at": "",
    "changed_at": "2026-11-24T15:01Z",
    "reviewed_at": ""
+  },
+  "STT-0382": {
+   "id": "STT-0382",
+   "kind": "own",
+   "cat": "withered",
+   "dom": "Consumer products & novelties",
+   "group": "consumer",
+   "title": "Running shoes using curved, mechanical cushioning",
+   "label": "A3, Megabounce, Shox, New Balance Zip (2001-2007); Adidas SPRINGBLADE (2013-2015)",
+   "qualifier": "",
+   "desc_html": "Running shoes using mechanical cushioning (e.g. curved 'springblades'): <a href=\"https://www.solereview.com/adidas-springblade-review/\">2001-2007 attempts</a>; <a href=\"https://museumoffailure.com/exhibition/adidas-springblade\">2013-2015 Adidas SPRINGBLADE</a> (poor performance)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.solereview.com/adidas-springblade-review/\" title=\"2001-2007 attempts\">solereview.com</a>, <a href=\"https://museumoffailure.com/exhibition/adidas-springblade\" title=\"2013-2015 Adidas SPRINGBLADE\">Museum of Failure</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Selected and written by me",
+   "reviewed": "2026-12-01",
+   "added_at": "",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
+  },
+  "STT-0510": {
+   "id": "STT-0510",
+   "kind": "candidate",
+   "cat": "inferior",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "Brunel's 7 ft broad gauge railway",
+   "label": "Great Western Railway broad gauge (7 ft), royal commission 1845 to final conversion 1892",
+   "qualifier": "",
+   "desc_html": "Brunel's broad gauge. A royal commission recognised it as technically superior yet recommended abolition because converting the narrow-gauge majority was too costly and difficult; an 1846 Act mandated standard gauge for new lines, and the last track went in 1892 (<a href=\"https://www.networkrail.co.uk/stories/why-the-end-of-the-gauge-war-didnt-standardise-britains-railway/\">networkrail.co.uk, 2021</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Royal_Commission_on_Railway_Gauges\" title=\"Brunel&#x27;s 7 ft broad gauge railway\">Wikipedia</a>, <a href=\"https://www.networkrail.co.uk/stories/why-the-end-of-the-gauge-war-didnt-standardise-britains-railway/\" title=\"networkrail.co.uk, 2021\">networkrail.co.uk</a>",
+   "sel": "Benjamin Brady's agents",
+   "text_by": "AI draft by the agents, approved by Matthijs",
+   "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0474": {
    "id": "STT-0474",
@@ -12210,6 +12352,27 @@
    "changed_at": "2026-11-24T15:01Z",
    "reviewed_at": ""
   },
+  "STT-0511": {
+   "id": "STT-0511",
+   "kind": "candidate",
+   "cat": "falsedawn",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "Pneumatic 'Aerial Wheels' tyre",
+   "label": "Robert William Thomson's pneumatic tyre (Aerial Wheels), 1845, reinvented in 1888",
+   "qualifier": "",
+   "desc_html": "Air-filled rubberised canvas tyre in a leather casing, invented by Thomson in 1845 and fitted to horse-drawn carriages, improving comfort and cutting noise. Costly rubber, poor roads and no wider applications held it back; Dunlop reinvented it in 1888 (<a href=\"https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Thomson,_Robert_William\">wikisource.org, 1885</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.nms.ac.uk/discover-catalogue/dunlop-tyre-air-apparent\" title=\"Pneumatic &#x27;Aerial Wheels&#x27; tyre\">nms.ac.uk</a>, <a href=\"https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Thomson,_Robert_William\" title=\"wikisource.org, 1885\">en.wikisource.org</a>",
+   "sel": "Benjamin Brady's agents",
+   "text_by": "AI draft by the agents, approved by Matthijs",
+   "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
+  },
   "STT-0312": {
    "id": "STT-0312",
    "kind": "own",
@@ -12229,27 +12392,6 @@
    "reviewed": "",
    "added_at": "",
    "changed_at": "",
-   "reviewed_at": ""
-  },
-  "STT-0311": {
-   "id": "STT-0311",
-   "kind": "desk",
-   "cat": "falsedawn",
-   "dom": "Civil aircraft",
-   "group": "civair",
-   "title": "Stratocruiser-based outsized cargo aircraft",
-   "label": "Aero Spacelines six-engine Super Guppy",
-   "qualifier": "",
-   "desc_html": "Aero Spacelines concept, circa 1968, for an oversize six-engine variant of the Super Guppy to carry 747 components from Wichita, Kansas, to Everett, Washington. It did not come to pass; some thirty years later Boeing instead modified a 747 to carry 787 components.",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1300\" title=\"Stratocruiser-based outsized cargo aircraft\">Aerospace Projects Review</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs, from an AI draft",
-   "by_line": "Selected by me; description by me, from an AI draft",
-   "reviewed": "2026-11-17",
-   "added_at": "",
-   "changed_at": "2026-11-27T15:53Z",
    "reviewed_at": ""
   },
   "STT-0502": {
@@ -12609,6 +12751,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0512": {
+   "id": "STT-0512",
+   "kind": "candidate",
+   "cat": "falsedawn",
+   "dom": "Computing, digital & communications",
+   "group": "computing",
+   "title": "Machine translation programmes",
+   "label": "US machine translation research programmes, c.1954-1966",
+   "qualifier": "arguably",
+   "desc_html": "US agencies funded mechanical translation for about a decade. The 1966 ALPAC report found no useful machine translation in prospect and no pressing need for it; Hutchins says it ended substantial US funding of MT research for some twenty years (<a href=\"https://mt-archive.net/90/MTNI-1996-Hutchins.pdf\">mt-archive.net, 1996</a>).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://aclanthology.org/www.mt-archive.info/ALPAC-1966.pdf\" title=\"Machine translation programmes\">aclanthology.org</a>, <a href=\"https://mt-archive.net/90/MTNI-1996-Hutchins.pdf\" title=\"mt-archive.net, 1996\">mt-archive.net</a>",
+   "sel": "Benjamin Brady's agents",
+   "text_by": "AI draft by the agents, approved by Matthijs",
+   "by_line": "Found by Benjamin Brady's agents; description drafted by the agents, approved by me",
+   "reviewed": "2026-12-02",
+   "added_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
+  },
   "STT-0329": {
    "id": "STT-0329",
    "kind": "own",
@@ -12625,7 +12788,7 @@
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "2026-11-25",
+   "reviewed": "2026-12-02",
    "added_at": "",
    "changed_at": "2026-11-27T09:47Z",
    "reviewed_at": "2026-11-25T12:00Z"
@@ -12681,17 +12844,17 @@
    "title": "GPL-1 class of drugs for diabetes and obesity",
    "label": "",
    "qualifier": "",
-   "desc_html": "",
+   "desc_html": "The <a href=\"https://muse.jhu.edu/article/936213\">GLP-1 class of drugs</a> for diabetes and obesity",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://muse.jhu.edu/article/936213\" title=\"GPL-1 class of drugs\">Project MUSE</a>",
+   "sources_html": "<a href=\"https://muse.jhu.edu/article/936213\" title=\"GLP-1 class of drugs\">Project MUSE</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0333": {
    "id": "STT-0333",
@@ -12720,20 +12883,20 @@
    "cat": "falsedawn",
    "dom": "Fundamental science",
    "group": "enviro",
-   "title": "Large groundbased telescope arrays",
-   "label": "",
+   "title": "Large ground-based telescope arrays",
+   "label": "National New Technology Telescope (NNTT), 1975-1984",
    "qualifier": "",
    "desc_html": "",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://www.jstor.org/stable/25147698\" title=\"groundbased telescope arrays\">JSTOR</a>",
+   "sources_html": "<a href=\"https://www.jstor.org/stable/25147698\" title=\"ground-based telescope arrays\">JSTOR</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0335": {
    "id": "STT-0335",
@@ -12786,17 +12949,17 @@
    "title": "American Flying City",
    "label": "",
    "qualifier": "",
-   "desc_html": "A 1950s 'Atoms for Peace' nuclear-powered airship, acting as travelling world fair - (see also <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2038\">source</a>)",
+   "desc_html": "A 1950s 'Atoms for Peace' nuclear-powered airship, acting as a travelling world fair (see also <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2038\">source</a>)",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://www.youtube.com/watch?v=EBJI4l3jJyo\" title=\"American Flying City\">YouTube</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2038\" title=\"source\">Aerospace Projects Review</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0002": {
    "id": "STT-0002",
@@ -12867,20 +13030,20 @@
    "cat": "performative",
    "dom": "Civil space systems & space exploration",
    "group": "civspace",
-   "title": "Mining the Martian moons Phobos and Deimos using a nuclear-powered space mining complex flown from low earth orbit",
+   "title": "Nuclear-powered space mining complex to mine the Martian moons Phobos and Deimos",
    "label": "pg 71",
    "qualifier": "",
-   "desc_html": "",
+   "desc_html": "A <a href=\"https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/DE88006165.xhtml\">nuclear-powered space mining complex</a> flown from low Earth orbit, to mine the Martian moons Phobos and Deimos (see p. 71 of the source).",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/DE88006165.xhtml\" title=\"nuclear-powered space mining complex\">NTIS</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0006": {
    "id": "STT-0006",
@@ -13024,7 +13187,7 @@
    "sel": "Matthijs",
    "text_by": "Matthijs (revised after a source check)",
    "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-11-25",
+   "reviewed": "2026-12-02",
    "added_at": "",
    "changed_at": "2026-11-27T09:47Z",
    "reviewed_at": "2026-11-25T12:00Z"
@@ -13437,17 +13600,17 @@
    "title": "Psychic and telephatic remote viewing for military intelligence",
    "label": "",
    "qualifier": "",
-   "desc_html": "Initiated after a 1973 <a href=\"https://www.wired.com/2007/12/rand-russians-t/\">RAND Corporation report</a> <a href=\"https://gizmodo.com/the-10-maddest-of-the-mad-science-projects-funded-by-da-1597799224\">examining</a> Soviet \"advances\" in the fields of telepathy, precognition, telekinesis and dermo-optics (the \"dermal sensing of visual information\")\"",
+   "desc_html": "Psychic and telepathic remote viewing for military intelligence; the CIA began funding various programmes from the early 1970s in response to claims that the Soviet programme had produced results in 'psychotronic' research, such as its own remote viewing research ('SCANATE'), started in 1972. A 1973 <a href=\"https://www.wired.com/2007/12/rand-russians-t/\">RAND Corporation report</a> <a href=\"https://gizmodo.com/the-10-maddest-of-the-mad-science-projects-funded-by-da-1597799224\">examining</a> Soviet \"advances\" in the fields of telepathy, precognition, telekinesis and dermo-optics (the \"dermal sensing of visual information\") prompted further attention; the <a href=\"https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)\">Stargate</a> unit itself was established in 1977; in 1991 all the various projects were consolidated and collectively renamed as the \"Stargate Project\". The project was terminated and declassified in 1995 after a CIA review concluded that it was never useful in any intelligence operation.",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)\" title=\"psychic and telephatic remote viewing for military intelligence\">Wikipedia</a>, <a href=\"https://www.wired.com/2007/12/rand-russians-t/\" title=\"RAND Corporation report\">Wired</a>, <a href=\"https://gizmodo.com/the-10-maddest-of-the-mad-science-projects-funded-by-da-1597799224\" title=\"examining\">gizmodo.com</a>",
+   "sources_html": "<a href=\"https://www.wired.com/2007/12/rand-russians-t/\" title=\"RAND Corporation report\">Wired</a>, <a href=\"https://gizmodo.com/the-10-maddest-of-the-mad-science-projects-funded-by-da-1597799224\" title=\"examining\">gizmodo.com</a>, <a href=\"https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)\" title=\"Stargate\">Wikipedia</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
+   "text_by": "Matthijs (revised after a source check)",
+   "by_line": "Written by me, revised after a source check",
+   "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0154": {
    "id": "STT-0154",
@@ -13878,17 +14041,17 @@
    "title": "Fletner rotor sails",
    "label": "",
    "qualifier": "",
-   "desc_html": "",
+   "desc_html": "<a href=\"https://www.bbc.com/news/articles/c1dqznvxylqo\">Flettner rotor sails</a>",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://www.bbc.com/news/articles/c1dqznvxylqo\" title=\"Fletner rotor sails\">BBC</a>",
+   "sources_html": "<a href=\"https://www.bbc.com/news/articles/c1dqznvxylqo\" title=\"Flettner rotor sails\">BBC</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-01",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0354": {
    "id": "STT-0354",
@@ -14478,27 +14641,6 @@
    "changed_at": "",
    "reviewed_at": ""
   },
-  "STT-0382": {
-   "id": "STT-0382",
-   "kind": "own",
-   "cat": "underpowered",
-   "dom": "Consumer products & novelties",
-   "group": "consumer",
-   "title": "Running shoes using mechanical cushioning e.g.",
-   "label": "curved 'springblades'",
-   "qualifier": "",
-   "desc_html": "e.g. <a href=\"https://www.solereview.com/adidas-springblade-review/\">2001-2007 attempts</a>; <a href=\"https://museumoffailure.com/exhibition/adidas-springblade\">2013-2015 Adidas SPRINGBLADE</a>) (poor performance)",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "<a href=\"https://www.solereview.com/adidas-springblade-review/\" title=\"2001-2007 attempts\">solereview.com</a>, <a href=\"https://museumoffailure.com/exhibition/adidas-springblade\" title=\"2013-2015 Adidas SPRINGBLADE\">Museum of Failure</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
-  },
   "STT-0506": {
    "id": "STT-0506",
    "kind": "candidate",
@@ -14508,17 +14650,38 @@
    "title": "Taller urban buildings suppressed by legal height limits",
    "label": "Building height restrictions: Roman edicts; Chicago 1893 limit; New York 1916 zoning; Glaeser et al. 2005",
    "qualifier": "arguably",
-   "desc_html": "Building taller towers, made feasible by steel skeletons and elevators from the 1880s, has been constrained by legal limits, from New York's 1916 zoning and Chicago's 1893 height limit onward. Glaeser et al. (2005) found Manhattan rents about twice the marginal cost of a floor.",
+   "desc_html": "Building taller towers, made feasible by steel skeletons and elevators from the 1880s, has been constrained by legal limits, from New York's 1916 zoning and Chicago's 1893 height limit onward. Glaeser et al. (2005) found Manhattan rents about twice the marginal cost of a floor. An older case is medieval Florence: rich families had raised dozens of private tower-houses until the city banned private buildings above a set height and made the owners cut their towers down, so that only public buildings rise above that limit today (<a href=\"https://www.exurbe.com/the-lost-towers-of-the-guelph-ghibelline-wars/\">Palmer, 2025</a>).",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://www.worksinprogress.news/p/why-skyscrapers-are-so-short\" title=\"Taller urban buildings suppressed by legal height limits\">worksinprogress.news</a>",
+   "sources_html": "<a href=\"https://www.worksinprogress.news/p/why-skyscrapers-are-so-short\" title=\"Taller urban buildings suppressed by legal height limits\">worksinprogress.news</a>, <a href=\"https://www.exurbe.com/the-lost-towers-of-the-guelph-ghibelline-wars/\" title=\"Palmer, 2025\">exurbe.com</a>",
    "sel": "Matthijs",
-   "text_by": "AI draft, approved by Matthijs",
-   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "text_by": "Matthijs, from an AI draft",
+   "by_line": "Selected by me; description by me, from an AI draft",
    "reviewed": "2026-11-28",
    "added_at": "2026-11-28T20:48Z",
-   "changed_at": "2026-11-28T20:48Z",
+   "changed_at": "2026-12-02T21:38Z",
    "reviewed_at": "2026-11-30T09:58Z"
+  },
+  "STT-0473": {
+   "id": "STT-0473",
+   "kind": "own",
+   "cat": "darkmatter",
+   "dom": "Consumer products & novelties",
+   "group": "consumer",
+   "title": "Innovation costs of 1980s-1990s product liability regulation",
+   "label": "Effect on R&D in sectors such as contraceptives, private aircraft",
+   "qualifier": "",
+   "desc_html": "High expected product liability costs depressed US innovation, terminating or reducing research in domains including contraceptives and private aircraft; and reduced production of various technologies (e.g. the number of <a href=\"https://scholarship.law.vanderbilt.edu/faculty-publications/99/\">US firms producing vaccines for childhood diseases fell from 13 to 3</a> in the 1980s).",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://books.google.co.uk/books?hl=en&amp;lr=&amp;id=G8_iv0Cx1gAC&amp;oi=fnd&amp;pg=PA7&amp;dq=National+Academy+of+Sciences.+Developing+New+Contraceptives%3A+Obstacles+and+Opportunities.+Washington%3A+Nat.+Acad.+Press%2C+1990.+&amp;ots=Hz_Hp_BxA5&amp;sig=RVwAMAph7jl12u7884Pys2uIz0A&amp;redir_esc=y#v=onepage&amp;q&amp;f=false\" title=\"Innovation costs of 1980s-1990s product liability regulation\">books.google.co.uk</a>, <a href=\"https://scholarship.law.vanderbilt.edu/faculty-publications/99/\" title=\"US firms producing vaccines for childhood diseases fell from 13 to 3\">scholarship.law.vanderbilt.edu</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (revised after a source check)",
+   "by_line": "Written by me, revised after a source check",
+   "reviewed": "2026-12-02",
+   "added_at": "",
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0472": {
    "id": "STT-0472",
@@ -14529,38 +14692,17 @@
    "title": "WWII invention-secrecy orders on US patent applications",
    "label": "",
    "qualifier": "",
-   "desc_html": "During World War II, the U.S. Patent and Trademark Office <a href=\"https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2022.4457\">deployed its Compulsory Invention Secrecy doctrine to withold patent rights for more than 11,000 patent applications</a>, prohibiting their disclosure to prevent technology leakage. While these orders were rescinded <em>en masse</em> at the end of the war, it caused firms to shift their patenting away from the affected classes, with effects persisting through at least 1960.",
+   "desc_html": "During World War II, the U.S. Patent and Trademark Office <a href=\"https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2022.4457\">deployed its Compulsory Invention Secrecy doctrine to withhold patent rights for more than 11,000 patent applications</a>, prohibiting their disclosure to prevent technology leakage. While these orders were rescinded <em>en masse</em> at the end of the war, it caused firms to shift their patenting away from the affected classes, with effects persisting through at least 1960.",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2022.4457\" title=\"deployed its Compulsory Invention Secrecy doctrine to withold patent rights for more than 11,000 patent applications\">pubsonline.informs.org</a>",
+   "sources_html": "<a href=\"https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2022.4457\" title=\"deployed its Compulsory Invention Secrecy doctrine to withhold patent rights for more than 11,000 patent applications\">pubsonline.informs.org</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-11-30",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
-  },
-  "STT-0473": {
-   "id": "STT-0473",
-   "kind": "own",
-   "cat": "darkmatter",
-   "dom": "Cross-cutting",
-   "group": "social",
-   "title": "Product-liability chill on US innovation (1980s–1990s)",
-   "label": "",
-   "qualifier": "",
-   "desc_html": "In the 1980s and 1990s, high expected product liability costs depressed US innovation, terminating or reducing research (in domains such as <a href=\"https://books.google.co.uk/books?hl=en&amp;lr=&amp;id=G8_iv0Cx1gAC&amp;oi=fnd&amp;pg=PA7&amp;dq=National+Academy+of+Sciences.+Developing+New+Contraceptives%3A+Obstacles+and+Opportunities.+Washington%3A+Nat.+Acad.+Press%2C+1990.+&amp;ots=Hz_Hp_BxA5&amp;sig=RVwAMAph7jl12u7884Pys2uIz0A&amp;redir_esc=y#v=onepage&amp;q&amp;f=false\">contraceptive products</a>), or reducing production of various technologies (e.g. the number of <a href=\"https://scholarship.law.vanderbilt.edu/faculty-publications/99/\">US firms producing vaccines for childhood diseases fell from 13 to 3</a> in the 1980s; a similar affect befell US private aircraft production)",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "<a href=\"https://books.google.co.uk/books?hl=en&amp;lr=&amp;id=G8_iv0Cx1gAC&amp;oi=fnd&amp;pg=PA7&amp;dq=National+Academy+of+Sciences.+Developing+New+Contraceptives%3A+Obstacles+and+Opportunities.+Washington%3A+Nat.+Acad.+Press%2C+1990.+&amp;ots=Hz_Hp_BxA5&amp;sig=RVwAMAph7jl12u7884Pys2uIz0A&amp;redir_esc=y#v=onepage&amp;q&amp;f=false\" title=\"contraceptive products\">books.google.co.uk</a>, <a href=\"https://scholarship.law.vanderbilt.edu/faculty-publications/99/\" title=\"US firms producing vaccines for childhood diseases fell from 13 to 3\">scholarship.law.vanderbilt.edu</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-02T21:38Z",
+   "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0475": {
    "id": "STT-0475",
