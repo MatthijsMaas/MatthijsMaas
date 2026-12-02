@@ -24,6 +24,8 @@
   // Anything that points into a shut part opens it: a filter or search with matches there, a click in the figure or
   // the corner menu, a link to a case or category, 'Show these', 'Open all', printing. A part opened this way stays open.
   var parts = Array.prototype.slice.call(document.querySelectorAll('.stt-part'));
+  // a category's section by its key; its id follows its shown name (#cat-delayed-invention), so links do not show older names
+  function catSection(k) { return document.querySelector('section.stt-cat[data-cat="' + k + '"]'); }
   function openPartOf(el) {
     var p = el && el.closest ? el.closest('details.stt-part') : null;
     if (p && !p.open) { p.open = true; return true; }
@@ -196,7 +198,7 @@
   }
 
   function showCategory(cat) {
-    var s = cat && document.getElementById('cat-' + cat);
+    var s = cat && catSection(cat);
     if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
@@ -392,7 +394,7 @@
       links[k].addEventListener('click', function (e) {
         e.preventDefault();
         setOpen(false);
-        go(document.getElementById('cat-' + k), true);
+        go(catSection(k), true);
       });
     });
     document.addEventListener('keydown', function (e) {
@@ -420,8 +422,13 @@
 
   function openFromHash() {
     var id = (location.hash || '').slice(1);
-    if (/^(cat|part)-[a-z]+$/.test(id)) {   // a category or part: open the part it is in, then go there
+    if (/^(cat|part)-[a-z0-9-]+$/.test(id)) {   // a category or part: open the part it is in, then go there
       var t = document.getElementById(id);
+      if (!t && /^cat-[a-z]+$/.test(id)) {   // an older link by key (#cat-withered): go to the category under its present name
+        t = catSection(id.slice(4));
+        if (t) { openPartOf(t); try { history.replaceState(null, '', '#' + t.id); } catch (e) {} t.scrollIntoView({ block: 'start' }); }
+        return;
+      }
       if (t && (openPartOf(t) || (t.tagName === 'DETAILS' && !t.open && (t.open = true)))) t.scrollIntoView({ block: 'start' });
       return;
     }
