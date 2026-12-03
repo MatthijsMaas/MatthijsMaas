@@ -90,7 +90,9 @@ body.stt-review .stt-legend { display: block; }
 .stt-catglyph { flex: none; }
 .stt-catglyph .stt-glyph { width: 120px; height: 40px; }
 p.stt-catdef { grid-column: 3; width: auto; font-size: 1.05rem; line-height: 1.45; margin: 0; padding-top: 2.3rem; }
-h4.stt-dom { font-size: 1.15rem; font-style: italic; font-weight: 400; line-height: 1; margin: 1.6rem 0 0.3rem; opacity: 0.7; }
+/* domain headings in small capitals, not italic, so they cannot be mistaken for a case's label that runs onto a
+   second line (3 Dec) */
+h4.stt-dom { font-size: 1.05rem; font-style: normal; font-variant: small-caps; letter-spacing: 0.06em; font-weight: 400; line-height: 1.2; margin: 1.9rem 0 0.35rem; opacity: 0.7; }
 /* a category without cases: its heading and definition, and one line */
 /* the line sits under the title, in the text column, while the definition runs beside both */
 .stt-cat-empty .stt-cattitle { grid-row: 1; }
@@ -98,7 +100,9 @@ h4.stt-dom { font-size: 1.15rem; font-style: italic; font-weight: 400; line-heig
 p.stt-catnone { grid-column: 1; grid-row: 2; width: auto; margin: 0.5rem 0 0; font-size: 1.1rem; font-style: italic; color: var(--stt-faint); }
 .stt-cat-empty .stt-catglyph, .stt-cat-empty h3 { opacity: 0.6; }
 .stt-case { width: 55%; margin: 0.12rem 0; }
-.stt-case details > summary { cursor: pointer; font-size: 1.2rem; line-height: 1.65; list-style-position: outside; margin-left: 1.1rem; }
+/* a hanging indent: a name or label that runs onto a second line starts further in than the first, so it reads as part of
+   the case above (3 Dec) */
+.stt-case details > summary { cursor: pointer; font-size: 1.2rem; line-height: 1.65; list-style-position: outside; margin-left: 1.1rem; padding-left: 1.3em; text-indent: -1.3em; }
 .stt-case details > summary::marker { color: var(--stt-faint); }
 .stt-title { font-weight: bold; }
 .stt-label { font-size: 0.85em; font-style: italic; opacity: 0.72; }
