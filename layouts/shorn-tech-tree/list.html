@@ -29,7 +29,7 @@
 <p>Public draft v{{ $m.version }}<br>
 Last updated on: {{ dateFormat "2 January 2006" $m.updated }}<br>
 {{ $m.n_cases }} cases · no open licence for now: please cite, and ask before republishing the data<br>
-Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/<br>
+Cite as: Maas, M., &amp; Kemp, L. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/<br>
 {{- with .Params.report_email_user }}
 <a class="stt-mail" href="#" data-u="{{ . }}" data-d="{{ $.Params.report_email_domain }}">Report an error or suggest a case</a>: {{ . }}[at]{{ replace $.Params.report_email_domain "." "[dot]" }}<br>
 {{- end }}
@@ -100,7 +100,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <p class="stt-partclaim">{{ $pt.claim }}</p></div>
 {{- end }}
 {{ range $pt.cats }}{{ with index $cat .key }}
-<section class="stt-cat{{ if not .count }} stt-cat-empty{{ end }}" id="cat-{{ .slug }}" data-cat="{{ .key }}">
+<section class="stt-cat{{ if not .count }} stt-cat-empty{{ end }}" id="cat-{{ .slug }}" data-cat="{{ .key }}"{{ with .old_slugs }} data-old="{{ delimit . " " }}"{{ end }}>
 <div class="stt-cathead"><div class="stt-cattitle"><span class="stt-catglyph" role="img" aria-label="{{ .glyph_label }}" title="{{ .glyph_label }}">{{ .glyph | safeHTML }}</span><h3>{{ .name }} <span class="stt-catcount">{{ .count }}</span></h3></div>
 <p class="stt-catdef">{{ .definition }}</p>{{ if not .count }}<p class="stt-catnone">No cases listed yet.</p>{{ end }}</div>
 {{- if .count }}
@@ -146,6 +146,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
+<li>3 December 2026: the category ‘Inferior leaps’ is now called ‘Locked out by inferior alternative’. Luke Kemp is added to the citation, and the margin has a section of acknowledgements.</li>
 <li>2 December 2026, third update: 538 cases. The entry on proposals for the survivable basing of ICBMs (STT-0057) is split into its 28 separate basing methods (26 in Crushed seeds, 1 in Abandoned development, 1 in Forlorn prototypes); the first keeps the ID STT-0057. Three names corrected (GLP-1, telepathic, Flettner), and the Moho drilling case (STT-0504) is now credited to Benjamin Brady's agents, who found it.</li>
 <li>2 December 2026, second update: 511 cases. Six new: an open-hold 'flatbed' transport aircraft and a Mars aeroplane (Crushed seeds), the Curtiss-Wright Air Car (Forlorn prototypes), Brunel's broad gauge (Inferior leaps), and Thomson's pneumatic tyre of 1845 and US machine translation programmes (False dawns). 25 cases were revised, most of them with new names and labels; two of them moved category (STT-0311 to Crushed seeds, STT-0382 to Withdrawn technologies). 20 more were newly reviewed. The definition of Lost innovations now also covers technologies nobody recovered for centuries.</li>
 <li>2 December 2026: the page is no longer organised as a tree. The categories now stand in four parts. Part I holds the core categories of abandoned and forgone technologies, roughly in order of how far each got; three supporting parts (late arrivals, overpromises, frictions and fumbles) follow, folded shut until opened. The figure follows the same order. Working names for seven categories: Repeated development failures (was Development hell), Withdrawn technologies (Withered branches), Underpowered impact (Underpowered dreams), Delayed adoption (Protracted adoption), Delayed invention (Overhanging fruit), Bungled procurement (Procurement and deployment bungles) and Locally abandoned (Locally atrophied branches). A new category, Lost innovations, has no cases yet. The introduction counts the cases in the core categories. No cases added, removed or changed. Later the same day: links to a category follow its shown name (for example #cat-delayed-invention).</li>

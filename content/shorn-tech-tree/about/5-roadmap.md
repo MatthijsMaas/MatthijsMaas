@@ -16,7 +16,7 @@ Several category names are working names and may still change.
 - **Repeated development failures** – i.e. technologies subject to decades of sustained attempts (including, potentially, contemporary revivals), but where all have failed to date.
 - **Forlorn prototypes** – i.e. operational prototypes built and tested, then scrapped.
 - **Withdrawn technologies** – i.e. technologies that were adopted, then mostly or completely phased out without being clearly outperformed (on all relevant functions or dimensions).
-- **Inferior leaps** – Competitions where a worse technology won, temporarily or persistently.
+- **Locked out by inferior alternative** – Competitions where a worse technology won, temporarily or persistently.
 - **Lost innovations** – i.e. technologies that were once made or used and then could not be rebuilt, even by those who tried, or that nobody recovered for centuries, because the principles or the know-how were no longer understood: today, or for a long stretch of history. (No cases listed yet.)
 
 **II. Late arrivals** (stalled or set aside for a long time, then taken up after all: these speak to the view that a delayed technology arrives in the end):

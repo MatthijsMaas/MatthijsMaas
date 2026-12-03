@@ -424,8 +424,8 @@
     var id = (location.hash || '').slice(1);
     if (/^(cat|part)-[a-z0-9-]+$/.test(id)) {   // a category or part: open the part it is in, then go there
       var t = document.getElementById(id);
-      if (!t && /^cat-[a-z]+$/.test(id)) {   // an older link by key (#cat-withered): go to the category under its present name
-        t = catSection(id.slice(4));
+      if (!t && /^cat-[a-z0-9-]+$/.test(id)) {   // an older link, by key (#cat-withered) or by a former name (#cat-inferior-leaps)
+        t = catSection(id.slice(4)) || document.querySelector('section.stt-cat[data-old~="' + id.slice(4) + '"]');
         if (t) { openPartOf(t); try { history.replaceState(null, '', '#' + t.id); } catch (e) {} t.scrollIntoView({ block: 'start' }); }
         return;
       }
