@@ -285,7 +285,24 @@
   each('a[href="#changelog"]', function (a) { a.addEventListener('click', function () { if (changelog) changelog.open = true; }); });
   // Printing (or saving as PDF from the browser) shows every entry the filters show, then restores the page.
   var openedForPrint = [];
+  // The header of a printed view (4 Dec): what the filters select, how many cases, and when it was printed.
+  function describeView() {
+    var bits = [], txt = function (el) { return el ? el.options[el.selectedIndex].text : ''; };
+    if (state.cat) { var s_ = catSection(state.cat); if (s_) bits.push(s_.querySelector('h3').firstChild.textContent.trim()); }
+    if (state.group) bits.push(txt(group));
+    if (state.by) bits.push(txt(by));
+    if (state.cause) bits.push(txt(cause));
+    if (state.q) bits.push('search ‘' + state.q + '’');
+    if (state.fresh) bits.push('added or revised recently');
+    var n = document.querySelectorAll('.stt-case:not(.stt-hidden)').length;
+    return bits.length ? 'Selection: ' + bits.join(' · ') + ' (' + n + ' of ' + total + ' cases)' : 'All ' + n + ' cases';
+  }
+  var psel = document.getElementById('stt-psel'), pdate = document.getElementById('stt-pdate');
+  var printBtn = document.getElementById('stt-print');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
   window.addEventListener('beforeprint', function () {
+    if (psel) psel.textContent = describeView();
+    if (pdate) { try { pdate.textContent = '; printed on ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) {} }
     openedForPrint = shownDetails().concat(parts.filter(function (p) { return p.tagName === 'DETAILS' && !p.classList.contains('stt-hidden'); }))
       .filter(function (d) { return !d.open; });
     openedForPrint.forEach(function (d) { d.open = true; });
