@@ -15,9 +15,10 @@
 <meta property="og:image" content="{{ $image }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32.png" | relURL }}">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+{{- $icons := "" }}{{ if eq .Section "shorn-tech-tree" }}{{ $icons = "shorn-tech-tree/" }}{{ end }}
+<link rel="icon" href="{{ printf "%sfavicon.ico" $icons | relURL }}" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ printf "%sfavicon-32.png" $icons | relURL }}">
+<link rel="apple-touch-icon" href="{{ printf "%sapple-touch-icon.png" $icons | relURL }}">
 <script>try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
 <link rel="stylesheet" href="{{ "css/tufte.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
