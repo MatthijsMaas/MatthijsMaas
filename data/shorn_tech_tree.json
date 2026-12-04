@@ -2,22 +2,22 @@
  "meta": {
   "version": "0.1",
   "date": "2026-11-20",
-  "updated": "2026-12-03",
-  "n_cases": 538,
-  "n_own": 440,
-  "n_core": 395,
+  "updated": "2026-12-04",
+  "n_cases": 562,
+  "n_own": 430,
+  "n_core": 417,
   "n_fields": 3,
-  "n_desk": 98,
-  "n_unchecked": 242,
-  "n_text_own": 470,
+  "n_desk": 132,
+  "n_unchecked": 238,
+  "n_text_own": 494,
   "n_text_rewritten": 34,
   "n_text_ai": 34,
   "n_found_agents": 10,
-  "n_milaero": 331,
-  "n_reserve": 346,
-  "n_list": 884,
-  "n_candidates": 585,
-  "edition": "2026-12-02T21:53Z"
+  "n_milaero": 349,
+  "n_reserve": 348,
+  "n_list": 910,
+  "n_candidates": 588,
+  "edition": "2026-12-04T10:26Z"
  },
  "tiers": [
   {
@@ -179,7 +179,7 @@
   {
    "cat": "crushed",
    "name": "Crushed seeds",
-   "total": 78,
+   "total": 80,
    "cells": [
     {
      "g": "milair",
@@ -239,10 +239,10 @@
     },
     {
      "g": "civspace",
-     "n": 8,
+     "n": 9,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 11
+     "d": 12
     },
     {
      "g": "land",
@@ -302,10 +302,10 @@
     },
     {
      "g": "enviro",
-     "n": 1,
+     "n": 2,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 7
+     "d": 8
     },
     {
      "g": "social",
@@ -331,7 +331,7 @@
   {
    "cat": "abandoned",
    "name": "Abandoned development",
-   "total": 77,
+   "total": 87,
    "cells": [
     {
      "g": "milair",
@@ -349,10 +349,10 @@
     },
     {
      "g": "nuclear",
-     "n": 10,
+     "n": 17,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 12
+     "d": 14
     },
     {
      "g": "naval",
@@ -363,10 +363,10 @@
     },
     {
      "g": "biochem",
-     "n": 4,
+     "n": 5,
      "full": "Biological & chemical weapons",
      "first": false,
-     "d": 9
+     "d": 10
     },
     {
      "g": "intel",
@@ -454,10 +454,10 @@
     },
     {
      "g": "enviro",
-     "n": 3,
+     "n": 5,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 9
+     "d": 10
     },
     {
      "g": "social",
@@ -483,7 +483,7 @@
   {
    "cat": "devhell",
    "name": "Repeated development failures",
-   "total": 52,
+   "total": 53,
    "cells": [
     {
      "g": "milair",
@@ -494,10 +494,10 @@
     },
     {
      "g": "milspace",
-     "n": 1,
+     "n": 2,
      "full": "Military space systems",
      "first": false,
-     "d": 7
+     "d": 8
     },
     {
      "g": "nuclear",
@@ -529,7 +529,7 @@
     },
     {
      "g": "weapons",
-     "n": 4,
+     "n": 3,
      "full": "Other weapons & military systems",
      "first": false,
      "d": 9
@@ -543,17 +543,17 @@
     },
     {
      "g": "civspace",
-     "n": 13,
+     "n": 15,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 13
+     "d": 14
     },
     {
      "g": "land",
-     "n": 3,
+     "n": 2,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 9
+     "d": 8
     },
     {
      "g": "maritime",
@@ -635,7 +635,7 @@
   {
    "cat": "forlorn",
    "name": "Forlorn prototypes",
-   "total": 99,
+   "total": 104,
    "cells": [
     {
      "g": "milair",
@@ -695,17 +695,17 @@
     },
     {
      "g": "civspace",
-     "n": 2,
+     "n": 4,
      "full": "Civil space systems & exploration",
      "first": false,
-     "d": 8
+     "d": 9
     },
     {
      "g": "land",
-     "n": 10,
+     "n": 13,
      "full": "Transport & land vehicles",
      "first": false,
-     "d": 12
+     "d": 13
     },
     {
      "g": "maritime",
@@ -787,7 +787,7 @@
   {
    "cat": "withered",
    "name": "Withdrawn technologies",
-   "total": 87,
+   "total": 91,
    "cells": [
     {
      "g": "milair",
@@ -819,7 +819,7 @@
     },
     {
      "g": "biochem",
-     "n": 5,
+     "n": 6,
      "full": "Biological & chemical weapons",
      "first": false,
      "d": 10
@@ -840,10 +840,10 @@
     },
     {
      "g": "civair",
-     "n": 10,
+     "n": 12,
      "full": "Civil aircraft",
      "first": true,
-     "d": 12
+     "d": 13
     },
     {
      "g": "civspace",
@@ -910,10 +910,10 @@
     },
     {
      "g": "enviro",
-     "n": 2,
+     "n": 3,
      "full": "Environment & fundamental science",
      "first": false,
-     "d": 8
+     "d": 9
     },
     {
      "g": "social",
@@ -1547,7 +1547,7 @@
   {
    "cat": "falsedawn",
    "name": "False dawns",
-   "total": 31,
+   "total": 32,
    "cells": [
     {
      "g": "milair",
@@ -1565,10 +1565,10 @@
     },
     {
      "g": "nuclear",
-     "n": 1,
+     "n": 2,
      "full": "Nuclear & strategic weapons",
      "first": false,
-     "d": 7
+     "d": 8
     },
     {
      "g": "naval",
@@ -2003,7 +2003,7 @@
   {
    "cat": "underpowered",
    "name": "Underpowered impact",
-   "total": 42,
+   "total": 43,
    "cells": [
     {
      "g": "milair",
@@ -2049,10 +2049,10 @@
     },
     {
      "g": "weapons",
-     "n": 1,
+     "n": 2,
      "full": "Other weapons & military systems",
      "first": false,
-     "d": 7
+     "d": 8
     },
     {
      "g": "civair",
@@ -2795,37 +2795,37 @@
    "fold": false,
    "short": "given up: the core cases, roughly in order of how far each got",
    "claim": "Technologies that were proposed, developed, built or used, and then given up. These make the strongest case that where technology ends up is not inevitable. Roughly in order of how far each got.",
-   "count": 395,
+   "count": 417,
    "cats": [
     {
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 78
+     "count": 80
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 77
+     "count": 87
     },
     {
      "key": "devhell",
      "name": "Repeated development failures",
      "slug": "repeated-development-failures",
-     "count": 52
+     "count": 53
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 99
+     "count": 104
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 87
+     "count": 91
     },
     {
      "key": "inferior",
@@ -2848,7 +2848,7 @@
    "fold": true,
    "short": "stalled or set aside for a long time, then taken up after all",
    "claim": "Ideas and technologies that stalled, or were set aside, for a long time before they took off. They speak to the view that a delayed technology arrives in the end.",
-   "count": 33,
+   "count": 34,
    "cats": [
     {
      "key": "overhanging",
@@ -2866,7 +2866,7 @@
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 31
+     "count": 32
     }
    ]
   },
@@ -2877,7 +2877,7 @@
    "fold": true,
    "short": "announced with fanfare; hit a wall, or delivered far less",
    "claim": "Proposals announced with much fanfare that ran into fundamental limits, were mostly about the fanfare, or arrived with far less effect than promised. Not every proposed technology was a serious plan to build something, and advocates err too.",
-   "count": 81,
+   "count": 82,
    "cats": [
     {
      "key": "performative",
@@ -2895,7 +2895,7 @@
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 42
+     "count": 43
     }
    ]
   },
@@ -2941,7 +2941,7 @@
    "name": "Crushed seeds",
    "definition": "Technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "def_line": 156,
-   "count": 78,
+   "count": 80,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -2988,7 +2988,8 @@
       "STT-0043",
       "STT-0044",
       "STT-0494",
-      "STT-0508"
+      "STT-0508",
+      "STT-0176"
      ]
     },
     {
@@ -3078,7 +3079,8 @@
     {
      "name": "Environmental",
      "ids": [
-      "STT-0069"
+      "STT-0069",
+      "STT-0540"
      ]
     }
    ],
@@ -3093,7 +3095,7 @@
    "name": "Abandoned development",
    "definition": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "def_line": 248,
-   "count": 77,
+   "count": 87,
    "domains": [
     {
      "name": "Civil aircraft",
@@ -3160,7 +3162,14 @@
       "STT-0108",
       "STT-0109",
       "STT-0110",
+      "STT-0541",
+      "STT-0542",
       "STT-0111",
+      "STT-0543",
+      "STT-0544",
+      "STT-0545",
+      "STT-0546",
+      "STT-0547",
       "STT-0112",
       "STT-0113",
       "STT-0538"
@@ -3172,7 +3181,8 @@
       "STT-0114",
       "STT-0115",
       "STT-0116",
-      "STT-0117"
+      "STT-0117",
+      "STT-0548"
      ]
     },
     {
@@ -3241,7 +3251,9 @@
     {
      "name": "Environmental",
      "ids": [
-      "STT-0140"
+      "STT-0140",
+      "STT-0549",
+      "STT-0550"
      ]
     },
     {
@@ -3269,14 +3281,13 @@
    "name": "Repeated development failures",
    "definition": "Technologies that have seen sustained, continuous and costly attempts for development for decades, which (to date) have all failed. They differ from abandoned development in that there are still active programs.",
    "def_line": 756,
-   "count": 52,
+   "count": 53,
    "domains": [
     {
      "name": "Transport & land vehicles",
      "ids": [
       "STT-0161",
-      "STT-0162",
-      "STT-0163"
+      "STT-0162"
      ]
     },
     {
@@ -3304,7 +3315,9 @@
       "STT-0173",
       "STT-0174",
       "STT-0175",
-      "STT-0176",
+      "STT-0551",
+      "STT-0552",
+      "STT-0553",
       "STT-0177",
       "STT-0178",
       "STT-0179",
@@ -3316,7 +3329,8 @@
     {
      "name": "Military space systems",
      "ids": [
-      "STT-0181"
+      "STT-0181",
+      "STT-0554"
      ]
     },
     {
@@ -3330,8 +3344,7 @@
      "ids": [
       "STT-0183",
       "STT-0184",
-      "STT-0185",
-      "STT-0186"
+      "STT-0185"
      ]
     },
     {
@@ -3410,13 +3423,16 @@
    "name": "Forlorn prototypes",
    "definition": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "def_line": 518,
-   "count": 99,
+   "count": 104,
    "domains": [
     {
      "name": "Transport & land vehicles",
      "ids": [
       "STT-0211",
       "STT-0212",
+      "STT-0555",
+      "STT-0556",
+      "STT-0557",
       "STT-0213",
       "STT-0214",
       "STT-0215",
@@ -3440,7 +3456,7 @@
       "STT-0227",
       "STT-0228",
       "STT-0229",
-      "STT-0230",
+      "STT-0558",
       "STT-0231",
       "STT-0232",
       "STT-0233",
@@ -3469,7 +3485,9 @@
      "name": "Civil space systems & space exploration",
      "ids": [
       "STT-0249",
-      "STT-0250"
+      "STT-0250",
+      "STT-0559",
+      "STT-0560"
      ]
     },
     {
@@ -3524,7 +3542,7 @@
       "STT-0276",
       "STT-0277",
       "STT-0278",
-      "STT-0279",
+      "STT-0561",
       "STT-0280",
       "STT-0281",
       "STT-0282",
@@ -3608,7 +3626,7 @@
    "name": "Withdrawn technologies",
    "definition": "Technologies that saw only (very) limited societal adoption or deployment before being (almost or entirely) phased out, without being replaced by a successor technology that obviously outperforms them.",
    "def_line": 871,
-   "count": 87,
+   "count": 91,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3625,6 +3643,7 @@
     {
      "name": "Civil aircraft",
      "ids": [
+      "STT-0562",
       "STT-0390",
       "STT-0391",
       "STT-0392",
@@ -3634,7 +3653,8 @@
       "STT-0396",
       "STT-0397",
       "STT-0398",
-      "STT-0399"
+      "STT-0399",
+      "STT-0230"
      ]
     },
     {
@@ -3666,6 +3686,7 @@
      "name": "Biological & chemical weapons",
      "ids": [
       "STT-0410",
+      "STT-0563",
       "STT-0411",
       "STT-0412",
       "STT-0413",
@@ -3767,6 +3788,7 @@
      "name": "Environmental",
      "ids": [
       "STT-0453",
+      "STT-0564",
       "STT-0454"
      ]
     },
@@ -3884,7 +3906,7 @@
    "name": "False dawns",
    "definition": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "def_line": 1155,
-   "count": 31,
+   "count": 32,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3921,7 +3943,8 @@
     {
      "name": "Nuclear & strategic weapons, delivery systems & countermeasures",
      "ids": [
-      "STT-0319"
+      "STT-0319",
+      "STT-0565"
      ]
     },
     {
@@ -4141,7 +4164,7 @@
    "name": "Underpowered impact",
    "definition": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "def_line": 1056,
-   "count": 42,
+   "count": 43,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -4190,6 +4213,7 @@
     {
      "name": "Other weapons & military systems",
      "ids": [
+      "STT-0279",
       "STT-0354"
      ]
     },
@@ -4457,31 +4481,31 @@
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 78
+     "count": 80
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 77
+     "count": 87
     },
     {
      "key": "devhell",
      "name": "Repeated development failures",
      "slug": "repeated-development-failures",
-     "count": 52
+     "count": 53
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 99
+     "count": 104
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 87
+     "count": 91
     },
     {
      "key": "inferior",
@@ -4505,7 +4529,7 @@
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 31
+     "count": 32
     }
    ]
   },
@@ -4529,7 +4553,7 @@
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 42
+     "count": 43
     }
    ]
   },
@@ -5153,6 +5177,27 @@
    "changed_at": "2026-12-02T21:38Z",
    "reviewed_at": "2026-12-02T21:38Z"
   },
+  "STT-0176": {
+   "id": "STT-0176",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Single-stage-to-orbit spacecraft: integrated reusable capsules",
+   "label": "Chrysler SERV",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Chrysler_SERV\">Integrated reusable capsule spacecraft</a> (<a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\">Wikipedia, Single-stage-to-orbit</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Chrysler_SERV\" title=\"integrated reusable capsule spacecraft\">1</a> <a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\" title=\"Wikipedia, Single-stage-to-orbit\">2</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
   "STT-0045": {
    "id": "STT-0045",
    "kind": "own",
@@ -5456,7 +5501,7 @@
    "title": "Survivable ICBM basing: fixed seabed silos",
    "label": "Orca",
    "qualifier": "",
-   "desc_html": "Survivable ICBM basing on '<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\">seabed bottom launchers</a>', i.e. in fixed silos or capsules anchored at the bottom of the ocean seabed, capable of unmooring and floating to the surface for launch ('ORCA concept') (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
+   "desc_html": "Survivable ICBM basing on '<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\">seabed bottom launchers</a>', i.e. in capsules anchored at the bottom of the ocean seabed, capable of unmooring and floating to the surface for launch ('ORCA concept') (<a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\">DoD, 1980</a>)",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201969%E2%80%9370.pdf\" title=\"seabed bottom launchers\">SIPRI</a>, <a href=\"https://web.archive.org/web/20170503015459/http://www.dtic.mil/dtic/tr/fulltext/u2/a956443.pdf\" title=\"DoD, 1980\">Internet Archive</a>",
@@ -5465,7 +5510,7 @@
    "by_line": "Written by me; split into its own entry",
    "reviewed": "2026-12-01",
    "added_at": "2026-12-02T21:53Z",
-   "changed_at": "2026-12-02T21:53Z",
+   "changed_at": "2026-12-04T10:26Z",
    "reviewed_at": "2026-12-02T21:53Z"
   },
   "STT-0515": {
@@ -6202,6 +6247,27 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0540": {
+   "id": "STT-0540",
+   "kind": "split",
+   "cat": "crushed",
+   "dom": "Environmental",
+   "group": "enviro",
+   "title": "Geoengineering: space sunshades",
+   "label": "Angel L1 sunshade",
+   "qualifier": "",
+   "desc_html": "Space sunshades: a cloud of trillions of small, thin spacecraft at the inner Lagrange point to block 1.8% of sunlight, costed in 2006 at a few trillion dollars over about 25 years (<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC1859907\">Angel, PNAS 2006</a>); only an optical prototype was built, with NIAC funding (<a href=\"https://en.wikipedia.org/wiki/Space_sunshade\">Wikipedia, 'Space sunshade'</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC1859907\" title=\"Angel, PNAS 2006\">NCBI</a>, <a href=\"https://en.wikipedia.org/wiki/Space_sunshade\" title=\"Wikipedia, &#x27;Space sunshade&#x27;\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0070": {
    "id": "STT-0070",
@@ -7066,45 +7132,192 @@
   },
   "STT-0110": {
    "id": "STT-0110",
-   "kind": "own",
+   "kind": "split",
    "cat": "abandoned",
    "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
    "group": "nuclear",
-   "title": "Various nuclear warhead delivery systems",
-   "label": "in the USSR and/or US",
+   "title": "Nuclear warhead delivery: lenticular re-entry systems",
+   "label": "Lenticular Reentry Vehicle",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Lenticular_Reentry_Vehicle\">Lenticular (disc-shaped) nuclear warhead re-entry systems</a>",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Lenticular_Reentry_Vehicle\" title=\"lenticular (disc-shaped) nuclear warhead re-entry systems\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0541": {
+   "id": "STT-0541",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Nuclear warhead delivery: bomber missiles (manned ICBMs)",
+   "label": "Bell BoMi",
+   "qualifier": "",
+   "desc_html": "'<a href=\"https://nationalinterest.org/blog/reboot/bombers-space-military-once-wanted-manned-icbms-bomb-russians-154906\">Bomber missiles</a>' (<a href=\"http://www.astronautix.com/b/bomi.html\">manned ICBMs</a> with recoverable glider spaceplanes)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://nationalinterest.org/blog/reboot/bombers-space-military-once-wanted-manned-icbms-bomb-russians-154906\" title=\"bomber missiles\">The National Interest</a>, <a href=\"http://www.astronautix.com/b/bomi.html\" title=\"manned ICBMs\">Astronautix</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0542": {
+   "id": "STT-0542",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Nuclear warhead delivery: modified Boeing 747 aircraft",
+   "label": "MC-747, 1974",
    "qualifier": "",
    "desc_html": "",
-   "subs_html": "<ul><li><a href=\"https://en.wikipedia.org/wiki/Lenticular_Reentry_Vehicle\">Lenticular (disc-shaped) nuclear warhead re-entry systems</a></li><li><a href=\"https://web.archive.org/web/20110807005346/http://astronautix.com/lvs/kelomber.htm\">Intercontinental boost-glide missiles</a></li><li>'<a href=\"https://nationalinterest.org/blog/reboot/bombers-space-military-once-wanted-manned-icbms-bomb-russians-154906\">Bomber missiles</a>' (<a href=\"http://www.astronautix.com/b/bomi.html\">manned ICBMs</a> with recoverable glider spaceplanes)</li><li><a href=\"https://en.wikipedia.org/wiki/WS-124A_Flying_Cloud\">High-altitude balloons</a></li><li><a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1316\">Modified Boeing 747 aircraft</a></li></ul>",
+   "subs_html": "",
    "notes_html": "",
-   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Lenticular_Reentry_Vehicle\" title=\"lenticular (disc-shaped) nuclear warhead re-entry systems\">1</a> <a href=\"https://en.wikipedia.org/wiki/WS-124A_Flying_Cloud\" title=\"high-altitude balloons\">2</a>, <a href=\"https://web.archive.org/web/20110807005346/http://astronautix.com/lvs/kelomber.htm\" title=\"intercontinental boost-glide missiles\">Internet Archive</a>, <a href=\"https://nationalinterest.org/blog/reboot/bombers-space-military-once-wanted-manned-icbms-bomb-russians-154906\" title=\"bomber missiles\">The National Interest</a>, <a href=\"http://www.astronautix.com/b/bomi.html\" title=\"manned ICBMs\">Astronautix</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1316\" title=\"modified Boeing 747 aircraft\">Aerospace Projects Review</a>",
+   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1316\" title=\"modified Boeing 747 aircraft\">Aerospace Projects Review</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0111": {
    "id": "STT-0111",
-   "kind": "own",
+   "kind": "split",
    "cat": "abandoned",
    "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
    "group": "nuclear",
-   "title": "Space-based midcourse strategic anti-ballistic missile defence",
-   "label": "numerous programmes, e.g. Zenith Star, Skif-DM, Prometheus, Casaba-Howitzer, BAMBI, Smart Rocks and Brilliant Pebbles",
+   "title": "Space-based midcourse missile defence: orbital missile platforms",
+   "label": "",
    "qualifier": "",
-   "desc_html": "Numerous forms of space-based midcourse strategic anti-ballistic missile defence; involving, amongst others:",
-   "subs_html": "<ul><li>Orbital <a href=\"https://www.thespacereview.com/article/4598/1\">missile platforms</a></li><li>Orbital <a href=\"https://nationalinterest.org/blog/reboot/zenith-star-americas-1980s-attempt-weaponizing-lasers-space-194375\">chemical laser</a><a href=\"https://www.smithsonianmag.com/air-space-magazine/soviet-star-wars-8758185/\">battle stations</a> ('Zenith Star'; <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=521\">mocked up at full scale</a>)</li><li>Nuclear-bomb-powered <a href=\"https://en.wikipedia.org/wiki/Project_Excalibur\">X-ray lasers</a></li><li><a href=\"https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.59.S1\">Directed-energy weapons</a></li><li><a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1420\">Swarms</a> of <a href=\"https://en.wikipedia.org/wiki/Brilliant_Pebbles#Smart_Rocks\">small, rocket-powered</a> <a href=\"http://www.aerospaceprojectsreview.com/blog/?p=1420\">kinetic impactor satellites</a> or <a href=\"https://en.wikipedia.org/wiki/Project_BAMBI\">interceptors dragging wire webs</a></li><li><a href=\"https://en.wikipedia.org/wiki/Strategic_Defense_Initiative\">Hypervelocity</a> <a href=\"https://commons.wikimedia.org/wiki/File:Space_railgun.jpg\">railguns</a></li><li><a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html\">Shaped-charge 'nuclear shotguns'</a>, using hydrogen bombs to project plasma beams (e.g. <a href=\"https://en.wikipedia.org/wiki/Casaba-Howitzer\">Casaba-Howitzer</a>' concepts), or kinetic impactors (Project <a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html#:~:text=.%5BBr2%5D-,PROMETHEUS,-PROMETHEUS%20was%20Los\">Prometheus</a>) towards a target</li></ul>",
+   "desc_html": "",
+   "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://www.thespacereview.com/article/4598/1\" title=\"missile platforms\">The Space Review</a>, <a href=\"https://nationalinterest.org/blog/reboot/zenith-star-americas-1980s-attempt-weaponizing-lasers-space-194375\" title=\"chemical laser\">The National Interest</a>, <a href=\"https://www.smithsonianmag.com/air-space-magazine/soviet-star-wars-8758185/\" title=\"battle stations\">Smithsonian</a>, Aerospace Projects Review <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=521\" title=\"mocked up at full scale\">1</a> <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1420\" title=\"swarms\">2</a> <a href=\"http://www.aerospaceprojectsreview.com/blog/?p=1420\" title=\"kinetic impactor satellites\">3</a>, Wikipedia <a href=\"https://en.wikipedia.org/wiki/Project_Excalibur\" title=\"X-ray lasers\">1</a> <a href=\"https://en.wikipedia.org/wiki/Brilliant_Pebbles#Smart_Rocks\" title=\"small, rocket-powered\">2</a> <a href=\"https://en.wikipedia.org/wiki/Project_BAMBI\" title=\"interceptors dragging wire webs\">3</a> <a href=\"https://en.wikipedia.org/wiki/Strategic_Defense_Initiative\" title=\"hypervelocity\">4</a> <a href=\"https://en.wikipedia.org/wiki/Casaba-Howitzer\" title=\"Casaba-Howitzer\">5</a>, <a href=\"https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.59.S1\" title=\"directed-energy weapons\">journals.aps.org</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Space_railgun.jpg\" title=\"railguns\">commons.wikimedia.org</a>, atomic-skies (Blogspot) <a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html\" title=\"shaped-charge &#x27;nuclear shotguns&#x27;\">1</a> <a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html#:~:text=.%5BBr2%5D-,PROMETHEUS,-PROMETHEUS%20was%20Los\" title=\"Prometheus\">2</a>",
+   "sources_html": "<a href=\"https://www.thespacereview.com/article/4598/1\" title=\"missile platforms\">The Space Review</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "2026-11-20",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
    "added_at": "",
-   "changed_at": "2026-11-27T15:53Z",
+   "changed_at": "2026-12-04T10:26Z",
    "reviewed_at": ""
+  },
+  "STT-0543": {
+   "id": "STT-0543",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Space-based boost-phase missile defence: orbital chemical-laser battle stations",
+   "label": "Zenith Star, Skif-DM",
+   "qualifier": "",
+   "desc_html": "Orbital <a href=\"https://nationalinterest.org/blog/reboot/zenith-star-americas-1980s-attempt-weaponizing-lasers-space-194375\">chemical laser</a> <a href=\"https://www.smithsonianmag.com/air-space-magazine/soviet-star-wars-8758185/\">battle stations</a> ('Zenith Star'; <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=521\">mocked up at full scale</a>) (<a href=\"https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.59.S1\">APS study, 1987</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://nationalinterest.org/blog/reboot/zenith-star-americas-1980s-attempt-weaponizing-lasers-space-194375\" title=\"chemical laser\">The National Interest</a>, <a href=\"https://www.smithsonianmag.com/air-space-magazine/soviet-star-wars-8758185/\" title=\"battle stations\">Smithsonian</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=521\" title=\"mocked up at full scale\">Aerospace Projects Review</a>, <a href=\"https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.59.S1\" title=\"APS study, 1987\">journals.aps.org</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0544": {
+   "id": "STT-0544",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Space-based boost-phase missile defence: nuclear-bomb-powered X-ray lasers",
+   "label": "Project Excalibur",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Project_Excalibur\" title=\"X-ray lasers\">Wikipedia</a>, <a href=\"https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.59.S1\" title=\"APS study, 1987\">journals.aps.org</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0545": {
+   "id": "STT-0545",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Space-based boost-phase missile defence: ground-based lasers with orbital relay mirrors",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://www.globalsecurity.org/space/systems/gbl.htm\">Ground-based lasers refracted through orbital relay mirrors</a> (defeated by atmospheric distortion, vulnerability of the relay constellation, and immense power requirements.) (<a href=\"https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.59.S1\">APS study, 1987</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.globalsecurity.org/space/systems/gbl.htm\" title=\"Ground-based lasers refracted through orbital relay mirrors\">GlobalSecurity.org</a>, <a href=\"https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.59.S1\" title=\"APS study, 1987\">journals.aps.org</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0546": {
+   "id": "STT-0546",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Space-based midcourse missile defence: hypervelocity railguns",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Strategic_Defense_Initiative\" title=\"hypervelocity\">Wikipedia</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Space_railgun.jpg\" title=\"railguns\">commons.wikimedia.org</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0547": {
+   "id": "STT-0547",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Space-based midcourse missile defence: shaped-charge 'nuclear shotguns'",
+   "label": "Casaba-Howitzer, Prometheus",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html\">Shaped-charge 'nuclear shotguns'</a>, using hydrogen bombs to project plasma beams (e.g. '<a href=\"https://en.wikipedia.org/wiki/Casaba-Howitzer\">Casaba-Howitzer</a>' concepts), or kinetic impactors (Project <a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html#:~:text=.%5BBr2%5D-,PROMETHEUS,-PROMETHEUS%20was%20Los\">Prometheus</a>) towards a target",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "atomic-skies (Blogspot) <a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html\" title=\"shaped-charge &#x27;nuclear shotguns&#x27;\">1</a> <a href=\"https://atomic-skies.blogspot.com/2015/03/third-generation-nuclear-weapons.html#:~:text=.%5BBr2%5D-,PROMETHEUS,-PROMETHEUS%20was%20Los\" title=\"Prometheus\">2</a>, <a href=\"https://en.wikipedia.org/wiki/Casaba-Howitzer\" title=\"Casaba-Howitzer\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0112": {
    "id": "STT-0112",
@@ -7252,6 +7465,27 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0548": {
+   "id": "STT-0548",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Biological & chemical weapons",
+   "group": "biochem",
+   "title": "Biological and chemical weapons delivery: high-altitude balloons",
+   "label": "WS-124A Flying Cloud",
+   "qualifier": "",
+   "desc_html": "Biological and chemical weapons delivery system using <a href=\"https://en.wikipedia.org/wiki/WS-124A_Flying_Cloud\">high-altitude balloons</a>",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/WS-124A_Flying_Cloud\" title=\"high-altitude balloons\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs",
+   "by_line": "Written by me; split into its own entry",
+   "reviewed": "2026-12-01",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0118": {
    "id": "STT-0118",
@@ -7738,24 +7972,66 @@
   },
   "STT-0140": {
    "id": "STT-0140",
-   "kind": "own",
+   "kind": "split",
    "cat": "abandoned",
    "dom": "Environmental",
    "group": "enviro",
-   "title": "Various geoengineering techniques and their delivery systems",
-   "label": "",
+   "title": "Geoengineering: stratospheric aerosol injection",
+   "label": "SPICE; SCoPEx",
    "qualifier": "",
-   "desc_html": "",
+   "desc_html": "Stratospheric aerosol injection <a href=\"https://wiki.aiimpacts.org/doku.php?id=responses_to_ai%3Atechnological_inevitability%3Aincentivized_technologies_not_pursued%3Ageoengineering\">techniques</a> and their <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0016328717301696\">delivery systems</a>",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Outdoor tests stopped twice: the UK SPICE project called off its 1 km balloon-and-hose trial in 2012, over missing governance rules and a patent application by team members (<a href=\"https://www.nature.com/articles/nature.2012.10645\">Nature, 2012</a>); Harvard halted SCoPEx, which would have released a few kilograms of material from a stratospheric balloon, in March 2024 (<a href=\"https://www.technologyreview.com/2024/03/18/1089879/\">MIT Technology Review, 2024</a>).</p>",
+   "sources_html": "<a href=\"https://wiki.aiimpacts.org/doku.php?id=responses_to_ai%3Atechnological_inevitability%3Aincentivized_technologies_not_pursued%3Ageoengineering\" title=\"techniques\">AI Impacts</a>, <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0016328717301696\" title=\"delivery systems\">ScienceDirect</a>, <a href=\"https://www.nature.com/articles/nature.2012.10645\" title=\"Nature, 2012\">Nature</a>, <a href=\"https://www.technologyreview.com/2024/03/18/1089879/\" title=\"MIT Technology Review, 2024\">MIT Technology Review</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0549": {
+   "id": "STT-0549",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Environmental",
+   "group": "enviro",
+   "title": "Geoengineering: marine cloud brightening",
+   "label": "Alameda / USS Hornet test",
+   "qualifier": "",
+   "desc_html": "Marine cloud brightening: spraying fine sea-salt particles to make low clouds over the ocean reflect more sunlight; the first US outdoor test, a sprayer on the decommissioned carrier USS Hornet in Alameda, California, was halted by the city in May 2024 and ended by a unanimous council vote in June (<a href=\"https://www.nbcnews.com/science/environment/cloud-brightening-research-shut-down-california-rcna155516\">NBC News, 2024</a>)",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://wiki.aiimpacts.org/doku.php?id=responses_to_ai%3Atechnological_inevitability%3Aincentivized_technologies_not_pursued%3Ageoengineering\" title=\"geoengineering techniques\">AI Impacts</a>, <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0016328717301696\" title=\"delivery systems\">ScienceDirect</a>",
+   "sources_html": "<a href=\"https://www.nbcnews.com/science/environment/cloud-brightening-research-shut-down-california-rcna155516\" title=\"NBC News, 2024\">NBC News</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0550": {
+   "id": "STT-0550",
+   "kind": "split",
+   "cat": "abandoned",
+   "dom": "Environmental",
+   "group": "enviro",
+   "title": "Geoengineering: ocean iron fertilisation",
+   "label": "Haida Salmon Restoration Corporation, 2012",
+   "qualifier": "",
+   "desc_html": "Ocean iron fertilisation: adding iron to the sea to grow plankton that draws down CO2; after a 2009 Southern Ocean trial and a 100-tonne iron sulphate release off western Canada in 2012, the London Protocol's parties adopted an amendment in October 2013 that bans commercial ocean fertilisation and allows only permitted research (<a href=\"https://www.umweltbundesamt.de/en/press/pressinformation/geo-engineering-commercial-fertilization-of-oceans\">UBA, 2013</a>; <a href=\"https://www.imo.org/en/ourwork/environment/pages/oceanfertilization-default.aspx\">IMO</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.umweltbundesamt.de/en/press/pressinformation/geo-engineering-commercial-fertilization-of-oceans\" title=\"UBA, 2013\">umweltbundesamt.de</a>, <a href=\"https://www.imo.org/en/ourwork/environment/pages/oceanfertilization-default.aspx\" title=\"IMO\">imo.org</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0141": {
    "id": "STT-0141",
@@ -7854,27 +8130,6 @@
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://iacmi.org/carbon-fiber-in-automotive-at-a-dead-end/\" title=\"carbon-fiber cars\">iacmi.org</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
-  },
-  "STT-0163": {
-   "id": "STT-0163",
-   "kind": "own",
-   "cat": "devhell",
-   "dom": "Transport & land vehicles",
-   "group": "land",
-   "title": "Self-driving cars",
-   "label": "",
-   "qualifier": "possible countercase",
-   "desc_html": "e.g. Quevedo demonstrated 'telekino', the first wireless control systems, <a href=\"https://arstechnica.com/features/2026/02/the-first-cars-bold-enough-to-drive-themselves/\">in 1904</a> but Spanish Crown was reluctant to invest;...",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "<a href=\"https://arstechnica.com/features/2026/02/the-first-cars-bold-enough-to-drive-themselves/\" title=\"in 1904\">Ars Technica</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
@@ -8135,26 +8390,68 @@
    "changed_at": "",
    "reviewed_at": ""
   },
-  "STT-0176": {
-   "id": "STT-0176",
-   "kind": "own",
+  "STT-0551": {
+   "id": "STT-0551",
+   "kind": "split",
    "cat": "devhell",
    "dom": "Civil space systems & space exploration",
    "group": "civspace",
-   "title": "Numerous attempts at creating single-stage-to-orbit (SSTO) spacecraft",
-   "label": "",
+   "title": "Single-stage-to-orbit spacecraft: hybrid air-breathing and rocket engines",
+   "label": "HOTOL, SABRE",
    "qualifier": "",
-   "desc_html": "e.g. using <a href=\"https://en.wikipedia.org/wiki/Chrysler_SERV\">integrated reusable capsule spacecraft</a>; <a href=\"https://en.wikipedia.org/wiki/Rotary_Rocket\">helicopter-rocket hybrids</a>, <a href=\"https://en.wikipedia.org/wiki/British_Aerospace_HOTOL\">air-breathing jet</a> &amp; -<a href=\"https://en.wikipedia.org/wiki/SABRE_(rocket_engine)\">rocket engines</a>; <a href=\"https://en.wikipedia.org/wiki/Aerospike_engine\">altitude-compensating nozzle engines</a>; <a href=\"https://www.wired.com/story/thothx-tower-space-elevator/\">partial inflatable</a> <a href=\"https://en.wikipedia.org/wiki/ThothX_Tower\">space elevators</a>",
+   "desc_html": "Hybrid <a href=\"https://en.wikipedia.org/wiki/British_Aerospace_HOTOL\">air-breathing jet</a> and <a href=\"https://en.wikipedia.org/wiki/SABRE_(rocket_engine)\">rocket engines</a> (<a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\">Wikipedia, Single-stage-to-orbit</a>)",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\" title=\"single-stage-to-orbit (SSTO)\">1</a> <a href=\"https://en.wikipedia.org/wiki/McDonnell_Douglas_DC-X\" title=\"spacecraft\">2</a> <a href=\"https://en.wikipedia.org/wiki/Chrysler_SERV\" title=\"integrated reusable capsule spacecraft\">3</a> <a href=\"https://en.wikipedia.org/wiki/Rotary_Rocket\" title=\"helicopter-rocket hybrids\">4</a> <a href=\"https://en.wikipedia.org/wiki/British_Aerospace_HOTOL\" title=\"air-breathing jet\">5</a> <a href=\"https://en.wikipedia.org/wiki/SABRE_(rocket_engine)\" title=\"rocket engines\">6</a> <a href=\"https://en.wikipedia.org/wiki/Aerospike_engine\" title=\"altitude-compensating nozzle engines\">7</a> <a href=\"https://en.wikipedia.org/wiki/ThothX_Tower\" title=\"space elevators\">8</a>, <a href=\"https://www.wired.com/story/thothx-tower-space-elevator/\" title=\"partial inflatable\">Wired</a>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/British_Aerospace_HOTOL\" title=\"air-breathing jet\">1</a> <a href=\"https://en.wikipedia.org/wiki/SABRE_(rocket_engine)\" title=\"rocket engines\">2</a> <a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\" title=\"Wikipedia, Single-stage-to-orbit\">3</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0552": {
+   "id": "STT-0552",
+   "kind": "split",
+   "cat": "devhell",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Single-stage-to-orbit spacecraft: altitude-compensating nozzle engines",
+   "label": "Lockheed Martin X-33 and VentureStar (linear aerospike engines), 1996-2001",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Built, never flown: in July 1996 NASA chose Lockheed Martin's X-33 as a subscale test vehicle for VentureStar, a planned single-stage-to-orbit launcher driven by linear aerospike engines. The X-33's composite liquid-hydrogen tank failed in testing in November 1999, and NASA cancelled the programme in early 2001 with the prototype about 85% assembled (<a href=\"https://en.wikipedia.org/wiki/Lockheed_Martin_X-33\">Wikipedia, 'Lockheed Martin X-33'</a>).</p>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Lockheed_Martin_X-33\" title=\"Wikipedia, &#x27;Lockheed Martin X-33&#x27;\">1</a> <a href=\"https://en.wikipedia.org/wiki/Aerospike_engine\" title=\"altitude-compensating nozzle engines\">2</a> <a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\" title=\"Wikipedia, Single-stage-to-orbit\">3</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0553": {
+   "id": "STT-0553",
+   "kind": "split",
+   "cat": "devhell",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Space elevators: partial inflatable towers",
+   "label": "ThothX Tower",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.wired.com/story/thothx-tower-space-elevator/\" title=\"partial inflatable\">Wired</a>, <a href=\"https://en.wikipedia.org/wiki/ThothX_Tower\" title=\"space elevators\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0177": {
    "id": "STT-0177",
@@ -8303,6 +8600,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0554": {
+   "id": "STT-0554",
+   "kind": "split",
+   "cat": "devhell",
+   "dom": "Military space systems",
+   "group": "milspace",
+   "title": "Space-based boost-phase missile defence: swarms of kinetic impactor satellites",
+   "label": "Smart Rocks, Brilliant Pebbles, BAMBI",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1420\">Swarms</a> of <a href=\"https://en.wikipedia.org/wiki/Brilliant_Pebbles#Smart_Rocks\">small, rocket-powered</a> <a href=\"http://www.aerospaceprojectsreview.com/blog/?p=1420\">kinetic impactor satellites</a> or <a href=\"https://en.wikipedia.org/wiki/Project_BAMBI\">interceptors dragging wire webs</a>",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Revived under Golden Dome: by April 2026 the US Space Force had awarded 20 contracts worth up to $3.2 billion to 12 companies to develop space-based interceptors, which it expects to integrate into the Golden Dome architecture by 2028 (<a href=\"https://www.airandspaceforces.com/space-force-reveals-space-based-interceptor-awards-golden-dome/\">Air &amp; Space Forces Magazine, 2026</a>).</p>",
+   "sources_html": "Aerospace Projects Review <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1420\" title=\"swarms\">1</a> <a href=\"http://www.aerospaceprojectsreview.com/blog/?p=1420\" title=\"kinetic impactor satellites\">2</a>, Wikipedia <a href=\"https://en.wikipedia.org/wiki/Brilliant_Pebbles#Smart_Rocks\" title=\"small, rocket-powered\">1</a> <a href=\"https://en.wikipedia.org/wiki/Project_BAMBI\" title=\"interceptors dragging wire webs\">2</a>, <a href=\"https://www.airandspaceforces.com/space-force-reveals-space-based-interceptor-awards-golden-dome/\" title=\"Air &amp; Space Forces Magazine, 2026\">Air &amp; Space Forces</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
   "STT-0182": {
    "id": "STT-0182",
    "kind": "own",
@@ -8379,27 +8697,6 @@
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Electrolaser\" title=\"electrolasers\">Wikipedia</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
-  },
-  "STT-0186": {
-   "id": "STT-0186",
-   "kind": "own",
-   "cat": "devhell",
-   "dom": "Other weapons & military systems",
-   "group": "weapons",
-   "title": "Vehicle-mounted high-energy laser weapons",
-   "label": "",
-   "qualifier": "possible countercase",
-   "desc_html": "Currently numerous vehicle-mounted <a href=\"https://www.laserwars.net/p/china-military-ly-1-laser-weapon-arms-race\">directed energy weapons</a>, including on <a href=\"https://www.twz.com/sea/these-are-the-american-destroyers-actually-equipped-with-laser-weapons\">U.S. Navy destroyers</a>, primarily in anti-drone roles",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "Laser Wars <a href=\"https://www.laserwars.net/p/military-laser-weapon-arms-race-uae-israel-china-united-states\" title=\"high-energy laser weapons\">1</a> <a href=\"https://www.laserwars.net/p/china-military-ly-1-laser-weapon-arms-race\" title=\"directed energy weapons\">2</a>, <a href=\"https://www.twz.com/sea/these-are-the-american-destroyers-actually-equipped-with-laser-weapons\" title=\"U.S. Navy destroyers\">twz.com</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
@@ -8935,24 +9232,87 @@
   },
   "STT-0212": {
    "id": "STT-0212",
-   "kind": "own",
+   "kind": "split",
    "cat": "forlorn",
    "dom": "Transport & land vehicles",
    "group": "land",
-   "title": "Numerous 20th-century approaches to high-speed rail trains",
-   "label": "",
+   "title": "High-speed rail: propellor-driven trains",
+   "label": "Schienenzeppelin",
    "qualifier": "",
-   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Aerowagon\">Propellor-driven trains</a> (e.g. <a href=\"https://en.wikipedia.org/wiki/Schienenzeppelin\">'rail Zeppelin'</a>); <a href=\"https://en.wikipedia.org/wiki/Turbojet_train\">turbojet trains</a>; <a href=\"https://en.wikipedia.org/wiki/A%C3%A9rotrain\">jet-powered hovertrains</a> (abandoned for the TGV in 1974, as French President d'Estaing's wife had family interests in the conventional railroad and steel industry); <a href=\"https://en.wikipedia.org/wiki/Sharopoyezd\">ball-bearing electric-through trains</a> (e.g. 'Sharopoyezd') running on a concave rail made of concrete",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Aerowagon\">Propellor-driven trains</a> (e.g. <a href=\"https://en.wikipedia.org/wiki/Schienenzeppelin\">'rail Zeppelin'</a>)",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Aerowagon\" title=\"propellor-driven trains\">1</a> <a href=\"https://en.wikipedia.org/wiki/Schienenzeppelin\" title=\"&#x27;rail Zeppelin&#x27;\">2</a> <a href=\"https://en.wikipedia.org/wiki/Turbojet_train\" title=\"turbojet trains\">3</a> <a href=\"https://en.wikipedia.org/wiki/A%C3%A9rotrain\" title=\"jet-powered hovertrains\">4</a> <a href=\"https://en.wikipedia.org/wiki/Sharopoyezd\" title=\"ball-bearing electric-through trains\">5</a>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Aerowagon\" title=\"propellor-driven trains\">1</a> <a href=\"https://en.wikipedia.org/wiki/Schienenzeppelin\" title=\"&#x27;rail Zeppelin&#x27;\">2</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0555": {
+   "id": "STT-0555",
+   "kind": "split",
+   "cat": "forlorn",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "High-speed rail: turbojet trains",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Turbojet_train\" title=\"turbojet trains\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0556": {
+   "id": "STT-0556",
+   "kind": "split",
+   "cat": "forlorn",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "High-speed rail: jet-powered hovertrains",
+   "label": "Aérotrain",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/A%C3%A9rotrain\">Jet-powered hovertrains</a> (abandoned for the TGV in 1974, as French President d'Estaing's wife had family interests in the conventional railroad and steel industry)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/A%C3%A9rotrain\" title=\"jet-powered hovertrains\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0557": {
+   "id": "STT-0557",
+   "kind": "split",
+   "cat": "forlorn",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "High-speed rail: ball-bearing electric-through trains",
+   "label": "Sharopoyezd",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/Sharopoyezd\">Ball-bearing electric-through trains</a> (e.g. 'Sharopoyezd') running on a concave rail made of concrete",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Sharopoyezd\" title=\"ball-bearing electric-through trains\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0213": {
    "id": "STT-0213",
@@ -9332,26 +9692,26 @@
    "changed_at": "",
    "reviewed_at": ""
   },
-  "STT-0230": {
-   "id": "STT-0230",
-   "kind": "own",
+  "STT-0558": {
+   "id": "STT-0558",
+   "kind": "split",
    "cat": "forlorn",
    "dom": "Civil aircraft",
    "group": "civair",
-   "title": "Civilian vertical/short takeoff and landing (V/STOL) aircraft",
-   "label": "",
+   "title": "Civilian V/STOL: compound gyroplanes",
+   "label": "Fairey Rotodyne",
    "qualifier": "",
-   "desc_html": "Such as <a href=\"https://archive.org/details/aerodigest2019unse/page/n179/mode/2up\">regular</a> <a href=\"https://en.wikipedia.org/wiki/Wilford_Gyroplane\">autogyros</a> or <a href=\"https://en.wikipedia.org/wiki/Fairey_Rotodyne\">compound gyroplanes</a>, or ramjet helicopters (using <a href=\"https://en.wikipedia.org/wiki/Tip_jet\">tip jets</a> in their rotor blades, rather than axial engines, to spin their blades)",
+   "desc_html": "",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/LTV_XC-142\" title=\"aircraft\">1</a> <a href=\"https://en.wikipedia.org/wiki/Wilford_Gyroplane\" title=\"autogyros\">2</a> <a href=\"https://en.wikipedia.org/wiki/Fairey_Rotodyne\" title=\"compound gyroplanes\">3</a> <a href=\"https://en.wikipedia.org/wiki/Tip_jet\" title=\"tip jets\">4</a>, <a href=\"https://archive.org/details/aerodigest2019unse/page/n179/mode/2up\" title=\"regular\">Internet Archive</a>",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Fairey_Rotodyne\" title=\"compound gyroplanes\">Wikipedia</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0231": {
    "id": "STT-0231",
@@ -9751,6 +10111,48 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0559": {
+   "id": "STT-0559",
+   "kind": "split",
+   "cat": "forlorn",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Single-stage-to-orbit spacecraft: helicopter-rocket hybrids",
+   "label": "Rotary Rocket Roton",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Rotary_Rocket\" title=\"helicopter-rocket hybrids\">1</a> <a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\" title=\"Wikipedia, Single-stage-to-orbit\">2</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0560": {
+   "id": "STT-0560",
+   "kind": "split",
+   "cat": "forlorn",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Single-stage-to-orbit spacecraft: vertical-takeoff, vertical-landing rockets",
+   "label": "McDonnell Douglas DC-X and DC-XA, 1991-96",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Flown, then dropped: McDonnell Douglas built the DC-X in 1991-93 for the Strategic Defense Initiative Organization, as a one-third-scale test of a reusable single-stage rocket that takes off and lands upright; it was never meant to reach orbit itself. It flew eight times in 1993-95. NASA's upgraded DC-XA flew four more times in 1996 and burned on the pad on 31 July, after one landing strut failed to extend. NASA did not rebuild it and put its money on the winged X-33/VentureStar, which was cancelled in turn (<a href=\"https://en.wikipedia.org/wiki/McDonnell_Douglas_DC-X\">Wikipedia, 'McDonnell Douglas DC-X'</a>).</p>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/McDonnell_Douglas_DC-X\" title=\"Wikipedia, &#x27;McDonnell Douglas DC-X&#x27;\">1</a> <a href=\"https://en.wikipedia.org/wiki/Single-stage-to-orbit\" title=\"Wikipedia, Single-stage-to-orbit\">2</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0251": {
    "id": "STT-0251",
@@ -10361,26 +10763,26 @@
    "changed_at": "",
    "reviewed_at": ""
   },
-  "STT-0279": {
-   "id": "STT-0279",
-   "kind": "own",
+  "STT-0561": {
+   "id": "STT-0561",
+   "kind": "split",
    "cat": "forlorn",
    "dom": "Other weapons & military systems",
    "group": "weapons",
-   "title": "Numerous types of non-lethal incapacitating weapons",
+   "title": "Non-lethal incapacitating weapons: drug weapons",
    "label": "",
    "qualifier": "",
-   "desc_html": "Including directed sound energy devices; microwaves; high-intensity laser light-flashes, olfactory devices; <a href=\"https://en.wikipedia.org/wiki/3-Quinuclidinyl_benzilate\">hallucination-inducing</a> <a href=\"https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/borden/chemwarfare/Ch12_pgs411-440.pdf\">'psychomimetic' chemical agents</a>; various <a href=\"https://en.wikipedia.org/wiki/Psychochemical_warfare\">drug weapons</a>",
+   "desc_html": "Various <a href=\"https://en.wikipedia.org/wiki/Psychochemical_warfare\">drug weapons</a> (<a href=\"https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/borden/chemwarfare/Ch12_pgs411-440.pdf\">Borden Institute, Incapacitating Agents</a>)",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/borden/chemwarfare/Ch12_pgs411-440.pdf\" title=\"non-lethal incapacitating weapons\">medcoeckapwstorprd01.blob.core.usgovcloudapi.net</a>, Wikipedia <a href=\"https://en.wikipedia.org/wiki/3-Quinuclidinyl_benzilate\" title=\"hallucination-inducing\">1</a> <a href=\"https://en.wikipedia.org/wiki/Psychochemical_warfare\" title=\"drug weapons\">2</a>",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Psychochemical_warfare\" title=\"drug weapons\">Wikipedia</a>, <a href=\"https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/borden/chemwarfare/Ch12_pgs411-440.pdf\" title=\"Borden Institute, Incapacitating Agents\">medcoeckapwstorprd01.blob.core.usgovcloudapi.net</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0280": {
    "id": "STT-0280",
@@ -10888,24 +11290,24 @@
   },
   "STT-0304": {
    "id": "STT-0304",
-   "kind": "own",
+   "kind": "split",
    "cat": "forlorn",
    "dom": "Environmental",
    "group": "enviro",
-   "title": "Various strategic weather control projects",
-   "label": "",
+   "title": "Strategic weather control: hurricane control",
+   "label": "Project Stormfury",
    "qualifier": "",
-   "desc_html": "Including <a href=\"https://ui.adsabs.harvard.edu/abs/1985BAMS...66..505W/abstract\">hurricane control</a> by <a href=\"https://www.bbc.com/future/article/20250603-project-stormfury-the-us-quest-to-control-hurricanes?ocid=global_future_rss\">silver iodide</a> seeding; and military <a href=\"https://en.wikipedia.org/wiki/Operation_Popeye\">cloud-seeding for extending local monsoons</a>",
+   "desc_html": "<a href=\"https://ui.adsabs.harvard.edu/abs/1985BAMS...66..505W/abstract\">Hurricane control</a> by <a href=\"https://www.bbc.com/future/article/20250603-project-stormfury-the-us-quest-to-control-hurricanes?ocid=global_future_rss\">silver iodide</a> seeding (<a href=\"https://thetransmissions.substack.com/p/strategic-applications-of-weather\">The Transmissions, Strategic applications of weather</a>)",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://thetransmissions.substack.com/p/strategic-applications-of-weather\" title=\"weather control projects\">thetransmissions (Substack)</a>, <a href=\"https://ui.adsabs.harvard.edu/abs/1985BAMS...66..505W/abstract\" title=\"hurricane control\">NASA ADS</a>, <a href=\"https://www.bbc.com/future/article/20250603-project-stormfury-the-us-quest-to-control-hurricanes?ocid=global_future_rss\" title=\"silver iodide\">BBC</a>, <a href=\"https://en.wikipedia.org/wiki/Operation_Popeye\" title=\"cloud-seeding for extending local monsoons\">Wikipedia</a>",
+   "sources_html": "<a href=\"https://ui.adsabs.harvard.edu/abs/1985BAMS...66..505W/abstract\" title=\"hurricane control\">NASA ADS</a>, <a href=\"https://www.bbc.com/future/article/20250603-project-stormfury-the-us-quest-to-control-hurricanes?ocid=global_future_rss\" title=\"silver iodide\">BBC</a>, <a href=\"https://thetransmissions.substack.com/p/strategic-applications-of-weather\" title=\"The Transmissions, Strategic applications of weather\">thetransmissions (Substack)</a>",
    "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0305": {
    "id": "STT-0305",
@@ -11138,6 +11540,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0562": {
+   "id": "STT-0562",
+   "kind": "split",
+   "cat": "withered",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Civilian V/STOL: ramjet (tip-jet) helicopters",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "Ramjet helicopters (using <a href=\"https://en.wikipedia.org/wiki/Tip_jet\">tip jets</a> in their rotor blades, rather than axial engines, to spin their blades)",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Tip jets did reach series production, though with compressed air rather than ramjets: 178 Sud-Ouest Djinn light helicopters, whose rotors were driven by air blown from the blade tips, were built in the 1950s, mainly for the French and West German armies (<a href=\"https://en.wikipedia.org/wiki/SNCASO_SO.1221_Djinn\">Wikipedia, 'SNCASO SO.1221 Djinn'</a>).</p>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Tip_jet\" title=\"tip jets\">1</a> <a href=\"https://en.wikipedia.org/wiki/SNCASO_SO.1221_Djinn\" title=\"Wikipedia, &#x27;SNCASO SO.1221 Djinn&#x27;\">2</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
   "STT-0390": {
    "id": "STT-0390",
    "kind": "own",
@@ -11347,6 +11770,27 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0230": {
+   "id": "STT-0230",
+   "kind": "split",
+   "cat": "withered",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Civilian V/STOL: regular autogyros",
+   "label": "Wilford Gyroplane",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Built in series in the 1930s: 143 production Cierva C.30s were built under licence by Avro, Lioré-et-Olivier and Focke-Wulf from 1934, more than any other pre-war autogyro (<a href=\"https://en.wikipedia.org/wiki/Cierva_C.30\">Wikipedia, 'Cierva C.30'</a>).</p>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Cierva_C.30\" title=\"Wikipedia, &#x27;Cierva C.30&#x27;\">1</a> <a href=\"https://en.wikipedia.org/wiki/Wilford_Gyroplane\" title=\"autogyros\">2</a>, <a href=\"https://archive.org/details/aerodigest2019unse/page/n179/mode/2up\" title=\"regular\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0400": {
    "id": "STT-0400",
@@ -11578,6 +12022,27 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0563": {
+   "id": "STT-0563",
+   "kind": "split",
+   "cat": "withered",
+   "dom": "Biological & chemical weapons",
+   "group": "biochem",
+   "title": "Non-lethal incapacitating weapons: hallucination-inducing chemical agents",
+   "label": "BZ (3-quinuclidinyl benzilate)",
+   "qualifier": "",
+   "desc_html": "<a href=\"https://en.wikipedia.org/wiki/3-Quinuclidinyl_benzilate\">Hallucination-inducing</a> <a href=\"https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/borden/chemwarfare/Ch12_pgs411-440.pdf\">'psychomimetic' chemical agents</a>",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Adopted, then given up: the US weaponised BZ at the beginning of the 1960s and destroyed its entire stock in 1988-90, at Pine Bluff, Arkansas (<a href=\"https://en.wikipedia.org/wiki/U.S._chemical_weapons_program\">Wikipedia, 'U.S. chemical weapons programme'</a>).</p>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/3-Quinuclidinyl_benzilate\" title=\"hallucination-inducing\">1</a> <a href=\"https://en.wikipedia.org/wiki/U.S._chemical_weapons_program\" title=\"Wikipedia, &#x27;U.S. chemical weapons program&#x27;\">2</a>, <a href=\"https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/borden/chemwarfare/Ch12_pgs411-440.pdf\" title=\"&#x27;psychomimetic&#x27; chemical agents\">medcoeckapwstorprd01.blob.core.usgovcloudapi.net</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0411": {
    "id": "STT-0411",
@@ -12545,6 +13010,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0564": {
+   "id": "STT-0564",
+   "kind": "split",
+   "cat": "withered",
+   "dom": "Environmental",
+   "group": "enviro",
+   "title": "Strategic weather control: military monsoon extension",
+   "label": "Operation Popeye",
+   "qualifier": "",
+   "desc_html": "Military <a href=\"https://en.wikipedia.org/wiki/Operation_Popeye\">cloud-seeding for extending local monsoons</a> (<a href=\"https://thetransmissions.substack.com/p/strategic-applications-of-weather\">The Transmissions, Strategic applications of weather</a>)",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Operation_Popeye\" title=\"cloud-seeding for extending local monsoons\">Wikipedia</a>, <a href=\"https://thetransmissions.substack.com/p/strategic-applications-of-weather\" title=\"The Transmissions, Strategic applications of weather\">thetransmissions (Substack)</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
   "STT-0454": {
    "id": "STT-0454",
    "kind": "own",
@@ -13175,6 +13661,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0565": {
+   "id": "STT-0565",
+   "kind": "split",
+   "cat": "falsedawn",
+   "dom": "Nuclear & strategic weapons, delivery systems & countermeasures",
+   "group": "nuclear",
+   "title": "Nuclear warhead delivery: intercontinental boost-glide missiles",
+   "label": "Keldysh bomber",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">AI-note</span> Achieved decades later: on 27 December 2019 Russia's Defense Ministry announced that the first regiment of its Avangard hypersonic boost-glide vehicle, with a range of over 6,000 km, was operational (<a href=\"https://missilethreat.csis.org/russia-deploys-avangard-hypersonic-weapon/\">CSIS Missile Threat, 2019</a>).</p>",
+   "sources_html": "<a href=\"https://missilethreat.csis.org/russia-deploys-avangard-hypersonic-weapon/\" title=\"CSIS Missile Threat, 2019\">CSIS</a>, <a href=\"https://web.archive.org/web/20110807005346/http://astronautix.com/lvs/kelomber.htm\" title=\"intercontinental boost-glide missiles\">Internet Archive</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-04T10:26Z",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
+  },
   "STT-0320": {
    "id": "STT-0320",
    "kind": "own",
@@ -13685,20 +14192,20 @@
    "cat": "performative",
    "dom": "Military space systems",
    "group": "milspace",
-   "title": "Nazi Sonnengewehr",
-   "label": "",
+   "title": "Orbital 'Sun Guns' focusing sunrays with mirrors",
+   "label": "Nazi Sonnengewehr",
    "qualifier": "",
-   "desc_html": "(<a href=\"https://content.time.com/time/subscriber/article/0,33009,852344-1,00.html\">heliobeam / sun gun</a>) orbital weapon (though this is likely <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2927\">based on a misunderstanding</a>.",
+   "desc_html": "The <a href=\"https://en.wikipedia.org/wiki/Sun_gun\">Nazi <em>Sonnengewehr</em></a> (<a href=\"https://content.time.com/time/subscriber/article/0,33009,852344-1,00.html\">heliobeam / sun gun</a>) orbital weapon (though this is likely <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2927\">based on a misunderstanding</a>).",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Sun_gun\" title=\"Nazi Sonnengewehr\">Wikipedia</a>, <a href=\"https://content.time.com/time/subscriber/article/0,33009,852344-1,00.html\" title=\"heliobeam / sun gun\">TIME</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2927\" title=\"based on a misunderstanding\">Aerospace Projects Review</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
-   "reviewed": "",
+   "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0008": {
    "id": "STT-0008",
@@ -14665,6 +15172,27 @@
    "added_at": "",
    "changed_at": "2026-12-02T21:53Z",
    "reviewed_at": "2026-12-02T21:38Z"
+  },
+  "STT-0279": {
+   "id": "STT-0279",
+   "kind": "split",
+   "cat": "underpowered",
+   "dom": "Other weapons & military systems",
+   "group": "weapons",
+   "title": "Non-lethal incapacitating weapons: microwaves",
+   "label": "Active Denial System",
+   "qualifier": "",
+   "desc_html": "",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Active_Denial_System\" title=\"en.wikipedia.org\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (split by Claude)",
+   "by_line": "Written by me; split into its own entry by Claude, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "",
+   "changed_at": "2026-12-04T10:26Z",
+   "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0354": {
    "id": "STT-0354",
