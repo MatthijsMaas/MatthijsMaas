@@ -17,7 +17,7 @@
 <div class="stt-printhead" id="stt-printhead" hidden>
 <p class="stt-pwarn">Preliminary draft: much of this catalogue is unfinished and not yet checked against its sources, and errors are present.</p>
 <p class="stt-psel" id="stt-psel"></p>
-<p class="stt-pcite">From matthijsmaas.com/shorn-tech-tree/, version of {{ dateFormat "2 January 2006" $m.updated }}<span id="stt-pdate"></span>. Cite as: Maas, M., &amp; Kemp, L. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. Cite cases by their ID.</p>
+<p class="stt-pcite">From matthijsmaas.com/shorn-tech-tree/, version of {{ dateFormat "2 January 2006" $m.updated }}<span id="stt-pdate"></span>. Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. Cite cases by their ID.</p>
 </div>
 
 <section class="stt-intro">
@@ -35,7 +35,7 @@
 <p>Public draft v{{ $m.version }}<br>
 Last updated on: {{ dateFormat "2 January 2006" $m.updated }}<br>
 {{ $m.n_cases }} cases · no open licence for now: please cite, and ask before republishing the data<br>
-Cite as: Maas, M., &amp; Kemp, L. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/<br>
+Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/<br>
 {{- with site.Data.stt_pdf }}
 <a href="{{ "shorn-tech-tree/shorn-tech-tree-draft.pdf" | relURL }}">PDF of all {{ .n_cases }} cases</a> (A4, {{ .pages }} pages, version of {{ dateFormat "2 January 2006" .updated }})<br>
 {{- end }}
@@ -158,7 +158,7 @@ Cite as: Maas, M., &amp; Kemp, L. (2026). <em>The Shorn Tech Tree{{ with .Params
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
 <li>4 December 2026: a PDF of all cases (in the margin and above the list), and a button that saves the cases the filters show as a PDF from your browser; a warning at the bottom of the page that this is a preliminary draft with errors.</li>
-<li>3 December 2026: the category ‘Inferior leaps’ is now called ‘Locked out by inferior alternative’. Luke Kemp is added to the citation, and the margin has a section of acknowledgements.</li>
+<li>3 December 2026: the category ‘Inferior leaps’ is now called ‘Locked out by inferior alternative’, and the margin has a section of acknowledgements.</li>
 <li>2 December 2026, third update: 538 cases. The entry on proposals for the survivable basing of ICBMs (STT-0057) is split into its 28 separate basing methods (26 in Crushed seeds, 1 in Abandoned development, 1 in Forlorn prototypes); the first keeps the ID STT-0057. Three names corrected (GLP-1, telepathic, Flettner), and the Moho drilling case (STT-0504) is now credited to Benjamin Brady's agents, who found it.</li>
 <li>2 December 2026, second update: 511 cases. Six new: an open-hold 'flatbed' transport aircraft and a Mars aeroplane (Crushed seeds), the Curtiss-Wright Air Car (Forlorn prototypes), Brunel's broad gauge (Inferior leaps), and Thomson's pneumatic tyre of 1845 and US machine translation programmes (False dawns). 25 cases were revised, most of them with new names and labels; two of them moved category (STT-0311 to Crushed seeds, STT-0382 to Withdrawn technologies). 20 more were newly reviewed. The definition of Lost innovations now also covers technologies nobody recovered for centuries.</li>
 <li>2 December 2026: the page is no longer organised as a tree. The categories now stand in four parts. Part I holds the core categories of abandoned and forgone technologies, roughly in order of how far each got; three supporting parts (late arrivals, overpromises, frictions and fumbles) follow, folded shut until opened. The figure follows the same order. Working names for seven categories: Repeated development failures (was Development hell), Withdrawn technologies (Withered branches), Underpowered impact (Underpowered dreams), Delayed adoption (Protracted adoption), Delayed invention (Overhanging fruit), Bungled procurement (Procurement and deployment bungles) and Locally abandoned (Locally atrophied branches). A new category, Lost innovations, has no cases yet. The introduction counts the cases in the core categories. No cases added, removed or changed. Later the same day: links to a category follow its shown name (for example #cat-delayed-invention).</li>
