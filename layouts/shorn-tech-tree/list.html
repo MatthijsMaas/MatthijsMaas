@@ -34,7 +34,7 @@
 <aside class="stt-info" aria-label="About this draft">
 <p>Public draft v{{ $m.version }}<br>
 Last updated on: {{ dateFormat "2 January 2006" $m.updated }}<br>
-{{ $m.n_cases }} cases · no open licence for now: please cite, and ask before republishing the data<br>
+{{ $m.n_cases }} cases{{ if $m.n_fields }} ({{ $m.n_fields }} depressed innovation fields are listed but not counted){{ end }} · no open licence for now: please cite, and ask before republishing the data<br>
 Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/<br>
 {{- with site.Data.stt_pdf }}
 <a href="{{ "shorn-tech-tree/shorn-tech-tree-draft.pdf" | relURL }}">PDF of all {{ .n_cases }} cases</a> (A4, {{ .pages }} pages, version of {{ dateFormat "2 January 2006" .updated }})<br>
@@ -68,7 +68,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 {{- range $pt.cats }}{{ $r := index $row .key }}{{ $nm := $r.name }}
 <tr class="cl-{{ $pt.key }}{{ if $pt.fold }} sup{{ end }}{{ if not $r.total }} empty{{ end }}" data-cat="{{ $r.cat }}">
 <td class="glyph" role="img" aria-label="{{ $r.glyph_label }}" title="{{ $r.glyph_label }}">{{ $r.glyph | safeHTML }}</td>
-<th class="catname" scope="row">{{ if $r.total }}<button type="button" class="stt-row" data-cat="{{ $r.cat }}">{{ $nm }}</button>{{ else }}<a class="stt-row stt-row-empty" href="#cat-{{ $r.slug }}" title="No cases listed yet: go to its definition">{{ $nm }}</a>{{ end }}</th><td class="num">{{ $r.total }}</td>
+<th class="catname" scope="row">{{ if $r.total }}<button type="button" class="stt-row" data-cat="{{ $r.cat }}">{{ $nm }}</button>{{ else }}<a class="stt-row stt-row-empty" href="#cat-{{ $r.slug }}" title="No cases listed yet: go to its definition">{{ $nm }}</a>{{ end }}</th><td class="num"{{ if not $r.counted }} title="Listed, not counted as cases"{{ end }}>{{ if $r.counted }}{{ $r.total }}{{ else }}({{ $r.total }}){{ end }}</td>
 {{- range $r.cells }}<td class="cell{{ if .first }} t0{{ end }}{{ if .n }} has{{ end }}" data-group="{{ .g }}"{{ if .n }} tabindex="0" role="button" title="{{ $nm }}, {{ .full }}: {{ .n }}" aria-label="{{ $nm }}, {{ .full }}: {{ .n }} cases"{{ end }}>{{ if .n }}<span class="dot" style="width:{{ .d }}px;height:{{ .d }}px"></span>{{ end }}</td>{{ end }}</tr>
 {{- end }}
 {{- end }}
@@ -94,14 +94,14 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 </section>
 <p class="stt-newline" id="stt-newline" hidden><span class="stt-newdot" aria-hidden="true"></span><span class="stt-newtext"></span><button type="button" class="stt-newonly" aria-pressed="false">Show only these</button></p>
 <p class="stt-key stt-listkey" id="stt-listkey"><span class="stt-key-lead">Marks in the list:</span> <span class="stt-key-item"><span class="stt-newdot" aria-hidden="true"></span>added <span class="stt-key-when">since your last visit</span></span> <span class="stt-key-item"><span class="stt-newdot rev" aria-hidden="true"></span>revised <span class="stt-key-when">since your last visit</span></span> <span class="stt-key-item"><svg class="stt-tick" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2 6.4 4.8 9.2 10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>reviewed by me</span></p>
-<p class="stt-count" id="stt-count" aria-live="polite">{{ $m.n_cases }} cases</p>
+<p class="stt-count"><span id="stt-count" aria-live="polite">{{ $m.n_cases }} cases</span>{{ if $m.n_fields }}<span class="stt-count-note"> · not counted: {{ $m.n_fields }} depressed innovation {{ if eq $m.n_fields 1 }}field{{ else }}fields{{ end }}</span>{{ end }}</p>
 {{ if .Params.review_overlay }}<p class="stt-legend" id="stt-legend">Review status (preview only): <span class="k k-unchecked">not checked against a source</span> <span class="k k-flagged">checked: problems flagged</span> <span class="k k-minor">checked: minor issues</span> <span class="k k-ok">checked or reviewed</span></p>{{ end }}
 
 {{ range $pt := $d.parts }}
 {{- if $pt.fold }}
 <details class="stt-part" id="part-{{ $pt.key }}">
 <summary><div class="stt-parthead"><div class="stt-parttitle-wrap"><h2 class="stt-parttitle"><span class="stt-partnum">Part {{ $pt.numeral }}</span>{{ $pt.name }} <span class="stt-catcount stt-partcount">{{ $pt.count }}</span></h2>
-<p class="stt-partcats">{{ range $i, $c := $pt.cats }}{{ if $i }} · {{ end }}{{ $c.name }} <span class="n">{{ $c.count }}</span>{{ end }}</p>
+<p class="stt-partcats">{{ range $i, $c := $pt.cats }}{{ if $i }} · {{ end }}{{ $c.name }} <span class="n"{{ if not $c.counted }} title="Listed, not counted as cases"{{ end }}>{{ if $c.counted }}{{ $c.count }}{{ else }}({{ $c.count }}){{ end }}</span>{{ end }}</p>
 </div>
 <p class="stt-partclaim">{{ $pt.claim }}</p>
 <p class="stt-partcue"><span class="stt-partcue-btn"></span></p></div></summary>
@@ -111,8 +111,8 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <p class="stt-partclaim">{{ $pt.claim }}</p></div>
 {{- end }}
 {{ range $pt.cats }}{{ with index $cat .key }}
-<section class="stt-cat{{ if not .count }} stt-cat-empty{{ end }}" id="cat-{{ .slug }}" data-cat="{{ .key }}"{{ with .old_slugs }} data-old="{{ delimit . " " }}"{{ end }}>
-<div class="stt-cathead"><div class="stt-cattitle"><span class="stt-catglyph" role="img" aria-label="{{ .glyph_label }}" title="{{ .glyph_label }}">{{ .glyph | safeHTML }}</span><h3>{{ .name }} <span class="stt-catcount">{{ .count }}</span></h3></div>
+<section class="stt-cat{{ if not .count }} stt-cat-empty{{ end }}{{ if not .counted }} stt-cat-nocount{{ end }}" id="cat-{{ .slug }}" data-cat="{{ .key }}"{{ with .old_slugs }} data-old="{{ delimit . " " }}"{{ end }}>
+<div class="stt-cathead"><div class="stt-cattitle"><span class="stt-catglyph" role="img" aria-label="{{ .glyph_label }}" title="{{ .glyph_label }}">{{ .glyph | safeHTML }}</span><h3>{{ .name }} <span class="stt-catcount">{{ .count }}{{ if not .counted }} {{ if eq .count 1 }}field{{ else }}fields{{ end }}, not counted as cases{{ end }}</span></h3></div>
 <p class="stt-catdef">{{ .definition }}</p>{{ if not .count }}<p class="stt-catnone">No cases listed yet.</p>{{ end }}</div>
 {{- if .count }}
 <div class="stt-catrail" aria-hidden="true"><span>{{ .name }}</span></div>
@@ -147,7 +147,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <button type="button" class="stt-dock-fold-p stt-fold-all">Open all</button>
 {{- range $pt := $d.parts }}
 <p class="stt-dock-zone">{{ $pt.numeral }} · {{ $pt.name }}</p>
-<ul>{{ range $pt.cats }}<li><a href="#cat-{{ .slug }}" data-cat="{{ .key }}"{{ if not .count }} class="empty"{{ end }}><span class="t">{{ .name }}</span><span class="n">{{ .count }}</span></a></li>{{ end }}</ul>
+<ul>{{ range $pt.cats }}<li><a href="#cat-{{ .slug }}" data-cat="{{ .key }}"{{ if not .count }} class="empty"{{ end }}><span class="t">{{ .name }}</span><span class="n"{{ if not .counted }} title="Listed, not counted as cases"{{ end }}>{{ if .counted }}{{ .count }}{{ else }}({{ .count }}){{ end }}</span></a></li>{{ end }}</ul>
 {{- end }}
 </div>
 <button type="button" class="stt-dock-next" aria-label="Next category"><svg class="stt-chev" viewBox="0 0 10 16" width="9" height="14" aria-hidden="true" focusable="false"><path d="M2.5 2.5 7.5 8l-5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -157,7 +157,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
-<li>5 December 2026: a stray line removed from the entry on nuclear-powered amphibious tanks. No cases added or removed (562).</li>
+<li>5 December 2026: the entries under Depressed innovation fields stay in the list but are no longer counted as cases, since they are fields held back rather than single technologies; the count goes from 562 to {{ $m.n_cases }}, with nothing added or removed. A stray line removed from the entry on nuclear-powered amphibious tanks.</li>
 <li>4 December 2026, second update: 562 cases. Eight more umbrella entries are split into their separate technical paths: nuclear warhead delivery (STT-0110), space-based missile defence (STT-0111), geoengineering (STT-0140), single-stage-to-orbit spacecraft (STT-0176), high-speed rail (STT-0212), civilian V/STOL (STT-0230), non-lethal incapacitating weapons (STT-0279) and strategic weather control (STT-0304); each split’s first line keeps the old ID. Two entries (self-driving cars, vehicle-mounted laser weapons) are taken off the list for now, to be reviewed as possible counter-cases. STT-0007 is renamed ‘Orbital “Sun Guns” focusing sunrays with mirrors’ (was ‘Nazi Sonnengewehr’).</li>
 <li>4 December 2026: a PDF of all cases (in the margin and above the list), and a button that saves the cases the filters show as a PDF from your browser; a warning at the bottom of the page that this is a preliminary draft with errors.</li>
 <li>3 December 2026: the category ‘Inferior leaps’ is now called ‘Locked out by inferior alternative’, and the margin has a section of acknowledgements.</li>

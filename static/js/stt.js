@@ -19,7 +19,11 @@
   var by = document.getElementById('stt-by');
   var count = document.getElementById('stt-count');
   var cause = document.getElementById('stt-cause');
-  var total = cases.length;
+  // Entries in a category that is listed but not counted (Depressed innovation fields, 5 Dec 2026) are filtered and shown
+  // like any other, and left out of every number of cases.
+  function counts(c) { return !c.closest('.stt-cat-nocount'); }
+  function nShown(root) { return Array.prototype.filter.call(root.querySelectorAll('.stt-case:not(.stt-hidden)'), counts).length; }
+  var total = cases.filter(counts).length;
   // Parts (2 Dec 2026): the list is in four parts; parts II to IV are <details>, shut until the reader opens them.
   // Anything that points into a shut part opens it: a filter or search with matches there, a click in the figure or
   // the corner menu, a link to a case or category, 'Show these', 'Open all', printing. A part opened this way stays open.
@@ -160,7 +164,7 @@
 
   var onApply = [];   // functions to run after each filter change (the corner navigation's counts)
   function apply() {
-    var shown = 0;
+    var shown = 0, shownNo = 0;   // shownNo: entries shown that are listed but not counted
     cases.forEach(function (c) {
       var ok = (!state.cat || c.dataset.cat === state.cat) &&
                (!state.group || c.dataset.group === state.group) &&
@@ -168,7 +172,7 @@
                (!state.cause || c.dataset.cause === state.cause) &&
                (!state.q || c._text.indexOf(state.q) !== -1);
       c.classList.toggle('stt-hidden', !ok);
-      if (ok) shown++;
+      if (ok) { if (counts(c)) shown++; else shownNo++; }
     });
     each('.stt-dom', function (h) {
       var el = h.nextElementSibling, any = false;
@@ -184,7 +188,7 @@
     parts.forEach(function (p) {
       var n = p.querySelectorAll('.stt-case:not(.stt-hidden)').length, cnt = p.querySelector('.stt-partcount');
       p.classList.toggle('stt-hidden', !n);
-      if (cnt) cnt.textContent = n;
+      if (cnt) cnt.textContent = nShown(p) || (n ? '(' + n + ')' : 0);
       if (filtering && n && p.tagName === 'DETAILS') p.open = true;
     });
     shapeMatrix();
@@ -193,7 +197,10 @@
     each('.stt-matrix button.stt-col', function (b) { b.classList.toggle('on', b.dataset.group === state.group); });
     each('.stt-matrix td.cell', function (td) { td.classList.toggle('on', !!state.group && td.dataset.group === state.group); });
     if (group) group.value = state.group;
-    count.textContent = shown === total ? total + ' cases' : 'Showing ' + shown + ' of ' + total + ' cases';
+    count.textContent = !filtering ? total + ' cases' : 'Showing ' + shown + ' of ' + total + ' cases' +
+      (shownNo ? ', and ' + shownNo + ' depressed innovation ' + (shownNo === 1 ? 'field' : 'fields') + ' (not counted)' : '');
+    var cnote = document.querySelector('.stt-count-note');
+    if (cnote) cnote.hidden = filtering;
     onApply.forEach(function (f) { f(); });
   }
 
@@ -294,7 +301,7 @@
     if (state.cause) bits.push(txt(cause));
     if (state.q) bits.push('search ‘' + state.q + '’');
     if (state.fresh) bits.push('added or revised recently');
-    var n = document.querySelectorAll('.stt-case:not(.stt-hidden)').length;
+    var n = nShown(document);
     return bits.length ? 'Selection: ' + bits.join(' · ') + ' (' + n + ' of ' + total + ' cases)' : 'All ' + n + ' cases';
   }
   var psel = document.getElementById('stt-psel'), pdate = document.getElementById('stt-pdate');
@@ -425,7 +432,7 @@
         var a = links[s.dataset.cat];
         if (!a) return;
         var n = s.querySelectorAll('.stt-case:not(.stt-hidden)').length;
-        a.querySelector('.n').textContent = n;
+        a.querySelector('.n').textContent = s.classList.contains('stt-cat-nocount') ? '(' + n + ')' : n;
         var reach = s.classList.contains('stt-cat-empty') ? !s.classList.contains('stt-hidden') : !!n;   // an empty category: reachable while its definition shows
         a.classList.toggle('none', !reach);
         if (reach) { a.removeAttribute('tabindex'); a.removeAttribute('aria-disabled'); }
