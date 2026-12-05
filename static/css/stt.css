@@ -75,6 +75,7 @@ table.stt-matrix { border-collapse: separate; border-spacing: 0; font-size: 0.95
 .stt-controls input, .stt-controls select { font: inherit; font-size: 1.05rem; color: inherit; background: transparent; border: 1px solid rgba(128, 128, 120, 0.7); border-radius: 2px; padding: 0.35rem 0.6rem; min-height: 44px; }
 .stt-controls input { flex: 1 1 14rem; }
 .stt-count { font-size: 1.05rem; color: var(--stt-faint); margin: 0.4rem 0; }
+.stt-count-note { font-size: 0.92em; }
 .stt-legend { display: none; font-size: 1rem; }
 body.stt-review .stt-legend { display: block; }
 .stt-legend .k { margin-right: 1rem; padding-left: 0.6rem; border-left: 4px solid; }
@@ -356,7 +357,7 @@ a.button.stt-pdf-all { text-decoration: none; background: none; text-shadow: non
   html, body, :root[data-theme="dark"] body { background: #fff !important; color: #111 !important; }
   body { width: auto !important; max-width: none !important; padding: 0 !important; margin: 0 !important; }
   .stt a { color: #1f4e79 !important; background: none !important; text-shadow: none !important; }
-  .site-header, body > footer, .site-footer, #theme-toggle, .stt-intro, .stt-fig, figure.stt-fig, #stt-controls, #stt-newline, #stt-listkey, #stt-count,
+  .site-header, body > footer, .site-footer, #theme-toggle, .stt-intro, .stt-fig, figure.stt-fig, #stt-controls, #stt-newline, #stt-listkey, .stt-count,
   #stt-legend, #changelog, .stt-draftwarn, .stt-catrail, .stt-dock, .stt-partcats, .stt-partcue, .stt-info { display: none !important; }
   .stt-printhead, .stt-printhead[hidden] { display: block !important; margin: 0 0 6mm; padding: 0 0 3mm; border-bottom: 0.6px solid #bbb; }
   .stt-printhead p { width: auto; margin: 0 0 1.5mm; font-size: 1.05rem; line-height: 1.4; }

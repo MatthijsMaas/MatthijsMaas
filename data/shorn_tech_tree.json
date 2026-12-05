@@ -2,22 +2,23 @@
  "meta": {
   "version": "0.1",
   "date": "2026-11-20",
-  "updated": "2026-12-04",
-  "n_cases": 562,
-  "n_own": 430,
+  "updated": "2026-12-05",
+  "n_cases": 559,
+  "n_entries": 562,
+  "n_own": 428,
   "n_core": 417,
   "n_fields": 3,
-  "n_desk": 132,
+  "n_desk": 131,
   "n_unchecked": 238,
-  "n_text_own": 494,
-  "n_text_rewritten": 34,
+  "n_text_own": 492,
+  "n_text_rewritten": 33,
   "n_text_ai": 34,
   "n_found_agents": 10,
   "n_milaero": 349,
-  "n_reserve": 348,
-  "n_list": 910,
-  "n_candidates": 588,
-  "edition": "2026-12-04T10:26Z"
+  "n_reserve": 340,
+  "n_list": 899,
+  "n_candidates": 636,
+  "edition": "2026-12-05T15:31Z"
  },
  "tiers": [
   {
@@ -322,6 +323,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "core",
    "part_first": true,
    "slug": "crushed-seeds",
@@ -474,6 +476,7 @@
      "d": 7
     }
    ],
+   "counted": true,
    "part": "core",
    "part_first": false,
    "slug": "abandoned-development",
@@ -626,6 +629,7 @@
      "d": 7
     }
    ],
+   "counted": true,
    "part": "core",
    "part_first": false,
    "slug": "repeated-development-failures",
@@ -778,6 +782,7 @@
      "d": 7
     }
    ],
+   "counted": true,
    "part": "core",
    "part_first": false,
    "slug": "forlorn-prototypes",
@@ -930,6 +935,7 @@
      "d": 12
     }
    ],
+   "counted": true,
    "part": "core",
    "part_first": false,
    "slug": "withdrawn-technologies",
@@ -1082,6 +1088,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "core",
    "part_first": false,
    "slug": "locked-out-by-inferior-alternative",
@@ -1234,6 +1241,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "core",
    "part_first": false,
    "slug": "lost-innovations",
@@ -1386,6 +1394,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "late",
    "part_first": true,
    "slug": "delayed-invention",
@@ -1538,6 +1547,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "late",
    "part_first": false,
    "slug": "delayed-adoption",
@@ -1690,6 +1700,7 @@
      "d": 7
     }
    ],
+   "counted": true,
    "part": "late",
    "part_first": false,
    "slug": "false-dawns",
@@ -1842,6 +1853,7 @@
      "d": 7
     }
    ],
+   "counted": true,
    "part": "promises",
    "part_first": true,
    "slug": "performative-proposals",
@@ -1994,6 +2006,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "promises",
    "part_first": false,
    "slug": "dead-ends-and-science-fictions",
@@ -2146,6 +2159,7 @@
      "d": 8
     }
    ],
+   "counted": true,
    "part": "promises",
    "part_first": false,
    "slug": "underpowered-impact",
@@ -2298,6 +2312,7 @@
      "d": 7
     }
    ],
+   "counted": false,
    "part": "frictions",
    "part_first": true,
    "slug": "depressed-innovation-fields",
@@ -2450,6 +2465,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "frictions",
    "part_first": false,
    "slug": "steep-plateaus",
@@ -2602,6 +2618,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "frictions",
    "part_first": false,
    "slug": "bungled-procurement",
@@ -2754,6 +2771,7 @@
      "d": 0
     }
    ],
+   "counted": true,
    "part": "frictions",
    "part_first": false,
    "slug": "locally-abandoned",
@@ -2801,43 +2819,50 @@
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 80
+     "count": 80,
+     "counted": true
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 87
+     "count": 87,
+     "counted": true
     },
     {
      "key": "devhell",
      "name": "Repeated development failures",
      "slug": "repeated-development-failures",
-     "count": 53
+     "count": 53,
+     "counted": true
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 104
+     "count": 104,
+     "counted": true
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 91
+     "count": 91,
+     "counted": true
     },
     {
      "key": "inferior",
      "name": "Locked out by inferior alternative",
      "slug": "locked-out-by-inferior-alternative",
-     "count": 2
+     "count": 2,
+     "counted": true
     },
     {
      "key": "lost",
      "name": "Lost innovations",
      "slug": "lost-innovations",
-     "count": 0
+     "count": 0,
+     "counted": true
     }
    ]
   },
@@ -2854,19 +2879,22 @@
      "key": "overhanging",
      "name": "Delayed invention",
      "slug": "delayed-invention",
-     "count": 0
+     "count": 0,
+     "counted": true
     },
     {
      "key": "protracted",
      "name": "Delayed adoption",
      "slug": "delayed-adoption",
-     "count": 2
+     "count": 2,
+     "counted": true
     },
     {
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 32
+     "count": 32,
+     "counted": true
     }
    ]
   },
@@ -2883,19 +2911,22 @@
      "key": "performative",
      "name": "Performative proposals",
      "slug": "performative-proposals",
-     "count": 21
+     "count": 21,
+     "counted": true
     },
     {
      "key": "deadends",
      "name": "Dead ends and science fictions",
      "slug": "dead-ends-and-science-fictions",
-     "count": 18
+     "count": 18,
+     "counted": true
     },
     {
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 43
+     "count": 43,
+     "counted": true
     }
    ]
   },
@@ -2906,31 +2937,35 @@
    "fold": true,
    "short": "achieved by some; most who tried failed, or lost it again",
    "claim": "Technologies that someone does have, while most who tried failed to get them, or lost them again. Less a case against inevitability than a reminder that technology is hard, even for very capable actors.",
-   "count": 29,
+   "count": 26,
    "cats": [
     {
      "key": "darkmatter",
      "name": "Depressed innovation fields",
      "slug": "depressed-innovation-fields",
-     "count": 3
+     "count": 3,
+     "counted": false
     },
     {
      "key": "steep",
      "name": "Steep plateaus",
      "slug": "steep-plateaus",
-     "count": 18
+     "count": 18,
+     "counted": true
     },
     {
      "key": "bungles",
      "name": "Bungled procurement",
      "slug": "bungled-procurement",
-     "count": 1
+     "count": 1,
+     "counted": true
     },
     {
      "key": "atrophied",
      "name": "Locally abandoned",
      "slug": "locally-abandoned",
-     "count": 7
+     "count": 7,
+     "counted": true
     }
    ]
   }
@@ -2942,6 +2977,7 @@
    "definition": "Technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "def_line": 156,
    "count": 80,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3096,6 +3132,7 @@
    "definition": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "def_line": 248,
    "count": 87,
+   "counted": true,
    "domains": [
     {
      "name": "Civil aircraft",
@@ -3282,6 +3319,7 @@
    "definition": "Technologies that have seen sustained, continuous and costly attempts for development for decades, which (to date) have all failed. They differ from abandoned development in that there are still active programs.",
    "def_line": 756,
    "count": 53,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3424,6 +3462,7 @@
    "definition": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "def_line": 518,
    "count": 104,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3627,6 +3666,7 @@
    "definition": "Technologies that saw only (very) limited societal adoption or deployment before being (almost or entirely) phased out, without being replaced by a successor technology that obviously outperforms them.",
    "def_line": 871,
    "count": 91,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3827,6 +3867,7 @@
    "definition": "Competitions where a worse technology won, temporarily or persistently.",
    "def_line": 98,
    "count": 2,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -3855,6 +3896,7 @@
    "definition": "Technologies that were once made or used and then could not be rebuilt, even by those who tried, or that nobody recovered for centuries, because the principles or the know-how were no longer understood: today, or for a long stretch of history.",
    "def_line": 1020,
    "count": 0,
+   "counted": true,
    "domains": [],
    "part": "core",
    "slug": "lost-innovations",
@@ -3868,6 +3910,7 @@
    "definition": "Technologies and ideas that took surprisingly long to arise even as an initial idea, although nothing known stood in the way. Hard to establish: the claim rests on an absence and on a counterfactual, that the idea was within reach much earlier.",
    "def_line": 0,
    "count": 0,
+   "counted": true,
    "domains": [],
    "part": "late",
    "slug": "delayed-invention",
@@ -3881,6 +3924,7 @@
    "definition": "Technologies that were initially opposed, but eventually succeeded.",
    "def_line": 94,
    "count": 2,
+   "counted": true,
    "domains": [
     {
      "name": "Health & medicine",
@@ -3907,6 +3951,7 @@
    "definition": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "def_line": 1155,
    "count": 32,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -4023,6 +4068,7 @@
    "definition": "Technological ideas that were (likely) not presented seriously, but rather for their PR value. Such proposals are meant more to signal something about their originators, or express a vision, or shape the culture or public perceptions of other technologies (or technology generally), rather than actually being intended for development.",
    "def_line": 111,
    "count": 21,
+   "counted": true,
    "domains": [
     {
      "name": "Civil aircraft",
@@ -4093,6 +4139,7 @@
    "definition": "Technologies that were (once or even today) fervently pursued and sincerely expected, but which elude us to date, because they are based on scientific assumptions that are today overwhelmingly held to be incorrect or implausible (e.g. they violate the known laws of physics, or their main mechanisms have never been observed).",
    "def_line": 712,
    "count": 18,
+   "counted": true,
    "domains": [
     {
      "name": "Civil space systems & space exploration",
@@ -4165,6 +4212,7 @@
    "definition": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "def_line": 1056,
    "count": 43,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -4302,6 +4350,7 @@
    "definition": "The ‘dark matter’ of lost innovation: fields where something depressed the innovation rate for broad classes of inventions, though it is hard to point at specific artifacts or projects that we were consequently denied.",
    "def_line": 1297,
    "count": 3,
+   "counted": false,
    "domains": [
     {
      "name": "Construction, architecture & infrastructure",
@@ -4334,6 +4383,7 @@
    "definition": "Technologies that were eventually achieved by one or a few parties, but which frustrated most parties that tried their hand at them.",
    "def_line": 1436,
    "count": 18,
+   "counted": true,
    "domains": [
     {
      "name": "Transport & land vehicles",
@@ -4416,6 +4466,7 @@
    "definition": "Cases where procurement failed, rolled out poorly, a developer failed to deliver, or the result disappointed, while a replacement still exists.",
    "def_line": 1366,
    "count": 1,
+   "counted": true,
    "domains": [
     {
      "name": "Military aircraft",
@@ -4436,6 +4487,7 @@
    "definition": "Situations where a country used to be able to build something, but no longer can (while other actors still can and do).",
    "def_line": 1037,
    "count": 7,
+   "counted": true,
    "domains": [
     {
      "name": "Other weapons & military systems",
@@ -4481,37 +4533,43 @@
      "key": "crushed",
      "name": "Crushed seeds",
      "slug": "crushed-seeds",
-     "count": 80
+     "count": 80,
+     "counted": true
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 87
+     "count": 87,
+     "counted": true
     },
     {
      "key": "devhell",
      "name": "Repeated development failures",
      "slug": "repeated-development-failures",
-     "count": 53
+     "count": 53,
+     "counted": true
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 104
+     "count": 104,
+     "counted": true
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 91
+     "count": 91,
+     "counted": true
     },
     {
      "key": "inferior",
      "name": "Locked out by inferior alternative",
      "slug": "locked-out-by-inferior-alternative",
-     "count": 2
+     "count": 2,
+     "counted": true
     }
    ]
   },
@@ -4523,13 +4581,15 @@
      "key": "protracted",
      "name": "Delayed adoption",
      "slug": "delayed-adoption",
-     "count": 2
+     "count": 2,
+     "counted": true
     },
     {
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 32
+     "count": 32,
+     "counted": true
     }
    ]
   },
@@ -4541,19 +4601,22 @@
      "key": "performative",
      "name": "Performative proposals",
      "slug": "performative-proposals",
-     "count": 21
+     "count": 21,
+     "counted": true
     },
     {
      "key": "deadends",
      "name": "Dead ends and science fictions",
      "slug": "dead-ends-and-science-fictions",
-     "count": 18
+     "count": 18,
+     "counted": true
     },
     {
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 43
+     "count": 43,
+     "counted": true
     }
    ]
   },
@@ -4565,25 +4628,29 @@
      "key": "darkmatter",
      "name": "Depressed innovation fields",
      "slug": "depressed-innovation-fields",
-     "count": 3
+     "count": 3,
+     "counted": false
     },
     {
      "key": "steep",
      "name": "Steep plateaus",
      "slug": "steep-plateaus",
-     "count": 18
+     "count": 18,
+     "counted": true
     },
     {
      "key": "bungles",
      "name": "Bungled procurement",
      "slug": "bungled-procurement",
-     "count": 1
+     "count": 1,
+     "counted": true
     },
     {
      "key": "atrophied",
      "name": "Locally abandoned",
      "slug": "locally-abandoned",
-     "count": 7
+     "count": 7,
+     "counted": true
     }
    ]
   }
@@ -7601,7 +7668,7 @@
    "title": "Nuclear-powered amphibious tank",
    "label": "Chrysler TV-8",
    "qualifier": "",
-   "desc_html": "S (e.g. <a href=\"https://nationalinterest.org/blog/buzz/chryslers-tv-8-tank-was-science-fiction-not-reality-bw\">Chrysler TV-8</a>)",
+   "desc_html": "",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://nationalinterest.org/blog/buzz/chryslers-tv-8-tank-was-science-fiction-not-reality-bw\" title=\"Chrysler TV-8\">The National Interest</a>",
@@ -7610,7 +7677,7 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-05T15:31Z",
    "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0124": {
