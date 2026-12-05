@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.1",
   "date": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "n_cases": 562,
   "n_own": 430,
   "n_core": 417,
@@ -16,8 +16,8 @@
   "n_milaero": 349,
   "n_reserve": 348,
   "n_list": 910,
-  "n_candidates": 588,
-  "edition": "2026-12-04T10:26Z"
+  "n_candidates": 636,
+  "edition": "2026-12-05T15:31Z"
  },
  "tiers": [
   {
@@ -7601,7 +7601,7 @@
    "title": "Nuclear-powered amphibious tank",
    "label": "Chrysler TV-8",
    "qualifier": "",
-   "desc_html": "S (e.g. <a href=\"https://nationalinterest.org/blog/buzz/chryslers-tv-8-tank-was-science-fiction-not-reality-bw\">Chrysler TV-8</a>)",
+   "desc_html": "",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://nationalinterest.org/blog/buzz/chryslers-tv-8-tank-was-science-fiction-not-reality-bw\" title=\"Chrysler TV-8\">The National Interest</a>",
@@ -7610,7 +7610,7 @@
    "by_line": "Selected and written by me",
    "reviewed": "2026-12-02",
    "added_at": "",
-   "changed_at": "2026-12-02T21:38Z",
+   "changed_at": "2026-12-05T15:31Z",
    "reviewed_at": "2026-12-02T21:38Z"
   },
   "STT-0124": {
