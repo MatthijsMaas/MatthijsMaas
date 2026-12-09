@@ -20,9 +20,11 @@ abstract: "The rights and safety of people worldwide — and the future of human
 
 tags: [international law, existential risk, advanced AI]
 
-featured: false
+featured: true
 
 links:
+- name: "Book page (CUP)"
+  url: "https://www.cambridge.org/core/books/international-catastrophe-law/D280C6AC39FE067DD05441FB21BC9493"
 - name: "Introduction (SSRN)"
   url: "https://doi.org/10.2139/ssrn.6764898"
 - name: "Chapter 1 preprint (SSRN)"
