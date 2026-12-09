@@ -7,7 +7,7 @@
 <h1>{{ .Title }}</h1>
 <p class="subtitle">{{ partial "authors.html" . }}</p>
 <section>
-<p class="meta">{{ with $type }}{{ . }}. {{ end }}{{ with $venue }}{{ . | markdownify }}. {{ end }}{{ if .Date.Before now }}{{ .Date.Format "January 2006" }}{{ else }}Forthcoming{{ end }}.
+<p class="meta">{{ with $type }}{{ . }}. {{ end }}{{ with $venue }}{{ . | markdownify }}. {{ end }}{{ if .Date.Before now }}{{ .Date.Format "January 2006" }}{{ else }}Forthcoming {{ .Date.Format "2 January 2006" }}{{ end }}.
 <span class="marginnote">
 {{- $img := .Resources.GetMatch "featured.*" -}}
 {{- $previewOnly := false }}{{ with .Params.image }}{{ $previewOnly = .preview_only | default false }}{{ end -}}
