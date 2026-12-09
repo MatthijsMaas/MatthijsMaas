@@ -14,5 +14,5 @@
 {{- else -}}
 “<a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ if not (findRE `[.?!…]$` $p.Title) }}.{{ end }}”
 {{- end }}
-{{ with $venue }}{{ . | markdownify }}.{{ end }}
+{{ with $venue }}{{ . | markdownify }}.{{ end }}{{ if not ($p.Date.Before now) }} Forthcoming {{ $p.Date.Format "2 January 2006" }}.{{ end }}
 {{ with partial "pub-primary-links.html" $p }}<span class="links-inline links-primary">{{ . }}</span>{{ end }}</p>
