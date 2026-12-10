@@ -53,13 +53,12 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 <p class="stt-q-note" id="stt-q-note" aria-live="polite" hidden></p>
 </div>
 </div>
-<p class="stt-key"><span class="stt-key-lead">Key:</span>{{ range $d.legend }} <span class="stt-key-item">{{ .svg | safeHTML }}{{ .label }}</span>{{ end }}</p>
+<p class="stt-key"><span class="stt-key-lead">Key:</span>{{ range $d.legend }} <span class="stt-key-item">{{ .svg | safeHTML }}{{ .label }}</span>{{ end }} <span class="stt-key-item"><span class="stt-key-mil" aria-hidden="true"></span>shaded: military and security</span></p>
 <div class="stt-matrix-wrap">
 <table class="stt-matrix stt-tree stt-clusters">
 <thead>
-<tr class="stt-tiers"><td colspan="3"></td>{{ range $d.tiers }}<th scope="colgroup" colspan="{{ .span }}" class="tier">{{ .name }}</th>{{ end }}</tr>
 <tr class="stt-cols"><th class="glyphhead" scope="col" colspan="2">How far it got</th><th class="num" scope="col">Cases</th>
-{{- range $d.groups }}<th class="col{{ if .first }} t0{{ end }}" scope="col"><button type="button" class="stt-col" data-group="{{ .key }}" title="{{ .full }}"><span>{{ .name }}</span></button></th>{{ end }}</tr>
+{{- range $d.groups }}<th class="col{{ if .first }} t0{{ end }}{{ if eq .side "mil" }} mil{{ end }}" scope="col"><button type="button" class="stt-col" data-group="{{ .key }}" title="{{ .full }}"><span>{{ .name }}</span></button></th>{{ end }}</tr>
 </thead>
 <tbody>
 {{- range $pt := $d.parts }}
@@ -68,21 +67,21 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 <tr class="cl-{{ $pt.key }}{{ if $pt.fold }} sup{{ end }}{{ if not $r.total }} empty{{ end }}" data-cat="{{ $r.cat }}">
 <td class="glyph" role="img" aria-label="{{ $r.glyph_label }}" title="{{ $r.glyph_label }}">{{ $r.glyph | safeHTML }}</td>
 <th class="catname" scope="row">{{ if $r.total }}<button type="button" class="stt-row" data-cat="{{ $r.cat }}">{{ $nm }}</button>{{ else }}<a class="stt-row stt-row-empty" href="#cat-{{ $r.slug }}" title="No cases listed yet: go to its definition">{{ $nm }}</a>{{ end }}</th><td class="num"{{ if not $r.counted }} title="Listed, not counted as cases"{{ end }}>{{ if $r.counted }}{{ $r.total }}{{ else }}({{ $r.total }}){{ end }}</td>
-{{- range $r.cells }}<td class="cell{{ if .first }} t0{{ end }}{{ if .n }} has{{ end }}" data-group="{{ .g }}"{{ if .n }} tabindex="0" role="button" title="{{ $nm }}, {{ .full }}: {{ .n }}" aria-label="{{ $nm }}, {{ .full }}: {{ .n }} cases"{{ end }}>{{ if .n }}<span class="dot" style="width:{{ .d }}px;height:{{ .d }}px"></span>{{ end }}</td>{{ end }}</tr>
+{{- range $r.cells }}<td class="cell{{ if .first }} t0{{ end }}{{ if eq .side "mil" }} mil{{ end }}{{ if .n }} has{{ end }}" data-group="{{ .g }}"{{ if .n }} tabindex="0" role="button" title="{{ $nm }}, {{ .full }}: {{ .n }}" aria-label="{{ $nm }}, {{ .full }}: {{ .n }} cases"{{ end }}>{{ if .n }}<span class="dot" style="width:{{ .d }}px;height:{{ .d }}px"></span>{{ end }}</td>{{ end }}</tr>
 {{- end }}
 {{- end }}
 </tbody>
 </table>
 </div>
 <figcaption>
-<details class="stt-fold stt-fold-caption"><summary>How to read this figure</summary><div class="stt-fold-body"><p>Rows are kinds of cases, in four groups. Group I is the core of the catalogue: technologies that were given up, roughly in order of how far each got before it stopped, from ideas that never left paper, through development and prototypes, to technologies that were deployed and then withdrawn or lost. Groups II to IV support the argument from the side (late arrivals, overpromises, frictions and fumbles); they are themes, not stages. The line beside each row sketches the typical path, with ticks for the checkpoints it passed (key above). A yellow post where the line leaves the ground marks the decision to pursue it; Crushed seeds and Performative proposals have none, since they were never pursued, and Delayed invention gets one only where its idea finally arrives. Columns are domains; dot area shows the number of cases. Click a row, a column or a dot to filter the list below; a row with a dashed name has no cases yet and leads to its definition. While you search, the dots and counts show only the matching cases.</p></div></details>
+<details class="stt-fold stt-fold-caption"><summary>How to read this figure</summary><div class="stt-fold-body"><p>Rows are kinds of cases, in four groups. Group I is the core of the catalogue: technologies that were given up, roughly in order of how far each got before it stopped, from ideas that never left paper, through development and prototypes, to technologies that were deployed and then withdrawn or lost. Groups II to IV support the argument from the side (late arrivals, overpromises, frictions and fumbles); they are themes, not stages. The line beside each row sketches the typical path, with ticks for the checkpoints it passed (key above). A yellow post where the line leaves the ground marks the decision to pursue it; Crushed seeds and Performative proposals have none, since they were never pursued, and Delayed invention gets one only where its idea finally arrives. Columns are domains, with related technologies side by side (military and civil aircraft, military and civil space, naval and civil maritime); shaded columns are military and security domains. Dot area shows the number of cases. Click a row, a column or a dot to filter the list below; a row with a dashed name has no cases yet and leads to its definition. While you search, the dots and counts show only the matching cases.</p></div></details>
 <details class="stt-fold stt-fold-caption"><summary>A note on case selection</summary><div class="stt-fold-body"><p>{{ $m.n_milaero }} of the {{ $m.n_cases }} cases are military, nuclear or aerospace projects. That reflects the sources used so far (cancelled defence and space projects are unusually well documented) and should not be read as a finding. For the same reason, an empty or thin cell says little about whether such cases exist; biotechnology in particular is probably under-represented.</p></div></details>
 </figcaption>
 </figure>
 
 <section class="stt-controls" id="stt-controls" aria-label="Filter the list">
 <input type="search" id="stt-q" class="stt-q" placeholder="Search, e.g. airship" aria-label="Search the cases" autocomplete="off">
-<select id="stt-group" aria-label="Domain"><option value="">All domains</option>{{ range $t := $d.tiers }}<optgroup label="{{ $t.name }}">{{ range where $d.groups "tier" $t.name }}<option value="{{ .key }}">{{ .full }}</option>{{ end }}</optgroup>{{ end }}</select>
+<select id="stt-group" aria-label="Domain"><option value="">All domains</option>{{ range $sd := $d.sides }}<optgroup label="{{ $sd.name }}">{{ range where $d.groups "side" $sd.key }}<option value="{{ .key }}">{{ .full }}</option>{{ end }}</optgroup>{{ end }}</select>
 <select id="stt-by" aria-label="Who wrote the description"><option value="">All descriptions</option><option value="mm">Written by me</option><option value="mr">Rewritten by me from an AI draft</option><option value="ai">Drafted with AI, approved by me</option><optgroup label="Review"><option value="rev">Reviewed by me</option><option value="norev">Not yet reviewed</option></optgroup></select>
 <button type="button" class="button" id="stt-clear">Clear filters</button>
 <button type="button" class="button stt-fold-all" id="stt-expand">Open all</button>
@@ -157,6 +156,7 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
+<li>10 December 2026, third update: the figure’s columns, and the domains within each category of the list, now keep related technologies side by side: military and civil aircraft, military and civil space, the strategic and other weapons, naval and civil maritime. Military columns are shaded rather than grouped under a heading.</li>
 <li>10 December 2026, second update: three entry names corrected, among them the cut-off name of the entry on deploying infantry by capsule on NASA’s Nova rocket.</li>
 <li>v{{ $m.version }} ({{ dateFormat "2 January 2006" $m.date }}): an open entry shows its sources and its history in the margin, with a button to copy a citation of the case and one to report an error in it. Quotation marks are typographic, and page references follow the source they point to. In every category the domains now come in the order of the figure’s columns. The margin says how many cases I have reviewed; Quotes and Related writing are one section, Further reading; the corner bar appears once the figure is out of view; grey text is darker, for legibility.</li>
 <li>7 December 2026: the general sources now list similar catalogues and indices of abandoned or failed technologies as a group of their own, with five added: Roads Not Taken, Paths not Taken, the Dead Media Project, the Museum of Obsolete Media and The Almost Archive. Also added: Smith and Marx’s <em>Does Technology Drive History?</em>, articles by Braun, Gooday, Chan, Mokyr and Canfil, Matt Clancy’s <em>New Things Under the Sun</em> and Michael Nielsen’s conversation with Dwarkesh Patel.</li>
