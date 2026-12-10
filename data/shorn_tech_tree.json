@@ -17,7 +17,7 @@
   "n_milaero": 349,
   "n_reserve": 340,
   "n_list": 899,
-  "n_candidates": 735,
+  "n_candidates": 768,
   "n_reviewed": 176,
   "edition": "2026-12-10T08:38Z"
  },
@@ -4440,7 +4440,7 @@
   {
    "key": "performative",
    "name": "Performative proposals",
-   "definition": "Technological ideas that were (likely) not presented seriously, but rather for their PR value. Such proposals are meant more to signal something about their originators, or express a vision, or shape the culture or public perceptions of other technologies (or technology generally), rather than actually being intended for development.",
+   "definition": "Technological ideas that were (likely) not presented seriously, but rather for their PR value or for some end other than building them. Such proposals are meant more to signal something about their originators, to win funding or standing, to talk up a threat that someone else might build (for funding or political ends), to warn the public of what is coming, to express a vision, or to shape the culture or public perceptions of other technologies (or technology generally), rather than actually being intended for development.",
    "def_line": 111,
    "count": 21,
    "counted": true,
