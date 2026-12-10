@@ -19,7 +19,7 @@
   "n_list": 899,
   "n_candidates": 735,
   "n_reviewed": 176,
-  "edition": "2026-12-10T08:00Z"
+  "edition": "2026-12-10T08:38Z"
  },
  "tiers": [
   {
@@ -4873,7 +4873,7 @@
    "cat": "crushed",
    "dom": "Military aircraft",
    "group": "milair",
-   "title": "Combination Aircraft",
+   "title": "Combination aircraft",
    "label": "e.g. Lockheed blackjack ws-125A",
    "qualifier": "",
    "desc_html": "A nuclear-powered tug aircraft dragging around a conventional strike aircraft that is able to detach and dash into enemy airspace",
@@ -4885,7 +4885,7 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": "",
+   "changed_at": "2026-12-10T08:38Z",
    "reviewed_at": ""
   },
   "STT-0030": {
@@ -5440,10 +5440,10 @@
    "cat": "crushed",
    "dom": "Military space systems",
    "group": "milspace",
-   "title": "Rapid global transport and deployment of infantry with a capsule mounted on NASA’s",
+   "title": "Rapid global transport and deployment of infantry with a capsule mounted on NASA’s (cancelled) Nova rocket",
    "label": "",
    "qualifier": "",
-   "desc_html": "(cancelled) Nova rocket",
+   "desc_html": "",
    "subs_html": "",
    "notes_html": "",
    "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1159\" title=\"rapid global transport and deployment of infantry with a capsule mounted\">Aerospace Projects Review</a>",
@@ -5452,7 +5452,7 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": "",
+   "changed_at": "2026-12-10T08:38Z",
    "reviewed_at": ""
   },
   "STT-0054": {
@@ -7057,7 +7057,7 @@
    "cat": "abandoned",
    "dom": "Military space systems",
    "group": "milspace",
-   "title": "Repeated proposals to deploy the Marines via Intercontinental Ballistic Missile",
+   "title": "Repeated proposals to deploy the Marines via intercontinental ballistic missile",
    "label": "",
    "qualifier": "",
    "desc_html": "",
@@ -7069,7 +7069,7 @@
    "by_line": "Selected and written by me",
    "reviewed": "",
    "added_at": "",
-   "changed_at": "",
+   "changed_at": "2026-12-10T08:38Z",
    "reviewed_at": ""
   },
   "STT-0104": {
