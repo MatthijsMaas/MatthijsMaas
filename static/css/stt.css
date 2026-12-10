@@ -61,6 +61,10 @@ table.stt-matrix { border-collapse: separate; border-spacing: 0; font-size: 0.95
 .stt-matrix td.num { color: var(--stt-faint); font-variant-numeric: tabular-nums; }
 .stt-matrix td.cell { width: 2.3rem; min-width: 2.3rem; height: 2.15rem; }
 .stt-matrix td.cell.has { cursor: pointer; }
+/* 10 Dec 2026: military columns shaded (the highlight of a picked row, column or cell, stronger selectors, wins) */
+.stt-matrix .mil { background-color: rgba(128, 128, 120, 0.09); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stt-matrix .mil { background-color: rgba(255, 255, 255, 0.05); } }
+:root[data-theme="dark"] .stt-matrix .mil { background-color: rgba(255, 255, 255, 0.05); }
 .stt-matrix td.cell.has:hover, .stt-matrix td.cell.has:focus { background: var(--stt-wash); outline: none; }
 .stt-matrix .dot { display: inline-block; border-radius: 50%; background: currentColor; opacity: 0.72; vertical-align: middle; }
 .stt-matrix button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; min-height: 0; }
@@ -430,3 +434,8 @@ a.button.stt-pdf-all { text-decoration: none; background: none; text-shadow: non
 
 /* Further reading: its two parts */
 .stt-fold-body h4 { font-size: 1.15rem; font-style: italic; font-weight: normal; margin: 0.9rem 0 0.3rem; }
+
+/* the key's swatch for the shaded military columns (10 Dec) */
+.stt-key-mil { display: inline-block; width: 1.1em; height: 0.8em; margin-right: 0.35em; vertical-align: -0.05em; background: rgba(128, 128, 120, 0.18); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stt-key-mil { background: rgba(255, 255, 255, 0.12); } }
+:root[data-theme="dark"] .stt-key-mil { background: rgba(255, 255, 255, 0.12); }
