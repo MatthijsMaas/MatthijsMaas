@@ -1,6 +1,9 @@
 /* The Shorn Tech Tree page (public draft). Builds on tufte.css and site.css. */
 
-.stt { --stt-rule: rgba(128, 128, 120, 0.45); --stt-faint: rgba(128, 128, 120, 0.62); --stt-accent: #b0503a; --stt-wash: rgba(176, 80, 58, 0.09); }
+.stt { --stt-rule: rgba(128, 128, 120, 0.45); --stt-faint: #6f6f68; --stt-accent: #b0503a; --stt-wash: rgba(176, 80, 58, 0.09); }
+/* 10 Dec 2026: grey text solid and darker (was 62% of a mid grey: 2.2:1 on the page, below the 4.5:1 that small text needs) */
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stt { --stt-faint: #8f8f88; } }
+:root[data-theme="dark"] .stt { --stt-faint: #8f8f88; }
 
 /* Intro: primer in the main column, information block with fold-outs in the margin column */
 .stt-intro { display: grid; grid-template-columns: 55% 5.5% 27.5%; align-items: start; padding-top: 0.6rem; padding-bottom: 0.4rem; }
@@ -383,3 +386,47 @@ a.button.stt-pdf-all { text-decoration: none; background: none; text-shadow: non
   .stt-body p.stt-meta { font-size: 0.92rem; color: #666; }
   .stt-cat-empty { display: none !important; }
 }
+
+
+/* ---- 10 Dec 2026 (v0.2) ---- */
+/* The margin block, grouped */
+.stt-info .stt-info-k { font-variant: small-caps; letter-spacing: 0.04em; color: var(--stt-faint); }
+.stt-info .stt-info-addr { font-size: 0.92em; color: var(--stt-faint); }
+.stt-info > p.stt-info-lic { font-size: 0.95rem; color: var(--stt-faint); }
+
+/* An entry's two actions: quiet text buttons after its ID */
+.stt-meta .stt-acts { white-space: nowrap; }
+.stt-meta .stt-act { background: none; border: 0; padding: 0; margin: 0 0 0 0.9rem; font: inherit; font-size: 0.92em; color: inherit;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; cursor: pointer; }
+.stt-meta .stt-act:hover, .stt-meta .stt-act:focus-visible { color: var(--stt-accent); }
+.stt-meta .stt-act.done { text-decoration: none; }
+
+/* Margin notes: where the page has a margin column, an open entry's sources and history stand beside its text, as in
+   Tufte's layout. The script measures the column (--stt-note-g: gap, --stt-note-w: width) and sets .stt-notes on the
+   page; without it, or on narrow screens and in print, the line stays under the text. An entry with no text keeps it
+   there too. */
+@media screen {
+  .stt-notes .stt-body:not(.stt-body-bare) {
+    display: grid; grid-template-columns: minmax(0, 1fr) var(--stt-note-w); column-gap: var(--stt-note-g); align-items: start;
+    margin-right: calc(-1 * (var(--stt-note-w) + var(--stt-note-g)));
+  }
+  .stt-notes .stt-body:not(.stt-body-bare) > .stt-text { grid-column: 1; min-width: 0; }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta {
+    grid-column: 2; grid-row: 1; margin: 0.3rem 0 0; padding-left: 0.8rem; border-left: 1px solid var(--stt-rule);
+    font-size: 0.95rem; line-height: 1.45; opacity: 1; color: var(--stt-faint);
+  }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta a { color: inherit; }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta > br,
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-sep { display: none; }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-src { display: block; margin-bottom: 0.45rem; }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-by,
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-reviewed,
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-id { display: block; width: fit-content; }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-acts { display: block; margin-top: 0.45rem; }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-acts[hidden] { display: none; }
+  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-act { margin: 0 0.9rem 0 0; }
+}
+@media print { .stt-meta .stt-acts { display: none !important; } }
+
+/* Further reading: its two parts */
+.stt-fold-body h4 { font-size: 1.15rem; font-style: italic; font-weight: normal; margin: 0.9rem 0 0.3rem; }
