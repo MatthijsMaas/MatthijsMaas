@@ -10,7 +10,7 @@
 {{- $row := $sc.Get "row" -}}
 {{- $ncol := add 3 (len $d.groups) -}}
 {{- $primer := .Content | replaceRE "^\\s*<p>" "" | replaceRE "</p>\\s*$" "" -}}
-<article class="stt" data-edition="{{ $m.edition }}">
+<article class="stt" data-edition="{{ $m.edition }}" data-ver="{{ $m.version }}" data-url="{{ .Permalink }}" data-book="The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}">
 <h1 id="stt-top" tabindex="-1">{{ .Title }}</h1>
 {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
 {{- /* shown only when the page is printed or saved as PDF from the browser (4 Dec): what was selected, and the warning */}}
@@ -32,17 +32,16 @@
 {{- end }}
 </div>
 <aside class="stt-info" aria-label="About this draft">
-<p>Public draft v{{ $m.version }}<br>
-Last updated on: {{ dateFormat "2 January 2006" $m.updated }}<br>
-{{ $m.n_cases }} cases{{ if $m.n_fields }} ({{ $m.n_fields }} depressed innovation fields are listed but not counted){{ end }} · no open licence for now: please cite, and ask before republishing the data<br>
-Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/<br>
-{{- with site.Data.stt_pdf }}
-<a href="{{ "shorn-tech-tree/shorn-tech-tree-draft.pdf" | relURL }}">PDF of all {{ .n_cases }} cases</a> (A4, {{ .pages }} pages, version of {{ dateFormat "2 January 2006" .updated }})<br>
-{{- end }}
-{{- with .Params.report_email_user }}
-<a class="stt-mail" href="#" data-u="{{ . }}" data-d="{{ $.Params.report_email_domain }}">Report an error or suggest a case</a>: {{ . }}[at]{{ replace $.Params.report_email_domain "." "[dot]" }}<br>
-{{- end }}
-<a href="#changelog">Changelog</a></p>
+<p><span class="stt-info-k">Public draft v{{ $m.version }}</span><br>
+Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
+<p><strong>{{ $m.n_cases }} cases</strong>, {{ $m.n_core }} of them in the core<br>
+{{ $m.n_reviewed }} reviewed by me so far</p>
+<p>Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/</p>
+<p>
+{{- with site.Data.stt_pdf }}<a href="{{ "shorn-tech-tree/shorn-tech-tree-draft.pdf" | relURL }}">PDF of all cases</a> ({{ .pages }} pages)<br>{{ end }}
+{{- with .Params.report_email_user }}<a class="stt-mail" href="#" data-u="{{ . }}" data-d="{{ $.Params.report_email_domain }}">Report an error or suggest a case</a><br><span class="stt-info-addr">{{ . }}[at]{{ replace $.Params.report_email_domain "." "[dot]" }}</span><br>{{ end }}
+<a href="#changelog">What changed</a></p>
+<p class="stt-info-lic">No open licence yet: please cite, and ask before republishing the data.</p>
 </aside>
 </section>
 
@@ -121,9 +120,10 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 {{ range .ids }}{{ $c := index $d.cases . }}
 <div class="stt-case" id="{{ lower $c.id }}" data-cat="{{ $c.cat }}" data-group="{{ $c.group }}" data-by="{{ if eq $c.text_by "Matthijs, from an AI draft" }}mr{{ else if hasPrefix $c.text_by "Matthijs" }}mm{{ else }}ai{{ end }}"{{ with $c.added_at }} data-added="{{ . }}"{{ end }}{{ with $c.changed_at }} data-changed="{{ . }}"{{ end }}{{ with $c.reviewed }} data-rev="{{ . }}"{{ end }}{{ with $c.reviewed_at }} data-revat="{{ . }}"{{ end }}{{ if $.Params.review_overlay }} data-check="{{ $c.check }}" data-cause="{{ $c.cause_list }}"{{ end }}>
 <details><summary>{{ if $c.changed_at }}<span class="stt-newdot" role="img" hidden></span>{{ end }}<span class="stt-title">{{ $c.title }}</span>{{ with $c.qualifier }} <span class="stt-qual">{{ . }}</span>{{ end }}{{ with $c.label }} <span class="stt-label">{{ . }}</span>{{ end }}</summary>
-<div class="stt-body">
-{{- with $c.desc_html }}<p>{{ . | safeHTML }}</p>{{ end }}{{ $c.subs_html | safeHTML }}{{ $c.notes_html | safeHTML }}
-<p class="stt-meta">{{ with $c.sources_html }}Sources: {{ . | safeHTML }}<br>{{ end }}{{ $c.by_line }}{{ with $c.reviewed }} · <span class="stt-reviewed"><svg class="stt-tick" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2 6.4 4.8 9.2 10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Reviewed by me, {{ dateFormat "2 Jan 2006" . }}</span>{{ end }} · <a class="stt-id" href="#{{ lower $c.id }}" title="Link to this case">{{ $c.id }}</a>{{ if $.Params.review_overlay }}<span class="stt-check" title="{{ $c.check_note }}"></span>{{ end }}</p>
+{{- $hastext := or $c.desc_html $c.subs_html $c.notes_html }}
+<div class="stt-body{{ if not $hastext }} stt-body-bare{{ end }}">
+{{- if $hastext }}<div class="stt-text">{{ with $c.desc_html }}<p>{{ . | safeHTML }}</p>{{ end }}{{ $c.subs_html | safeHTML }}{{ $c.notes_html | safeHTML }}</div>{{ end }}
+<p class="stt-meta">{{ with $c.sources_html }}<span class="stt-src">Sources: {{ . | safeHTML }}</span><br>{{ end }}<span class="stt-by">{{ $c.by_line }}</span>{{ with $c.reviewed }}<span class="stt-sep"> · </span><span class="stt-reviewed"><svg class="stt-tick" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2 6.4 4.8 9.2 10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Reviewed by me, {{ dateFormat "2 Jan 2006" . }}</span>{{ end }}<span class="stt-sep"> · </span><a class="stt-id" href="#{{ lower $c.id }}" title="Link to this case">{{ $c.id }}</a><span class="stt-acts" hidden><button type="button" class="stt-act stt-cite">Copy citation</button><button type="button" class="stt-act stt-report">Report an error</button></span>{{ if $.Params.review_overlay }}<span class="stt-check" title="{{ $c.check_note }}"></span>{{ end }}</p>
 </div>
 </details>
 </div>
@@ -157,7 +157,8 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
-<li>7 December 2026: the general sources now list similar catalogues and indices of abandoned or failed technologies as a group of their own, with five added: Roads Not Taken, Paths not Taken, the Dead Media Project, the Museum of Obsolete Media and The Almost Archive Also added: Smith and Marx’s <em>Does Technology Drive History?</em>, articles by Braun, Gooday, Chan, Mokyr and Canfil, Matt Clancy’s <em>New Things Under the Sun</em> and Michael Nielsen’s conversation with Dwarkesh Patel.</li>
+<li>v{{ $m.version }} ({{ dateFormat "2 January 2006" $m.date }}): an open entry shows its sources and its history in the margin, with a button to copy a citation of the case and one to report an error in it. Quotation marks are typographic, and page references follow the source they point to. In every category the domains now come in the order of the figure’s columns. The margin says how many cases I have reviewed; Quotes and Related writing are one section, Further reading; the corner bar appears once the figure is out of view; grey text is darker, for legibility.</li>
+<li>7 December 2026: the general sources now list similar catalogues and indices of abandoned or failed technologies as a group of their own, with five added: Roads Not Taken, Paths not Taken, the Dead Media Project, the Museum of Obsolete Media and The Almost Archive. Also added: Smith and Marx’s <em>Does Technology Drive History?</em>, articles by Braun, Gooday, Chan, Mokyr and Canfil, Matt Clancy’s <em>New Things Under the Sun</em> and Michael Nielsen’s conversation with Dwarkesh Patel.</li>
 <li>5 December 2026: the entries under Depressed innovation fields stay in the list but are no longer counted as cases, since they are fields held back rather than single technologies; the count goes from 562 to {{ $m.n_cases }}, with nothing added or removed. A stray line removed from the entry on nuclear-powered amphibious tanks.</li>
 <li>4 December 2026, second update: 562 cases. Eight more umbrella entries are split into their separate technical paths: nuclear warhead delivery (STT-0110), space-based missile defence (STT-0111), geoengineering (STT-0140), single-stage-to-orbit spacecraft (STT-0176), high-speed rail (STT-0212), civilian V/STOL (STT-0230), non-lethal incapacitating weapons (STT-0279) and strategic weather control (STT-0304); each split’s first line keeps the old ID. Two entries (self-driving cars, vehicle-mounted laser weapons) are taken off the list for now, to be reviewed as possible counter-cases. STT-0007 is renamed ‘Orbital “Sun Guns” focusing sunrays with mirrors’ (was ‘Nazi Sonnengewehr’).</li>
 <li>4 December 2026: a PDF of all cases (in the margin and above the list), and a button that saves the cases the filters show as a PDF from your browser; a warning at the bottom of the page that this is a preliminary draft with errors.</li>
@@ -180,7 +181,7 @@ Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with .Params.subtitle }}: {{
 <li>24 November 2026, second update: three cases added (STT-0496 small US Army nuclear reactors, STT-0497 tilting high-speed train, STT-0498 ‘Terminator’ sterile seeds); STT-0045 (military moon bases) corrected; nine entries marked ‘(arguably)’; a source restored on STT-0063. 498 cases.</li>
 <li>24 November 2026: a search box beside the figure, which also reshapes the figure; the figure marks active pursuit (yellow posts); the key says ‘natural limit’ (was ‘hard limit’) and ‘active pursuit’ (was ‘decision to pursue’); the notes on scope, sources and definitions sit under the introduction; each attempt in the Dead ends figure is marked as pursued; this changelog folds out. No cases added, removed or changed.</li>
 <li>22 November 2026: corrections to three entries (STT-0100, STT-0336, STT-0337); British spelling throughout, except in quotations and names.</li>
-<li>v{{ $m.version }} ({{ dateFormat "2 January 2006" $m.date }}): first public draft, 495 cases. My own entries, plus the entries and candidates finished in the review so far. Case IDs (STT-0001 and so on) are permanent: they will not change when an entry is edited, moved or renamed.</li>
+<li>v0.1 (20 November 2026): first public draft, 495 cases. My own entries, plus the entries and candidates finished in the review so far. Case IDs (STT-0001 and so on) are permanent: they will not change when an entry is edited, moved or renamed.</li>
 </ul>
 </details>
 </section>

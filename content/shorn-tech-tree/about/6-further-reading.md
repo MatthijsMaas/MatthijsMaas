@@ -1,6 +1,15 @@
 ---
-title: "Quotes on ‘failed’ technologies"
+title: "Further reading"
 ---
+#### Related writing
+
+- [Technically Lost](/essays/technically-lost/)
+- [Is the Illusion of Technology Loss an Illusion?](/essays/is-the-illusion-of-technology-loss/)
+- [Past Tech Tree Divergence was not (just) Environmental or Extraneous](/essays/past-tech-tree-divergence-was-not/)
+- [Premodern Tech Tree Divergence: A List](/essays/premodern-tech-tree-divergence-a/)
+
+#### Quotes on ‘failed’ technologies
+
 As [Howard Jones](https://muse.jhu.edu/article/895234/pdf) has argued,
 
 > If success be translated into historical opportunism, is failure conditioned merely by arriving at the right spot but at the wrong time? ... The history of technology is also a way of understanding man, but I suggest that the "failures" may be more illuminating than the "successes." ... Above all, the historian of technology must avoid the vulgar error of believing that nothing succeeds like success.

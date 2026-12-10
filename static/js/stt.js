@@ -10,6 +10,65 @@
     });
   });
 
+  // ---- 10 Dec 2026: per entry, 'Copy citation' and 'Report an error'; margin notes beside an open entry ----
+  (function () {
+    var art = document.querySelector('article.stt'), mail = document.querySelector('.stt-info a.stt-mail');
+    if (!art) return;
+    var url = art.dataset.url || (location.origin + location.pathname);
+    function caseOf(el) { return el.closest('.stt-case'); }
+    function titleOf(c) { var t = c.querySelector('.stt-title'); return t ? t.textContent.trim() : c.id.toUpperCase(); }
+    function today() { try { return new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return ''; } }
+    function citation(c) {
+      return 'Maas, M. (2026). \u2018' + titleOf(c) + '\u2019 (' + c.id.toUpperCase() + '). In: ' + art.dataset.book +
+        ', public draft v' + art.dataset.ver + '. ' + url + '#' + c.id + (today() ? ' (accessed ' + today() + ')' : '') + '.';
+    }
+    function copyText(t) {
+      if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
+      return new Promise(function (ok, fail) {
+        var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy') ? ok() : fail(); } catch (e) { fail(e); }
+        document.body.removeChild(ta);
+      });
+    }
+    each('.stt-acts', function (s) {
+      if (!mail) { var r = s.querySelector('.stt-report'); if (r) r.parentNode.removeChild(r); }
+      s.hidden = false;
+    });
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.stt-act');
+      if (!b) return;
+      var c = caseOf(b);
+      if (!c) return;
+      if (b.classList.contains('stt-cite')) {
+        var label = b.textContent;
+        copyText(citation(c)).then(function () { b.textContent = 'Copied'; b.classList.add('done'); },
+                                   function () { window.prompt('Copy this citation:', citation(c)); })
+          .then(function () { window.setTimeout(function () { b.textContent = label; b.classList.remove('done'); }, 1800); });
+      } else if (b.classList.contains('stt-report') && mail) {
+        var subj = 'Shorn Tech Tree: ' + c.id.toUpperCase() + ' (' + titleOf(c) + ')';
+        var body = 'About this case: ' + url + '#' + c.id + '\n\nWhat is wrong or missing:\n\n';
+        window.location.href = 'mailto:' + mail.dataset.u + '@' + mail.dataset.d + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+      }
+    });
+    // Margin notes: measure the margin column against the list's column; on where there is room for it
+    var info = document.querySelector('.stt-info');
+    function layoutNotes() {
+      if (!info) return;
+      var ref = null, all = document.querySelectorAll('.stt-part-main .stt-case');
+      for (var i = 0; i < all.length && !ref; i++) if (all[i].getBoundingClientRect().width > 0) ref = all[i];
+      if (!ref) return;
+      var ir = info.getBoundingClientRect(), cr = ref.getBoundingClientRect(), gap = ir.left - cr.right;
+      var on = gap > 12 && ir.width > 160 && ir.top < cr.top;
+      art.classList.toggle('stt-notes', on);
+      if (on) { art.style.setProperty('--stt-note-g', Math.round(gap) + 'px'); art.style.setProperty('--stt-note-w', Math.round(ir.width) + 'px'); }
+    }
+    layoutNotes();
+    var tm = null;
+    window.addEventListener('resize', function () { window.clearTimeout(tm); tm = window.setTimeout(layoutNotes, 120); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutNotes);
+  })();
+
   var cases = Array.prototype.slice.call(document.querySelectorAll('.stt-case'));
   if (!cases.length) return;
   var state = { cat: '', group: '', by: '', q: '', cause: '', fresh: false };
@@ -36,6 +95,8 @@
     return false;
   }
 
+  function plainQuotes(t) { return t.replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"'); }
+
   // Search covers title, label and description, not the sources and authorship line.
   cases.forEach(function (c) {
     var s = c.querySelector('summary'), body = c.querySelector('.stt-body'), text = s ? s.textContent : '';
@@ -44,7 +105,7 @@
       if (meta) meta.parentNode.removeChild(meta);
       text += ' ' + copy.textContent;
     }
-    c._text = text.toLowerCase();
+    c._text = plainQuotes(text.toLowerCase());
   });
 
   // 'Who wrote it' list, with the review filter in the same list (27 Nov)
@@ -234,7 +295,7 @@
   qs.forEach(function (box) {
     box.addEventListener('input', function () {
       qs.forEach(function (other) { if (other !== box) other.value = box.value; });
-      state.q = box.value.trim().toLowerCase();
+      state.q = plainQuotes(box.value.trim().toLowerCase());
       apply();
     });
   });
@@ -346,7 +407,7 @@
     var toggle = dock.querySelector('.stt-dock-cur'), curName = dock.querySelector('.stt-dock-curname');
     var prev = dock.querySelector('.stt-dock-prev'), next = dock.querySelector('.stt-dock-next');
     var top = dock.querySelector('.stt-dock-top'), title = document.getElementById('stt-top');
-    var intro = document.querySelector('.stt-intro');
+    var intro = document.querySelector('figure.stt-fig') || document.querySelector('.stt-intro');   // 10 Dec: the figure, not the intro
     var sections = Array.prototype.slice.call(document.querySelectorAll('section.stt-cat'));
     var links = {};
     each('#stt-dock-panel a[data-cat]', function (a) { links[a.dataset.cat] = a; });
