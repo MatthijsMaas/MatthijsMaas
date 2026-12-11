@@ -119,7 +119,10 @@ p.stt-catnone { grid-column: 1; grid-row: 2; width: auto; margin: 0.5rem 0 0; fo
 .stt-body p, .stt-body ul { font-size: 1.2rem; line-height: 1.65; margin: 0.2rem 0; width: auto; }
 .stt-body ul { padding-left: 1.2rem; }
 .stt-body li { margin: 0.2rem 0; }
-.stt-body p.stt-meta { font-size: 0.98rem; line-height: 1.45; opacity: 0.8; margin: 0.45rem 0 0.1rem; }
+.stt-body p.stt-meta { font-size: 0.98rem; line-height: 1.45; opacity: 0.8; margin: 0.15rem 0 0.1rem; }
+/* 11 Dec 2026: the sources stand under the entry's text, in the main column; authorship, review and ID go to the margin */
+.stt-body p.stt-sources { font-size: 0.98rem; line-height: 1.45; opacity: 0.8; margin: 0.45rem 0 0; }
+.stt-body p.stt-sources a { color: inherit; }
 .stt-body p.stt-meta a { color: inherit; }
 p.stt-note { font-size: 1.05rem; color: var(--stt-faint); }
 .stt-note-tag { font-variant: small-caps; letter-spacing: 0.04em; margin-right: 0.3rem; }
@@ -387,7 +390,7 @@ a.button.stt-pdf-all { text-decoration: none; background: none; text-shadow: non
   .stt-newdot { display: none !important; }
   .stt-body { padding-left: 3mm; border-left: 0.6px solid #ccc; }
   .stt-body p, .stt-body li { width: auto; font-size: 1.05rem; line-height: 1.4; }
-  .stt-body p.stt-meta { font-size: 0.92rem; color: #666; }
+  .stt-body p.stt-meta, .stt-body p.stt-sources { font-size: 0.92rem; color: #666; }
   .stt-cat-empty { display: none !important; }
 }
 
@@ -422,7 +425,6 @@ a.button.stt-pdf-all { text-decoration: none; background: none; text-shadow: non
   .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta a { color: inherit; }
   .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta > br,
   .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-sep { display: none; }
-  .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-src { display: block; margin-bottom: 0.45rem; }
   .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-by,
   .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-reviewed,
   .stt-notes .stt-body:not(.stt-body-bare) > p.stt-meta .stt-id { display: block; width: fit-content; }

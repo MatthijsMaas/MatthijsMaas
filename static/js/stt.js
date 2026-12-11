@@ -101,8 +101,8 @@
   cases.forEach(function (c) {
     var s = c.querySelector('summary'), body = c.querySelector('.stt-body'), text = s ? s.textContent : '';
     if (body) {
-      var copy = body.cloneNode(true), meta = copy.querySelector('.stt-meta');
-      if (meta) meta.parentNode.removeChild(meta);
+      var copy = body.cloneNode(true);
+      Array.prototype.forEach.call(copy.querySelectorAll('.stt-meta, .stt-sources'), function (m) { m.parentNode.removeChild(m); });
       text += ' ' + copy.textContent;
     }
     c._text = plainQuotes(text.toLowerCase());
