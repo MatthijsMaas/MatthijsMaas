@@ -281,6 +281,7 @@ p.stt-dock-zone { font-size: 0.72rem; line-height: 1.2; text-transform: uppercas
 /* Reviewed by me (27 Nov): a quiet tick in the entry's bottom line */
 .stt-reviewed { white-space: nowrap; }
 p.stt-listkey { margin: 0.1rem 0 0.35rem; font-size: 0.92rem; }
+p.stt-readnote { margin: 1.6rem 0 0.4rem; font-size: 1.1rem; line-height: 1.5; }
 .stt-listkey .stt-newdot { margin-left: 0; margin-right: 0.3em; }
 .stt-listkey .stt-tick { margin-right: 0.3em; }
 .stt-tick { vertical-align: -0.05em; margin-right: 0.25em; }
