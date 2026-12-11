@@ -95,6 +95,7 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 <p class="stt-count"><span id="stt-count" aria-live="polite">{{ $m.n_cases }} cases</span>{{ if $m.n_fields }}<span class="stt-count-note"> · not counted: {{ $m.n_fields }} depressed innovation {{ if eq $m.n_fields 1 }}field{{ else }}fields{{ end }}</span>{{ end }}</p>
 {{ if .Params.review_overlay }}<p class="stt-legend" id="stt-legend">Review status (preview only): <span class="k k-unchecked">not checked against a source</span> <span class="k k-flagged">checked: problems flagged</span> <span class="k k-minor">checked: minor issues</span> <span class="k k-ok">checked or reviewed</span></p>{{ end }}
 
+<p class="stt-readnote"><em>Try to read each entry as if you did not know how it ended: as if it had just been pitched to you, by a start-up or a ministry, and you had to decide whether to back it.</em></p>
 {{ range $pt := $d.parts }}
 {{- if $pt.fold }}
 <details class="stt-part" id="part-{{ $pt.key }}">
@@ -156,6 +157,7 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
+<li>11 December 2026, second update: a reading note above Part I, and a longer version in ‘How to read these’.</li>
 <li>11 December 2026: an open entry’s sources stand under its text again; who selected and wrote it, its review date and its ID stay in the margin.</li>
 <li>10 December 2026, fourth update: the description of Performative proposals is wider. Besides proposals made for show, it now covers talk of threats that someone else might build, made for funding or political ends, and forecasts written as warnings.</li>
 <li>10 December 2026, third update: the figure’s columns, and the domains within each category of the list, now keep related technologies side by side: military and civil aircraft, military and civil space, the strategic and other weapons, naval and civil maritime. Military columns are shaded rather than grouped under a heading.</li>
