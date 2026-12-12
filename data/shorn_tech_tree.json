@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.2",
   "date": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "n_cases": 559,
   "n_entries": 562,
   "n_own": 428,
@@ -17,11 +17,15 @@
   "n_milaero": 349,
   "n_reserve": 340,
   "n_list": 899,
-  "n_candidates": 768,
+  "n_candidates": 811,
   "n_reviewed": 176,
   "edition": "2026-12-10T08:38Z"
  },
  "tiers": [
+  {
+   "name": "Land",
+   "span": 1
+  },
   {
    "name": "Aircraft",
    "span": 2
@@ -31,12 +35,16 @@
    "span": 2
   },
   {
+   "name": "Sea",
+   "span": 2
+  },
+  {
    "name": "Strategic and other weapons",
    "span": 4
   },
   {
-   "name": "Sea, land and the civil sectors",
-   "span": 12
+   "name": "Civil sectors",
+   "span": 9
   }
  ],
  "sides": [
@@ -51,11 +59,11 @@
  ],
  "groups": [
   {
-   "key": "milair",
-   "name": "Military aircraft",
-   "full": "Military aircraft",
-   "tier": "Aircraft",
-   "side": "mil",
+   "key": "land",
+   "name": "Land transport",
+   "full": "Transport & land vehicles",
+   "tier": "Land",
+   "side": "civ",
    "first": true
   },
   {
@@ -64,15 +72,15 @@
    "full": "Civil aircraft",
    "tier": "Aircraft",
    "side": "civ",
-   "first": false
+   "first": true
   },
   {
-   "key": "milspace",
-   "name": "Military space",
-   "full": "Military space systems",
-   "tier": "Space",
+   "key": "milair",
+   "name": "Military aircraft",
+   "full": "Military aircraft",
+   "tier": "Aircraft",
    "side": "mil",
-   "first": true
+   "first": false
   },
   {
    "key": "civspace",
@@ -80,6 +88,30 @@
    "full": "Civil space systems & exploration",
    "tier": "Space",
    "side": "civ",
+   "first": true
+  },
+  {
+   "key": "milspace",
+   "name": "Military space",
+   "full": "Military space systems",
+   "tier": "Space",
+   "side": "mil",
+   "first": false
+  },
+  {
+   "key": "maritime",
+   "name": "Civil maritime",
+   "full": "Civil maritime",
+   "tier": "Sea",
+   "side": "civ",
+   "first": true
+  },
+  {
+   "key": "naval",
+   "name": "Naval",
+   "full": "Naval (military)",
+   "tier": "Sea",
+   "side": "mil",
    "first": false
   },
   {
@@ -115,42 +147,18 @@
    "first": false
   },
   {
-   "key": "naval",
-   "name": "Naval",
-   "full": "Naval (military)",
-   "tier": "Sea, land and the civil sectors",
-   "side": "mil",
-   "first": true
-  },
-  {
-   "key": "maritime",
-   "name": "Civil maritime",
-   "full": "Civil maritime",
-   "tier": "Sea, land and the civil sectors",
-   "side": "civ",
-   "first": false
-  },
-  {
-   "key": "land",
-   "name": "Land transport",
-   "full": "Transport & land vehicles",
-   "tier": "Sea, land and the civil sectors",
-   "side": "civ",
-   "first": false
-  },
-  {
    "key": "energy",
    "name": "Energy",
    "full": "Energy",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
-   "first": false
+   "first": true
   },
   {
    "key": "computing",
    "name": "Computing & comms",
    "full": "Computing, digital & communications",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   },
@@ -158,7 +166,7 @@
    "key": "build",
    "name": "Building & infra",
    "full": "Construction, architecture & infrastructure",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   },
@@ -166,7 +174,7 @@
    "key": "industry",
    "name": "Industry",
    "full": "Industrial, manufacturing & materials",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   },
@@ -174,7 +182,7 @@
    "key": "agri",
    "name": "Agriculture",
    "full": "Agriculture",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   },
@@ -182,7 +190,7 @@
    "key": "health",
    "name": "Health & biotech",
    "full": "Health, medicine & biotechnology",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   },
@@ -190,7 +198,7 @@
    "key": "enviro",
    "name": "Environment",
    "full": "Environment & fundamental science",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   },
@@ -198,7 +206,7 @@
    "key": "social",
    "name": "Social",
    "full": "Organizational & social technologies",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   },
@@ -206,7 +214,7 @@
    "key": "consumer",
    "name": "Consumer",
    "full": "Consumer products & novelties",
-   "tier": "Sea, land and the civil sectors",
+   "tier": "Civil sectors",
    "side": "civ",
    "first": false
   }
@@ -218,36 +226,60 @@
    "total": 80,
    "cells": [
     {
-     "g": "milair",
-     "n": 13,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 3,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 13
+     "d": 9
     },
     {
      "g": "civair",
      "n": 4,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
     },
     {
-     "g": "milspace",
-     "n": 10,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 13,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 12
+     "first": false,
+     "d": 13
     },
     {
      "g": "civspace",
      "n": 9,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 12
+    },
+    {
+     "g": "milspace",
+     "n": 10,
+     "full": "Military space systems",
+     "side": "mil",
      "first": false,
      "d": 12
+    },
+    {
+     "g": "maritime",
+     "n": 1,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 7
+    },
+    {
+     "g": "naval",
+     "n": 5,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 10
     },
     {
      "g": "nuclear",
@@ -282,35 +314,11 @@
      "d": 8
     },
     {
-     "g": "naval",
-     "n": 5,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 10
-    },
-    {
-     "g": "maritime",
-     "n": 1,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 7
-    },
-    {
-     "g": "land",
-     "n": 3,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 9
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -391,36 +399,60 @@
    "total": 87,
    "cells": [
     {
-     "g": "milair",
-     "n": 11,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 0,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 12
+     "d": 0
     },
     {
      "g": "civair",
      "n": 4,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
     },
     {
-     "g": "milspace",
-     "n": 5,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 11,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 10
+     "first": false,
+     "d": 12
     },
     {
      "g": "civspace",
      "n": 16,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 14
+    },
+    {
+     "g": "milspace",
+     "n": 5,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 10
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 4,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 9
     },
     {
      "g": "nuclear",
@@ -455,35 +487,11 @@
      "d": 13
     },
     {
-     "g": "naval",
-     "n": 4,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 9
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 1,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 7
     },
     {
@@ -564,36 +572,60 @@
    "total": 53,
    "cells": [
     {
-     "g": "milair",
-     "n": 1,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 2,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 7
+     "d": 8
     },
     {
      "g": "civair",
      "n": 5,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 10
     },
     {
-     "g": "milspace",
-     "n": 2,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 1,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 8
+     "first": false,
+     "d": 7
     },
     {
      "g": "civspace",
      "n": 15,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 14
+    },
+    {
+     "g": "milspace",
+     "n": 2,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 8
+    },
+    {
+     "g": "maritime",
+     "n": 1,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 7
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 0
     },
     {
      "g": "nuclear",
@@ -628,35 +660,11 @@
      "d": 9
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 1,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 7
-    },
-    {
-     "g": "land",
-     "n": 2,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 8
-    },
-    {
      "g": "energy",
      "n": 8,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 11
     },
     {
@@ -737,10 +745,10 @@
    "total": 104,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 13,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 13
     },
@@ -749,22 +757,46 @@
      "n": 15,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 14
     },
     {
-     "g": "milspace",
-     "n": 1,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 13,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 7
+     "first": false,
+     "d": 13
     },
     {
      "g": "civspace",
      "n": 4,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 9
+    },
+    {
+     "g": "milspace",
+     "n": 1,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 7
+    },
+    {
+     "g": "maritime",
+     "n": 6,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 10
+    },
+    {
+     "g": "naval",
+     "n": 4,
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 9
     },
@@ -801,35 +833,11 @@
      "d": 15
     },
     {
-     "g": "naval",
-     "n": 4,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 9
-    },
-    {
-     "g": "maritime",
-     "n": 6,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 10
-    },
-    {
-     "g": "land",
-     "n": 13,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 13
-    },
-    {
      "g": "energy",
      "n": 3,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
     },
     {
@@ -910,36 +918,60 @@
    "total": 91,
    "cells": [
     {
-     "g": "milair",
-     "n": 3,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 7,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 9
+     "d": 11
     },
     {
      "g": "civair",
      "n": 12,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 13
     },
     {
-     "g": "milspace",
-     "n": 0,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 3,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 0
+     "first": false,
+     "d": 9
     },
     {
      "g": "civspace",
      "n": 3,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 4,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 9
+    },
+    {
+     "g": "naval",
+     "n": 5,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 10
     },
     {
      "g": "nuclear",
@@ -974,35 +1006,11 @@
      "d": 12
     },
     {
-     "g": "naval",
-     "n": 5,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 10
-    },
-    {
-     "g": "maritime",
-     "n": 4,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 9
-    },
-    {
-     "g": "land",
-     "n": 7,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 11
-    },
-    {
      "g": "energy",
      "n": 7,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 11
     },
     {
@@ -1083,27 +1091,27 @@
    "total": 2,
    "cells": [
     {
-     "g": "milair",
-     "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 1,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 0
+     "d": 7
     },
     {
      "g": "civair",
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
-     "g": "milspace",
+     "g": "milair",
      "n": 0,
-     "full": "Military space systems",
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
+     "first": false,
      "d": 0
     },
     {
@@ -1111,6 +1119,30 @@
      "n": 0,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 0
     },
@@ -1147,35 +1179,11 @@
      "d": 0
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 1,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 7
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -1256,10 +1264,10 @@
    "total": 0,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 0
     },
@@ -1268,15 +1276,15 @@
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
-     "g": "milspace",
+     "g": "milair",
      "n": 0,
-     "full": "Military space systems",
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
+     "first": false,
      "d": 0
     },
     {
@@ -1284,6 +1292,30 @@
      "n": 0,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 0
     },
@@ -1320,35 +1352,11 @@
      "d": 0
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -1429,10 +1437,10 @@
    "total": 0,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 0
     },
@@ -1441,15 +1449,15 @@
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
-     "g": "milspace",
+     "g": "milair",
      "n": 0,
-     "full": "Military space systems",
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
+     "first": false,
      "d": 0
     },
     {
@@ -1457,6 +1465,30 @@
      "n": 0,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 0
     },
@@ -1493,35 +1525,11 @@
      "d": 0
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -1602,10 +1610,10 @@
    "total": 2,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 0
     },
@@ -1614,15 +1622,15 @@
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
-     "g": "milspace",
+     "g": "milair",
      "n": 0,
-     "full": "Military space systems",
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
+     "first": false,
      "d": 0
     },
     {
@@ -1630,6 +1638,30 @@
      "n": 0,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 0
     },
@@ -1666,35 +1698,11 @@
      "d": 0
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -1775,10 +1783,10 @@
    "total": 32,
    "cells": [
     {
-     "g": "milair",
-     "n": 3,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 4,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 9
     },
@@ -1787,24 +1795,48 @@
      "n": 2,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 8
     },
     {
-     "g": "milspace",
-     "n": 0,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 3,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 0
+     "first": false,
+     "d": 9
     },
     {
      "g": "civspace",
      "n": 3,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 0
     },
     {
      "g": "nuclear",
@@ -1839,35 +1871,11 @@
      "d": 7
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 4,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 9
-    },
-    {
      "g": "energy",
      "n": 4,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
     },
     {
@@ -1948,10 +1956,10 @@
    "total": 21,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 0
     },
@@ -1960,24 +1968,48 @@
      "n": 2,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 8
     },
     {
-     "g": "milspace",
-     "n": 2,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 0,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 8
+     "first": false,
+     "d": 0
     },
     {
      "g": "civspace",
      "n": 4,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
+    },
+    {
+     "g": "milspace",
+     "n": 2,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 8
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 2,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 8
     },
     {
      "g": "nuclear",
@@ -2012,35 +2044,11 @@
      "d": 8
     },
     {
-     "g": "naval",
-     "n": 2,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 8
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -2121,10 +2129,10 @@
    "total": 18,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 0
     },
@@ -2133,15 +2141,15 @@
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
-     "g": "milspace",
+     "g": "milair",
      "n": 0,
-     "full": "Military space systems",
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
+     "first": false,
      "d": 0
     },
     {
@@ -2149,8 +2157,32 @@
      "n": 5,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 10
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 0
     },
     {
      "g": "nuclear",
@@ -2185,35 +2217,11 @@
      "d": 8
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 5,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 10
     },
     {
@@ -2294,36 +2302,60 @@
    "total": 43,
    "cells": [
     {
-     "g": "milair",
-     "n": 2,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 6,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 8
+     "d": 10
     },
     {
      "g": "civair",
      "n": 1,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 7
     },
     {
-     "g": "milspace",
-     "n": 0,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 2,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 0
+     "first": false,
+     "d": 8
     },
     {
      "g": "civspace",
      "n": 3,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 1,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 7
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 0
     },
     {
      "g": "nuclear",
@@ -2358,35 +2390,11 @@
      "d": 8
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 1,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 7
-    },
-    {
-     "g": "land",
-     "n": 6,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 10
-    },
-    {
      "g": "energy",
      "n": 5,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 10
     },
     {
@@ -2467,10 +2475,10 @@
    "total": 3,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 0
     },
@@ -2479,15 +2487,15 @@
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
-     "g": "milspace",
+     "g": "milair",
      "n": 0,
-     "full": "Military space systems",
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
+     "first": false,
      "d": 0
     },
     {
@@ -2495,6 +2503,30 @@
      "n": 0,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 0
     },
@@ -2531,35 +2563,11 @@
      "d": 0
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -2640,36 +2648,60 @@
    "total": 18,
    "cells": [
     {
-     "g": "milair",
-     "n": 3,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 1,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 9
+     "d": 7
     },
     {
      "g": "civair",
      "n": 3,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 9
     },
     {
-     "g": "milspace",
-     "n": 0,
-     "full": "Military space systems",
+     "g": "milair",
+     "n": 3,
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
-     "d": 0
+     "first": false,
+     "d": 9
     },
     {
      "g": "civspace",
      "n": 1,
      "full": "Civil space systems & exploration",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 7
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 2,
+     "full": "Naval (military)",
+     "side": "mil",
+     "first": false,
+     "d": 8
     },
     {
      "g": "nuclear",
@@ -2704,35 +2736,11 @@
      "d": 9
     },
     {
-     "g": "naval",
-     "n": 2,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 8
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 1,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 7
-    },
-    {
      "g": "energy",
      "n": 1,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 7
     },
     {
@@ -2813,19 +2821,35 @@
    "total": 1,
    "cells": [
     {
-     "g": "milair",
-     "n": 1,
-     "full": "Military aircraft",
-     "side": "mil",
+     "g": "land",
+     "n": 0,
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
-     "d": 7
+     "d": 0
     },
     {
      "g": "civair",
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "milair",
+     "n": 1,
+     "full": "Military aircraft",
+     "side": "mil",
      "first": false,
+     "d": 7
+    },
+    {
+     "g": "civspace",
+     "n": 0,
+     "full": "Civil space systems & exploration",
+     "side": "civ",
+     "first": true,
      "d": 0
     },
     {
@@ -2833,14 +2857,22 @@
      "n": 0,
      "full": "Military space systems",
      "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
      "first": true,
      "d": 0
     },
     {
-     "g": "civspace",
+     "g": "naval",
      "n": 0,
-     "full": "Civil space systems & exploration",
-     "side": "civ",
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 0
     },
@@ -2877,35 +2909,11 @@
      "d": 0
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 0,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
@@ -2986,10 +2994,10 @@
    "total": 7,
    "cells": [
     {
-     "g": "milair",
+     "g": "land",
      "n": 0,
-     "full": "Military aircraft",
-     "side": "mil",
+     "full": "Transport & land vehicles",
+     "side": "civ",
      "first": true,
      "d": 0
     },
@@ -2998,15 +3006,15 @@
      "n": 0,
      "full": "Civil aircraft",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 0
     },
     {
-     "g": "milspace",
+     "g": "milair",
      "n": 0,
-     "full": "Military space systems",
+     "full": "Military aircraft",
      "side": "mil",
-     "first": true,
+     "first": false,
      "d": 0
     },
     {
@@ -3014,6 +3022,30 @@
      "n": 0,
      "full": "Civil space systems & exploration",
      "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "milspace",
+     "n": 0,
+     "full": "Military space systems",
+     "side": "mil",
+     "first": false,
+     "d": 0
+    },
+    {
+     "g": "maritime",
+     "n": 0,
+     "full": "Civil maritime",
+     "side": "civ",
+     "first": true,
+     "d": 0
+    },
+    {
+     "g": "naval",
+     "n": 0,
+     "full": "Naval (military)",
+     "side": "mil",
      "first": false,
      "d": 0
     },
@@ -3050,35 +3082,11 @@
      "d": 8
     },
     {
-     "g": "naval",
-     "n": 0,
-     "full": "Naval (military)",
-     "side": "mil",
-     "first": true,
-     "d": 0
-    },
-    {
-     "g": "maritime",
-     "n": 0,
-     "full": "Civil maritime",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
-     "g": "land",
-     "n": 0,
-     "full": "Transport & land vehicles",
-     "side": "civ",
-     "first": false,
-     "d": 0
-    },
-    {
      "g": "energy",
      "n": 1,
      "full": "Energy",
      "side": "civ",
-     "first": false,
+     "first": true,
      "d": 7
     },
     {
@@ -3355,21 +3363,11 @@
    "counted": true,
    "domains": [
     {
-     "name": "Military aircraft",
+     "name": "Transport & land vehicles",
      "ids": [
-      "STT-0026",
-      "STT-0027",
-      "STT-0028",
-      "STT-0029",
-      "STT-0030",
-      "STT-0031",
-      "STT-0032",
-      "STT-0033",
-      "STT-0034",
-      "STT-0035",
-      "STT-0037",
-      "STT-0036",
-      "STT-0038"
+      "STT-0023",
+      "STT-0021",
+      "STT-0022"
      ]
     },
     {
@@ -3382,55 +3380,84 @@
      ]
     },
     {
-     "name": "Military space systems",
+     "name": "Military aircraft",
      "ids": [
-      "STT-0045",
-      "STT-0046",
-      "STT-0047",
-      "STT-0048",
-      "STT-0049",
-      "STT-0050",
-      "STT-0051",
-      "STT-0052",
-      "STT-0053",
-      "STT-0054"
+      "STT-0026",
+      "STT-0027",
+      "STT-0029",
+      "STT-0031",
+      "STT-0034",
+      "STT-0035",
+      "STT-0037",
+      "STT-0036",
+      "STT-0038",
+      "STT-0028",
+      "STT-0030",
+      "STT-0032",
+      "STT-0033"
      ]
     },
     {
      "name": "Civil space systems & space exploration",
      "ids": [
-      "STT-0039",
-      "STT-0040",
       "STT-0041",
       "STT-0042",
       "STT-0043",
-      "STT-0044",
       "STT-0494",
       "STT-0508",
-      "STT-0176"
+      "STT-0176",
+      "STT-0039",
+      "STT-0040",
+      "STT-0044"
+     ]
+    },
+    {
+     "name": "Military space systems",
+     "ids": [
+      "STT-0045",
+      "STT-0046",
+      "STT-0050",
+      "STT-0052",
+      "STT-0054",
+      "STT-0047",
+      "STT-0048",
+      "STT-0049",
+      "STT-0051",
+      "STT-0053"
+     ]
+    },
+    {
+     "name": "Civil maritime",
+     "ids": [
+      "STT-0064"
+     ]
+    },
+    {
+     "name": "Naval (military)",
+     "ids": [
+      "STT-0060",
+      "STT-0061",
+      "STT-0062",
+      "STT-0063",
+      "STT-0059"
      ]
     },
     {
      "name": "Nuclear & strategic weapons, delivery systems & countermeasures",
      "ids": [
-      "STT-0055",
-      "STT-0056",
       "STT-0057",
       "STT-0513",
       "STT-0514",
       "STT-0515",
-      "STT-0516",
       "STT-0517",
       "STT-0518",
       "STT-0519",
       "STT-0520",
       "STT-0521",
       "STT-0522",
-      "STT-0523",
       "STT-0524",
       "STT-0525",
       "STT-0526",
-      "STT-0527",
       "STT-0528",
       "STT-0529",
       "STT-0530",
@@ -3441,7 +3468,12 @@
       "STT-0535",
       "STT-0536",
       "STT-0537",
-      "STT-0058"
+      "STT-0058",
+      "STT-0055",
+      "STT-0056",
+      "STT-0516",
+      "STT-0523",
+      "STT-0527"
      ]
     },
     {
@@ -3449,30 +3481,6 @@
      "ids": [
       "STT-0065",
       "STT-0066"
-     ]
-    },
-    {
-     "name": "Naval (military)",
-     "ids": [
-      "STT-0059",
-      "STT-0060",
-      "STT-0061",
-      "STT-0062",
-      "STT-0063"
-     ]
-    },
-    {
-     "name": "Civil maritime",
-     "ids": [
-      "STT-0064"
-     ]
-    },
-    {
-     "name": "Transport & land vehicles",
-     "ids": [
-      "STT-0021",
-      "STT-0022",
-      "STT-0023"
      ]
     },
     {
@@ -3490,8 +3498,8 @@
     {
      "name": "Environmental",
      "ids": [
-      "STT-0069",
-      "STT-0540"
+      "STT-0540",
+      "STT-0069"
      ]
     }
    ],
@@ -3510,22 +3518,6 @@
    "counted": true,
    "domains": [
     {
-     "name": "Military aircraft",
-     "ids": [
-      "STT-0074",
-      "STT-0075",
-      "STT-0076",
-      "STT-0077",
-      "STT-0078",
-      "STT-0079",
-      "STT-0080",
-      "STT-0081",
-      "STT-0082",
-      "STT-0083",
-      "STT-0084"
-     ]
-    },
-    {
      "name": "Civil aircraft",
      "ids": [
       "STT-0070",
@@ -3535,13 +3527,19 @@
      ]
     },
     {
-     "name": "Military space systems",
+     "name": "Military aircraft",
      "ids": [
-      "STT-0100",
-      "STT-0101",
-      "STT-0102",
-      "STT-0103",
-      "STT-0104"
+      "STT-0074",
+      "STT-0075",
+      "STT-0077",
+      "STT-0082",
+      "STT-0083",
+      "STT-0084",
+      "STT-0076",
+      "STT-0078",
+      "STT-0079",
+      "STT-0080",
+      "STT-0081"
      ]
     },
     {
@@ -3549,52 +3547,71 @@
      "ids": [
       "STT-0085",
       "STT-0086",
-      "STT-0087",
       "STT-0088",
       "STT-0089",
       "STT-0090",
-      "STT-0091",
       "STT-0092",
-      "STT-0093",
-      "STT-0094",
       "STT-0095",
       "STT-0096",
       "STT-0097",
       "STT-0098",
       "STT-0099",
-      "STT-0503"
+      "STT-0503",
+      "STT-0087",
+      "STT-0091",
+      "STT-0093",
+      "STT-0094"
+     ]
+    },
+    {
+     "name": "Military space systems",
+     "ids": [
+      "STT-0100",
+      "STT-0102",
+      "STT-0104",
+      "STT-0101",
+      "STT-0103"
+     ]
+    },
+    {
+     "name": "Naval (military)",
+     "ids": [
+      "STT-0118",
+      "STT-0120",
+      "STT-0121",
+      "STT-0119"
      ]
     },
     {
      "name": "Nuclear & strategic weapons, delivery systems & countermeasures",
      "ids": [
-      "STT-0105",
-      "STT-0106",
-      "STT-0107",
       "STT-0108",
       "STT-0109",
       "STT-0110",
       "STT-0541",
-      "STT-0542",
-      "STT-0111",
       "STT-0543",
-      "STT-0544",
       "STT-0545",
-      "STT-0546",
       "STT-0547",
       "STT-0112",
       "STT-0113",
-      "STT-0538"
+      "STT-0538",
+      "STT-0105",
+      "STT-0106",
+      "STT-0107",
+      "STT-0542",
+      "STT-0111",
+      "STT-0544",
+      "STT-0546"
      ]
     },
     {
      "name": "Biological & chemical weapons",
      "ids": [
       "STT-0114",
+      "STT-0548",
       "STT-0115",
       "STT-0116",
-      "STT-0117",
-      "STT-0548"
+      "STT-0117"
      ]
     },
     {
@@ -3607,27 +3624,18 @@
     {
      "name": "Other weapons & military systems",
      "ids": [
+      "STT-0124",
+      "STT-0131",
+      "STT-0133",
       "STT-0122",
       "STT-0123",
-      "STT-0124",
       "STT-0125",
       "STT-0126",
       "STT-0127",
       "STT-0128",
       "STT-0129",
       "STT-0130",
-      "STT-0131",
-      "STT-0132",
-      "STT-0133"
-     ]
-    },
-    {
-     "name": "Naval (military)",
-     "ids": [
-      "STT-0118",
-      "STT-0119",
-      "STT-0120",
-      "STT-0121"
+      "STT-0132"
      ]
     },
     {
@@ -3671,8 +3679,8 @@
     {
      "name": "Fundamental science",
      "ids": [
-      "STT-0141",
-      "STT-0504"
+      "STT-0504",
+      "STT-0141"
      ]
     },
     {
@@ -3697,19 +3705,46 @@
    "counted": true,
    "domains": [
     {
-     "name": "Military aircraft",
+     "name": "Transport & land vehicles",
      "ids": [
-      "STT-0169"
+      "STT-0161",
+      "STT-0162"
      ]
     },
     {
      "name": "Civil aircraft",
      "ids": [
       "STT-0164",
-      "STT-0165",
       "STT-0166",
-      "STT-0167",
-      "STT-0168"
+      "STT-0168",
+      "STT-0165",
+      "STT-0167"
+     ]
+    },
+    {
+     "name": "Military aircraft",
+     "ids": [
+      "STT-0169"
+     ]
+    },
+    {
+     "name": "Civil space systems & space exploration",
+     "ids": [
+      "STT-0171",
+      "STT-0172",
+      "STT-0174",
+      "STT-0175",
+      "STT-0551",
+      "STT-0552",
+      "STT-0177",
+      "STT-0179",
+      "STT-0180",
+      "STT-0499",
+      "STT-0500",
+      "STT-0170",
+      "STT-0173",
+      "STT-0553",
+      "STT-0178"
      ]
     },
     {
@@ -3720,67 +3755,40 @@
      ]
     },
     {
-     "name": "Civil space systems & space exploration",
-     "ids": [
-      "STT-0170",
-      "STT-0171",
-      "STT-0172",
-      "STT-0173",
-      "STT-0174",
-      "STT-0175",
-      "STT-0551",
-      "STT-0552",
-      "STT-0553",
-      "STT-0177",
-      "STT-0178",
-      "STT-0179",
-      "STT-0180",
-      "STT-0499",
-      "STT-0500"
-     ]
-    },
-    {
-     "name": "Other weapons & military systems",
-     "ids": [
-      "STT-0183",
-      "STT-0184",
-      "STT-0185"
-     ]
-    },
-    {
      "name": "Civil maritime",
      "ids": [
       "STT-0182"
      ]
     },
     {
-     "name": "Transport & land vehicles",
+     "name": "Other weapons & military systems",
      "ids": [
-      "STT-0161",
-      "STT-0162"
+      "STT-0183",
+      "STT-0185",
+      "STT-0184"
      ]
     },
     {
      "name": "Energy",
      "ids": [
-      "STT-0187",
       "STT-0188",
-      "STT-0189",
       "STT-0190",
-      "STT-0191",
-      "STT-0192",
       "STT-0193",
-      "STT-0194"
+      "STT-0194",
+      "STT-0187",
+      "STT-0189",
+      "STT-0191",
+      "STT-0192"
      ]
     },
     {
      "name": "Computing, digital & communications",
      "ids": [
-      "STT-0195",
       "STT-0196",
       "STT-0197",
       "STT-0198",
-      "STT-0199"
+      "STT-0199",
+      "STT-0195"
      ]
     },
     {
@@ -3804,10 +3812,10 @@
     {
      "name": "Health & medicine",
      "ids": [
-      "STT-0203",
       "STT-0204",
-      "STT-0205",
       "STT-0206",
+      "STT-0203",
+      "STT-0205",
       "STT-0207"
      ]
     },
@@ -3840,26 +3848,29 @@
    "counted": true,
    "domains": [
     {
-     "name": "Military aircraft",
+     "name": "Transport & land vehicles",
      "ids": [
-      "STT-0235",
-      "STT-0238",
-      "STT-0239",
-      "STT-0240",
-      "STT-0241",
-      "STT-0242",
-      "STT-0243",
-      "STT-0244",
-      "STT-0245",
-      "STT-0246",
-      "STT-0247",
-      "STT-0237",
-      "STT-0236"
+      "STT-0212",
+      "STT-0556",
+      "STT-0557",
+      "STT-0213",
+      "STT-0217",
+      "STT-0218",
+      "STT-0219",
+      "STT-0509",
+      "STT-0211",
+      "STT-0555",
+      "STT-0214",
+      "STT-0215",
+      "STT-0216"
      ]
     },
     {
      "name": "Civil aircraft",
      "ids": [
+      "STT-0227",
+      "STT-0229",
+      "STT-0234",
       "STT-0220",
       "STT-0221",
       "STT-0222",
@@ -3867,14 +3878,38 @@
       "STT-0224",
       "STT-0225",
       "STT-0226",
-      "STT-0227",
       "STT-0228",
-      "STT-0229",
       "STT-0558",
       "STT-0231",
       "STT-0232",
-      "STT-0233",
-      "STT-0234"
+      "STT-0233"
+     ]
+    },
+    {
+     "name": "Military aircraft",
+     "ids": [
+      "STT-0235",
+      "STT-0238",
+      "STT-0243",
+      "STT-0245",
+      "STT-0246",
+      "STT-0237",
+      "STT-0236",
+      "STT-0239",
+      "STT-0240",
+      "STT-0241",
+      "STT-0242",
+      "STT-0244",
+      "STT-0247"
+     ]
+    },
+    {
+     "name": "Civil space systems & space exploration",
+     "ids": [
+      "STT-0250",
+      "STT-0560",
+      "STT-0249",
+      "STT-0559"
      ]
     },
     {
@@ -3884,12 +3919,23 @@
      ]
     },
     {
-     "name": "Civil space systems & space exploration",
+     "name": "Civil maritime",
      "ids": [
-      "STT-0249",
-      "STT-0250",
-      "STT-0559",
-      "STT-0560"
+      "STT-0264",
+      "STT-0265",
+      "STT-0266",
+      "STT-0268",
+      "STT-0269",
+      "STT-0267"
+     ]
+    },
+    {
+     "name": "Naval (military)",
+     "ids": [
+      "STT-0261",
+      "STT-0263",
+      "STT-0260",
+      "STT-0262"
      ]
     },
     {
@@ -3897,85 +3943,47 @@
      "ids": [
       "STT-0539",
       "STT-0252",
-      "STT-0254",
       "STT-0255",
       "STT-0256",
       "STT-0257",
+      "STT-0253",
+      "STT-0254",
       "STT-0258",
-      "STT-0259",
-      "STT-0253"
+      "STT-0259"
      ]
     },
     {
      "name": "Surveillance, intelligence & espionage",
      "ids": [
       "STT-0290",
+      "STT-0293",
       "STT-0291",
-      "STT-0292",
-      "STT-0293"
+      "STT-0292"
      ]
     },
     {
      "name": "Other weapons & military systems",
      "ids": [
-      "STT-0270",
       "STT-0271",
-      "STT-0272",
       "STT-0273",
       "STT-0274",
-      "STT-0275",
-      "STT-0276",
       "STT-0277",
-      "STT-0278",
       "STT-0561",
       "STT-0280",
-      "STT-0281",
-      "STT-0282",
       "STT-0283",
       "STT-0284",
       "STT-0285",
-      "STT-0286",
-      "STT-0287",
       "STT-0288",
-      "STT-0289"
-     ]
-    },
-    {
-     "name": "Naval (military)",
-     "ids": [
-      "STT-0260",
-      "STT-0261",
-      "STT-0262",
-      "STT-0263"
-     ]
-    },
-    {
-     "name": "Civil maritime",
-     "ids": [
-      "STT-0264",
-      "STT-0265",
-      "STT-0266",
-      "STT-0267",
-      "STT-0268",
-      "STT-0269"
-     ]
-    },
-    {
-     "name": "Transport & land vehicles",
-     "ids": [
-      "STT-0211",
-      "STT-0212",
-      "STT-0555",
-      "STT-0556",
-      "STT-0557",
-      "STT-0213",
-      "STT-0214",
-      "STT-0215",
-      "STT-0216",
-      "STT-0217",
-      "STT-0218",
-      "STT-0219",
-      "STT-0509"
+      "STT-0289",
+      "STT-0270",
+      "STT-0272",
+      "STT-0275",
+      "STT-0276",
+      "STT-0278",
+      "STT-0281",
+      "STT-0282",
+      "STT-0286",
+      "STT-0287"
      ]
     },
     {
@@ -3990,8 +3998,8 @@
      "name": "Computing, digital & communications",
      "ids": [
       "STT-0297",
-      "STT-0298",
-      "STT-0299"
+      "STT-0299",
+      "STT-0298"
      ]
     },
     {
@@ -4003,8 +4011,8 @@
     {
      "name": "Industrial, manufacturing & materials",
      "ids": [
-      "STT-0301",
-      "STT-0302"
+      "STT-0302",
+      "STT-0301"
      ]
     },
     {
@@ -4017,8 +4025,8 @@
      "name": "Environmental",
      "ids": [
       "STT-0304",
-      "STT-0305",
       "STT-0306",
+      "STT-0305",
       "STT-0307"
      ]
     },
@@ -4044,28 +4052,40 @@
    "counted": true,
    "domains": [
     {
-     "name": "Military aircraft",
+     "name": "Transport & land vehicles",
      "ids": [
-      "STT-0400",
-      "STT-0401",
-      "STT-0402"
+      "STT-0383",
+      "STT-0385",
+      "STT-0386",
+      "STT-0388",
+      "STT-0389",
+      "STT-0384",
+      "STT-0387"
      ]
     },
     {
      "name": "Civil aircraft",
      "ids": [
       "STT-0562",
-      "STT-0390",
       "STT-0391",
-      "STT-0392",
-      "STT-0393",
       "STT-0394",
       "STT-0395",
-      "STT-0396",
       "STT-0397",
       "STT-0398",
-      "STT-0399",
-      "STT-0230"
+      "STT-0230",
+      "STT-0390",
+      "STT-0392",
+      "STT-0393",
+      "STT-0396",
+      "STT-0399"
+     ]
+    },
+    {
+     "name": "Military aircraft",
+     "ids": [
+      "STT-0400",
+      "STT-0401",
+      "STT-0402"
      ]
     },
     {
@@ -4077,43 +4097,12 @@
      ]
     },
     {
-     "name": "Nuclear & strategic weapons, delivery systems & countermeasures",
+     "name": "Civil maritime",
      "ids": [
-      "STT-0406",
-      "STT-0407",
-      "STT-0408",
-      "STT-0409"
-     ]
-    },
-    {
-     "name": "Biological & chemical weapons",
-     "ids": [
-      "STT-0410",
-      "STT-0563",
-      "STT-0411",
-      "STT-0412",
-      "STT-0413",
-      "STT-0414"
-     ]
-    },
-    {
-     "name": "Surveillance, intelligence & espionage",
-     "ids": [
-      "STT-0433"
-     ]
-    },
-    {
-     "name": "Other weapons & military systems",
-     "ids": [
-      "STT-0426",
-      "STT-0427",
-      "STT-0428",
-      "STT-0429",
-      "STT-0430",
-      "STT-0431",
-      "STT-0425",
-      "STT-0424",
-      "STT-0432"
+      "STT-0420",
+      "STT-0421",
+      "STT-0423",
+      "STT-0422"
      ]
     },
     {
@@ -4127,46 +4116,65 @@
      ]
     },
     {
-     "name": "Civil maritime",
+     "name": "Nuclear & strategic weapons, delivery systems & countermeasures",
      "ids": [
-      "STT-0420",
-      "STT-0421",
-      "STT-0422",
-      "STT-0423"
+      "STT-0407",
+      "STT-0408",
+      "STT-0409",
+      "STT-0406"
      ]
     },
     {
-     "name": "Transport & land vehicles",
+     "name": "Biological & chemical weapons",
      "ids": [
-      "STT-0383",
-      "STT-0384",
-      "STT-0385",
-      "STT-0386",
-      "STT-0387",
-      "STT-0388",
-      "STT-0389"
+      "STT-0563",
+      "STT-0413",
+      "STT-0414",
+      "STT-0410",
+      "STT-0411",
+      "STT-0412"
+     ]
+    },
+    {
+     "name": "Surveillance, intelligence & espionage",
+     "ids": [
+      "STT-0433"
+     ]
+    },
+    {
+     "name": "Other weapons & military systems",
+     "ids": [
+      "STT-0429",
+      "STT-0431",
+      "STT-0425",
+      "STT-0424",
+      "STT-0432",
+      "STT-0426",
+      "STT-0427",
+      "STT-0428",
+      "STT-0430"
      ]
     },
     {
      "name": "Energy",
      "ids": [
+      "STT-0436",
+      "STT-0496",
       "STT-0434",
       "STT-0435",
-      "STT-0436",
       "STT-0437",
       "STT-0438",
-      "STT-0439",
-      "STT-0496"
+      "STT-0439"
      ]
     },
     {
      "name": "Computing, digital & communications",
      "ids": [
+      "STT-0443",
+      "STT-0444",
       "STT-0440",
       "STT-0441",
-      "STT-0442",
-      "STT-0443",
-      "STT-0444"
+      "STT-0442"
      ]
     },
     {
@@ -4182,8 +4190,8 @@
     {
      "name": "Industrial, manufacturing & materials",
      "ids": [
-      "STT-0449",
-      "STT-0450"
+      "STT-0450",
+      "STT-0449"
      ]
     },
     {
@@ -4221,12 +4229,12 @@
       "STT-0458",
       "STT-0459",
       "STT-0460",
-      "STT-0461",
       "STT-0337",
       "STT-0463",
       "STT-0464",
       "STT-0462",
-      "STT-0382"
+      "STT-0382",
+      "STT-0461"
      ]
     }
    ],
@@ -4329,11 +4337,12 @@
    "counted": true,
    "domains": [
     {
-     "name": "Military aircraft",
+     "name": "Transport & land vehicles",
      "ids": [
-      "STT-0314",
-      "STT-0315",
-      "STT-0313"
+      "STT-0309",
+      "STT-0310",
+      "STT-0497",
+      "STT-0511"
      ]
     },
     {
@@ -4344,11 +4353,19 @@
      ]
     },
     {
+     "name": "Military aircraft",
+     "ids": [
+      "STT-0315",
+      "STT-0313",
+      "STT-0314"
+     ]
+    },
+    {
      "name": "Civil space systems & space exploration",
      "ids": [
-      "STT-0317",
       "STT-0318",
-      "STT-0316"
+      "STT-0316",
+      "STT-0317"
      ]
     },
     {
@@ -4365,38 +4382,29 @@
      ]
     },
     {
-     "name": "Transport & land vehicles",
-     "ids": [
-      "STT-0309",
-      "STT-0310",
-      "STT-0497",
-      "STT-0511"
-     ]
-    },
-    {
      "name": "Energy",
      "ids": [
+      "STT-0324",
       "STT-0321",
       "STT-0322",
-      "STT-0323",
-      "STT-0324"
+      "STT-0323"
      ]
     },
     {
      "name": "Computing, digital & communications",
      "ids": [
-      "STT-0325",
-      "STT-0326",
       "STT-0327",
       "STT-0328",
-      "STT-0512"
+      "STT-0512",
+      "STT-0325",
+      "STT-0326"
      ]
     },
     {
      "name": "Construction, architecture & infrastructure",
      "ids": [
-      "STT-0329",
-      "STT-0330"
+      "STT-0330",
+      "STT-0329"
      ]
     },
     {
@@ -4453,13 +4461,6 @@
      ]
     },
     {
-     "name": "Military space systems",
-     "ids": [
-      "STT-0007",
-      "STT-0008"
-     ]
-    },
-    {
      "name": "Civil space systems & space exploration",
      "ids": [
       "STT-0003",
@@ -4469,10 +4470,10 @@
      ]
     },
     {
-     "name": "Other weapons & military systems",
+     "name": "Military space systems",
      "ids": [
-      "STT-0010",
-      "STT-0011"
+      "STT-0007",
+      "STT-0008"
      ]
     },
     {
@@ -4483,16 +4484,23 @@
      ]
     },
     {
+     "name": "Other weapons & military systems",
+     "ids": [
+      "STT-0011",
+      "STT-0010"
+     ]
+    },
+    {
      "name": "Construction, architecture & infrastructure",
      "ids": [
       "STT-0012",
-      "STT-0013",
-      "STT-0014",
-      "STT-0015",
       "STT-0016",
       "STT-0017",
       "STT-0018",
-      "STT-0019"
+      "STT-0019",
+      "STT-0013",
+      "STT-0014",
+      "STT-0015"
      ]
     },
     {
@@ -4519,11 +4527,11 @@
     {
      "name": "Civil space systems & space exploration",
      "ids": [
-      "STT-0143",
-      "STT-0144",
       "STT-0145",
       "STT-0146",
-      "STT-0147"
+      "STT-0147",
+      "STT-0143",
+      "STT-0144"
      ]
     },
     {
@@ -4556,10 +4564,10 @@
      "name": "Energy",
      "ids": [
       "STT-0154",
-      "STT-0155",
       "STT-0156",
       "STT-0157",
-      "STT-0158"
+      "STT-0158",
+      "STT-0155"
      ]
     },
     {
@@ -4590,10 +4598,14 @@
    "counted": true,
    "domains": [
     {
-     "name": "Military aircraft",
+     "name": "Transport & land vehicles",
      "ids": [
-      "STT-0347",
-      "STT-0348"
+      "STT-0343",
+      "STT-0345",
+      "STT-0340",
+      "STT-0341",
+      "STT-0342",
+      "STT-0344"
      ]
     },
     {
@@ -4603,11 +4615,24 @@
      ]
     },
     {
+     "name": "Military aircraft",
+     "ids": [
+      "STT-0347",
+      "STT-0348"
+     ]
+    },
+    {
      "name": "Civil space systems & space exploration",
      "ids": [
       "STT-0349",
       "STT-0350",
       "STT-0351"
+     ]
+    },
+    {
+     "name": "Civil maritime",
+     "ids": [
+      "STT-0353"
      ]
     },
     {
@@ -4625,45 +4650,28 @@
     {
      "name": "Other weapons & military systems",
      "ids": [
-      "STT-0279",
-      "STT-0354"
-     ]
-    },
-    {
-     "name": "Civil maritime",
-     "ids": [
-      "STT-0353"
-     ]
-    },
-    {
-     "name": "Transport & land vehicles",
-     "ids": [
-      "STT-0340",
-      "STT-0341",
-      "STT-0342",
-      "STT-0343",
-      "STT-0344",
-      "STT-0345"
+      "STT-0354",
+      "STT-0279"
      ]
     },
     {
      "name": "Energy",
      "ids": [
+      "STT-0356",
       "STT-0357",
       "STT-0358",
       "STT-0359",
-      "STT-0360",
-      "STT-0356"
+      "STT-0360"
      ]
     },
     {
      "name": "Computing, digital & communications",
      "ids": [
       "STT-0361",
+      "STT-0365",
       "STT-0362",
       "STT-0363",
       "STT-0364",
-      "STT-0365",
       "STT-0366",
       "STT-0367"
      ]
@@ -4671,9 +4679,9 @@
     {
      "name": "Construction, architecture & infrastructure",
      "ids": [
-      "STT-0368",
       "STT-0369",
-      "STT-0370"
+      "STT-0370",
+      "STT-0368"
      ]
     },
     {
@@ -4686,8 +4694,8 @@
      "name": "Agriculture",
      "ids": [
       "STT-0372",
-      "STT-0373",
-      "STT-0374"
+      "STT-0374",
+      "STT-0373"
      ]
     },
     {
@@ -4761,6 +4769,20 @@
    "counted": true,
    "domains": [
     {
+     "name": "Transport & land vehicles",
+     "ids": [
+      "STT-0475"
+     ]
+    },
+    {
+     "name": "Civil aircraft",
+     "ids": [
+      "STT-0477",
+      "STT-0476",
+      "STT-0478"
+     ]
+    },
+    {
      "name": "Military aircraft",
      "ids": [
       "STT-0479",
@@ -4769,17 +4791,16 @@
      ]
     },
     {
-     "name": "Civil aircraft",
-     "ids": [
-      "STT-0476",
-      "STT-0477",
-      "STT-0478"
-     ]
-    },
-    {
      "name": "Civil space systems & space exploration",
      "ids": [
       "STT-0483"
+     ]
+    },
+    {
+     "name": "Naval (military)",
+     "ids": [
+      "STT-0487",
+      "STT-0488"
      ]
     },
     {
@@ -4801,19 +4822,6 @@
       "STT-0489",
       "STT-0490",
       "STT-0491"
-     ]
-    },
-    {
-     "name": "Naval (military)",
-     "ids": [
-      "STT-0487",
-      "STT-0488"
-     ]
-    },
-    {
-     "name": "Transport & land vehicles",
-     "ids": [
-      "STT-0475"
      ]
     },
     {
@@ -4867,8 +4875,8 @@
     {
      "name": "Other weapons & military systems",
      "ids": [
-      "STT-0465",
-      "STT-0466"
+      "STT-0466",
+      "STT-0465"
      ]
     },
     {
@@ -4887,8 +4895,8 @@
      "name": "Industrial, manufacturing & materials",
      "ids": [
       "STT-0469",
-      "STT-0470",
-      "STT-0471"
+      "STT-0471",
+      "STT-0470"
      ]
     }
    ],
