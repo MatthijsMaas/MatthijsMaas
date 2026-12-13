@@ -17,7 +17,7 @@
   "n_milaero": 349,
   "n_reserve": 340,
   "n_list": 899,
-  "n_candidates": 829,
+  "n_candidates": 845,
   "n_reviewed": 176,
   "edition": "2026-12-10T08:38Z"
  },
@@ -222,7 +222,7 @@
  "matrix": [
   {
    "cat": "crushed",
-   "name": "Crushed seeds",
+   "name": "Unpursued ideas",
    "total": 80,
    "cells": [
     {
@@ -389,7 +389,7 @@
    "counted": true,
    "part": "core",
    "part_first": true,
-   "slug": "crushed-seeds",
+   "slug": "unpursued-ideas",
    "glyph": "<svg class=\"stt-glyph\" viewBox=\"0 0 120 40\" width=\"120\" height=\"40\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gnd\" d=\"M2,36.5 H118\"/><path d=\"M4.0,36.0 C7.3,35.5 10.7,35.2 14.0,34.6 C18.7,33.8 23.3,32.6 28.0,31.6\" class=\"ln\"/><path class=\"tk k-cut\" d=\"M25.4,36.0 L30.6,27.2\"/></svg>",
    "glyph_label": "Cut before anyone actively pursued it."
   },
@@ -3200,8 +3200,8 @@
    "cats": [
     {
      "key": "crushed",
-     "name": "Crushed seeds",
-     "slug": "crushed-seeds",
+     "name": "Unpursued ideas",
+     "slug": "unpursued-ideas",
      "count": 80,
      "counted": true
     },
@@ -3356,8 +3356,9 @@
  "categories": [
   {
    "key": "crushed",
-   "name": "Crushed seeds",
-   "definition": "Technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
+   "name": "Unpursued ideas",
+   "lead": "Seeds that were never planted:",
+   "definition": "Seeds that were never planted: technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "def_line": 156,
    "count": 80,
    "counted": true,
@@ -3504,14 +3505,17 @@
     }
    ],
    "part": "core",
-   "slug": "crushed-seeds",
-   "old_slugs": [],
+   "slug": "unpursued-ideas",
+   "old_slugs": [
+    "crushed-seeds"
+   ],
    "glyph": "<svg class=\"stt-glyph\" viewBox=\"0 0 120 40\" width=\"120\" height=\"40\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gnd\" d=\"M2,36.5 H118\"/><path d=\"M4.0,36.0 C7.3,35.5 10.7,35.2 14.0,34.6 C18.7,33.8 23.3,32.6 28.0,31.6\" class=\"ln\"/><path class=\"tk k-cut\" d=\"M25.4,36.0 L30.6,27.2\"/></svg>",
    "glyph_label": "Cut before anyone actively pursued it."
   },
   {
    "key": "abandoned",
    "name": "Abandoned development",
+   "lead": "",
    "definition": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "def_line": 248,
    "count": 87,
@@ -3699,6 +3703,7 @@
   {
    "key": "devhell",
    "name": "Repeatedly abandoned developments",
+   "lead": "",
    "definition": "Technologies that have seen sustained, continuous and costly attempts for development for decades, none of which has (to date) been carried through. They differ from abandoned development in that the work keeps being taken up again, and there are often still active programs.",
    "def_line": 756,
    "count": 53,
@@ -3844,6 +3849,7 @@
   {
    "key": "forlorn",
    "name": "Forlorn prototypes",
+   "lead": "",
    "definition": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "def_line": 518,
    "count": 104,
@@ -4048,6 +4054,7 @@
   {
    "key": "withered",
    "name": "Withdrawn technologies",
+   "lead": "",
    "definition": "Technologies that saw only (very) limited societal adoption or deployment before being (almost or entirely) phased out, without being replaced by a successor technology that obviously outperforms them.",
    "def_line": 871,
    "count": 91,
@@ -4249,6 +4256,7 @@
   {
    "key": "inferior",
    "name": "Locked out by inferior alternative",
+   "lead": "",
    "definition": "Competitions where a worse technology won, temporarily or persistently.",
    "def_line": 98,
    "count": 2,
@@ -4278,6 +4286,7 @@
   {
    "key": "lost",
    "name": "Lost innovations",
+   "lead": "",
    "definition": "Technologies that were once made or used and then could not be rebuilt, even by those who tried, or that nobody recovered for centuries, because the principles or the know-how were no longer understood: today, or for a long stretch of history.",
    "def_line": 1020,
    "count": 0,
@@ -4292,6 +4301,7 @@
   {
    "key": "overhanging",
    "name": "Delayed invention",
+   "lead": "",
    "definition": "Technologies and ideas that took surprisingly long to arise even as an initial idea, although nothing known stood in the way. Hard to establish: the claim rests on an absence and on a counterfactual, that the idea was within reach much earlier.",
    "def_line": 0,
    "count": 0,
@@ -4306,6 +4316,7 @@
   {
    "key": "protracted",
    "name": "Delayed adoption",
+   "lead": "",
    "definition": "Technologies that were initially opposed, but eventually succeeded.",
    "def_line": 94,
    "count": 2,
@@ -4333,6 +4344,7 @@
   {
    "key": "falsedawn",
    "name": "False dawns",
+   "lead": "",
    "definition": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "def_line": 1155,
    "count": 32,
@@ -4450,6 +4462,7 @@
   {
    "key": "performative",
    "name": "Performative proposals",
+   "lead": "",
    "definition": "Technological ideas that were (likely) not presented seriously, but rather for their PR value or for some end other than building them. Such proposals are meant more to signal something about their originators, to win funding or standing, to talk up a threat that someone else might build (for funding or political ends), to warn the public of what is coming, to express a vision, or to shape the culture or public perceptions of other technologies (or technology generally), rather than actually being intended for development.",
    "def_line": 111,
    "count": 21,
@@ -4521,6 +4534,7 @@
   {
    "key": "deadends",
    "name": "Dead ends and science fictions",
+   "lead": "",
    "definition": "Technologies that were (once or even today) fervently pursued and sincerely expected, but which elude us to date, because they are based on scientific assumptions that are today overwhelmingly held to be incorrect or implausible (e.g. they violate the known laws of physics, or their main mechanisms have never been observed).",
    "def_line": 712,
    "count": 18,
@@ -4594,6 +4608,7 @@
   {
    "key": "underpowered",
    "name": "Underpowered impact",
+   "lead": "",
    "definition": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "def_line": 1056,
    "count": 43,
@@ -4732,6 +4747,7 @@
   {
    "key": "darkmatter",
    "name": "Depressed innovation fields",
+   "lead": "",
    "definition": "The ‘dark matter’ of lost innovation: fields where something depressed the innovation rate for broad classes of inventions, though it is hard to point at specific artifacts or projects that we were consequently denied.",
    "def_line": 1297,
    "count": 3,
@@ -4765,6 +4781,7 @@
   {
    "key": "steep",
    "name": "Steep plateaus",
+   "lead": "",
    "definition": "Technologies that were eventually achieved by one or a few parties, but which frustrated most parties that tried their hand at them.",
    "def_line": 1436,
    "count": 18,
@@ -4848,6 +4865,7 @@
   {
    "key": "bungles",
    "name": "Bungled procurement",
+   "lead": "",
    "definition": "Cases where procurement failed, rolled out poorly, a developer failed to deliver, or the result disappointed, while a replacement still exists.",
    "def_line": 1366,
    "count": 1,
@@ -4869,6 +4887,7 @@
   {
    "key": "atrophied",
    "name": "Locally abandoned",
+   "lead": "",
    "definition": "Situations where a country used to be able to build something, but no longer can (while other actors still can and do).",
    "def_line": 1037,
    "count": 7,
@@ -4916,8 +4935,8 @@
    "cats": [
     {
      "key": "crushed",
-     "name": "Crushed seeds",
-     "slug": "crushed-seeds",
+     "name": "Unpursued ideas",
+     "slug": "unpursued-ideas",
      "count": 80,
      "counted": true
     },

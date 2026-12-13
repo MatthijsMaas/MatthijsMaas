@@ -11,7 +11,7 @@ Several category names are working names and may still change.
 
 **I. Abandoned and forgone technologies** (given up: the strongest case that where technology ends up is not inevitable):
 
-- **Crushed seeds** – i.e. proposed or theorised ideas but never seriously pursued (beyond minimal design studies), despite apparent feasibility.
+- **Unpursued ideas** – i.e. proposed or theorised ideas but never seriously pursued (beyond minimal design studies), despite apparent feasibility.
 - **Abandoned development** – i.e. projects subject to some research and development efforts, at times with significant sunk costs, before being cancelled.
 - **Repeatedly abandoned developments** – i.e. technologies subject to decades of sustained attempts (including, potentially, contemporary revivals), none of which has been carried through to date.
 - **Forlorn prototypes** – i.e. operational prototypes built and tested, then scrapped.
