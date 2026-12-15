@@ -505,8 +505,30 @@
     update();
   })();
 
+
+  // 15 Dec 2026: an ID retired by a merge or split leads to the entry that now holds its content
+  var RETIRED = {};
+  try { var rj = document.getElementById('stt-retired'); if (rj) RETIRED = JSON.parse(rj.textContent) || {}; } catch (e) { RETIRED = {}; }
+  function retiredTarget(id) {
+    var r = RETIRED[id.toUpperCase()];
+    if (!r || !r.to || !r.to.length) return null;
+    var t = document.getElementById(r.to[0].toLowerCase());
+    if (!t) return null;
+    var note = document.createElement('p');
+    note.className = 'stt-retired-note';
+    var links = r.to.map(function (x) { return '<a href="#' + x.toLowerCase() + '">' + x + '</a>'; });
+    note.innerHTML = r.to.length === 1
+      ? 'You followed a link to ' + id.toUpperCase() + ', which is now part of this entry.'
+      : 'You followed a link to ' + id.toUpperCase() + ', which was split: its parts are now ' +
+        links.slice(0, -1).join(', ') + ' and ' + links[links.length - 1] + '.';
+    var body = t.querySelector('details > summary');
+    if (body && body.parentNode) body.parentNode.insertBefore(note, body.nextSibling);
+    return t;
+  }
+
   function openFromHash() {
     var id = (location.hash || '').slice(1);
+    Array.prototype.forEach.call(document.querySelectorAll('.stt-retired-note'), function (n) { n.parentNode.removeChild(n); });
     if (/^(cat|part)-[a-z0-9-]+$/.test(id)) {   // a category or part: open the part it is in, then go there
       var t = document.getElementById(id);
       if (!t && /^cat-[a-z0-9-]+$/.test(id)) {   // an older link, by key (#cat-withered) or by a former name (#cat-inferior-leaps)
@@ -518,7 +540,7 @@
       return;
     }
     if (!/^stt-\d{4}$/.test(id)) return;
-    var c = document.getElementById(id);
+    var c = document.getElementById(id) || retiredTarget(id);
     if (!c) return;
     openPartOf(c);
     var d = c.querySelector('details');
