@@ -450,7 +450,7 @@ p.stt-retired-note a { color: inherit; }
 /* 15 Dec 2026: chronological order within each domain list. The date (when first seriously built, or for a case never
    built its first serious proposal) shows only in that order, before the title; undated cases come last. */
 .stt-when { display: none; }
-article.stt.stt-chrono .stt-when { display: inline-block; min-width: 6.2rem; margin-right: 0.5rem; text-indent: 0;
+article.stt.stt-chrono .stt-when { display: inline-block; min-width: 4.4rem; margin-right: 0.6rem; text-indent: 0;
   font-size: 0.92rem; font-variant-numeric: oldstyle-nums tabular-nums; color: var(--stt-faint); }
 @media (max-width: 640px) { article.stt.stt-chrono .stt-when { min-width: 0; margin-right: 0.4rem; font-size: 0.85rem; } }
 @media print { .stt-when { display: none !important; } }
