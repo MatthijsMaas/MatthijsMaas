@@ -446,3 +446,11 @@ a.button.stt-pdf-all { text-decoration: none; background: none; text-shadow: non
 /* 15 Dec 2026: the note on an entry reached through a retired ID */
 p.stt-retired-note { margin: 0.2rem 0 0.4rem 1.1rem; font-size: 0.92rem; font-style: italic; color: var(--stt-faint); }
 p.stt-retired-note a { color: inherit; }
+
+/* 15 Dec 2026: chronological order within each domain list. The date (when first seriously built, or for a case never
+   built its first serious proposal) shows only in that order, before the title; undated cases come last. */
+.stt-when { display: none; }
+article.stt.stt-chrono .stt-when { display: inline-block; min-width: 6.2rem; margin-right: 0.5rem; text-indent: 0;
+  font-size: 0.92rem; font-variant-numeric: oldstyle-nums tabular-nums; color: var(--stt-faint); }
+@media (max-width: 640px) { article.stt.stt-chrono .stt-when { min-width: 0; margin-right: 0.4rem; font-size: 0.85rem; } }
+@media print { .stt-when { display: none !important; } }

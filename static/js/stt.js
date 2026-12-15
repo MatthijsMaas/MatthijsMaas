@@ -299,6 +299,36 @@
       apply();
     });
   });
+
+  // 15 Dec 2026: list order (the master's) or chronological, within each domain list; undated cases last, in list order
+  var order = document.getElementById('stt-order');
+  if (order) {
+    var domLists = [];
+    each('.stt-dom', function (h) {
+      var list = [], el = h.nextElementSibling;
+      while (el && el.classList.contains('stt-case')) { list.push(el); el = el.nextElementSibling; }
+      domLists.push({ h: h, list: list });
+    });
+    var setOrder = function (chrono) {
+      domLists.forEach(function (dl) {
+        var l = dl.list.slice();
+        if (chrono) l.sort(function (a, b) {   // a stable sort: equal years keep list order
+          var x = a.dataset.when, y = b.dataset.when;
+          if (x === undefined || y === undefined) return (x === undefined) - (y === undefined);
+          return Number(x) - Number(y);
+        });
+        var at = dl.h;
+        l.forEach(function (c) { at.parentNode.insertBefore(c, at.nextSibling); at = c; });
+      });
+      var art = document.querySelector('article.stt');
+      if (art) art.classList.toggle('stt-chrono', chrono);
+      try { localStorage.setItem('stt-order', chrono ? 'when' : ''); } catch (e) {}
+    };
+    var saved = '';
+    try { saved = localStorage.getItem('stt-order') || ''; } catch (e) {}
+    if (saved === 'when') { order.value = 'when'; setOrder(true); }
+    order.addEventListener('change', function () { setOrder(order.value === 'when'); });
+  }
   if (group) group.addEventListener('change', function () { state.group = group.value; apply(); });
   if (by) by.addEventListener('change', function () { state.by = by.value; apply(); });
   if (cause) cause.addEventListener('change', function () { state.cause = cause.value; apply(); });
