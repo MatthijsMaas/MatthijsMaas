@@ -157,6 +157,7 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
+<li>15 December 2026: {{ $m.n_cases }} cases, 202 of them new: the review desk’s fourth round, now in the master list. Most come from the books and articles on failed and forgone technology read for the review since early December; others from Spaceflight History and the Museum of Failure. Several entries were merged or split: their former IDs, 22 in all, now lead to the entry that holds their content. 65 entries have new names, and 17 moved to another category.</li>
 <li>13 December 2026, second update: ‘Crushed seeds’ is now ‘Unpursued ideas’, since many of these were passed over, not crushed. The seeds stay in the first words of its definition. Old links to the category still work.</li>
 <li>13 December 2026: ‘Repeated development failures’ is now ‘Repeatedly abandoned developments’, since an attempt can stop for reasons other than failure; its definition is reworded to match. Old links to the category still work.</li>
 <li>12 December 2026: a new order of domains, in the figure and in the list: land transport first, then aircraft, space and sea (civil before military in each), then weapons, then the civil sectors. Within a domain, entries with text now come before entries that have only a title.</li>
@@ -196,5 +197,6 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 </section>
 <p class="stt-draftwarn" role="note"><strong>Preliminary draft.</strong> Much of this catalogue is unfinished and not yet checked against its sources, so errors are present: in names, dates, stated causes and sources. Please check a case’s sources before relying on it, and report the errors you find.</p>
 </article>
+{{ with $d.retired }}<script type="application/json" id="stt-retired">{{ . | jsonify | safeJS }}</script>{{ end }}
 <script src="{{ "js/stt.js" | relURL }}" defer></script>
 {{ end }}
