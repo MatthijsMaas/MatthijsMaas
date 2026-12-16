@@ -454,3 +454,6 @@ article.stt.stt-chrono .stt-when { display: inline-block; min-width: 4.4rem; mar
   font-size: 0.92rem; font-variant-numeric: oldstyle-nums tabular-nums; color: var(--stt-faint); }
 @media (max-width: 640px) { article.stt.stt-chrono .stt-when { min-width: 0; margin-right: 0.4rem; font-size: 0.85rem; } }
 @media print { .stt-when { display: none !important; } }
+
+/* 16 Dec 2026: the note under the count in the margin block */
+.stt-info .stt-info-note { font-size: 0.9em; color: var(--stt-faint); }

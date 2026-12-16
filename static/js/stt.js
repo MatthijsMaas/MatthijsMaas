@@ -97,13 +97,16 @@
 
   function plainQuotes(t) { return t.replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"'); }
 
-  // Search covers title, label and description, not the sources and authorship line.
+  // Search covers title, label and description, not the authorship line or the sites named under Sources. It does cover
+  // what each source was called in the text (the link's title), so "Buchanan" still finds an entry whose citation of
+  // Buchanan now shows only under Sources (16 Dec 2026).
   cases.forEach(function (c) {
     var s = c.querySelector('summary'), body = c.querySelector('.stt-body'), text = s ? s.textContent : '';
     if (body) {
       var copy = body.cloneNode(true);
       Array.prototype.forEach.call(copy.querySelectorAll('.stt-meta, .stt-sources'), function (m) { m.parentNode.removeChild(m); });
       text += ' ' + copy.textContent;
+      Array.prototype.forEach.call(body.querySelectorAll('.stt-sources a[title]'), function (a) { text += ' ' + a.getAttribute('title'); });
     }
     c._text = plainQuotes(text.toLowerCase());
   });
