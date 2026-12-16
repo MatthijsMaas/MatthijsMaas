@@ -454,6 +454,11 @@ article.stt.stt-chrono .stt-when { display: inline-block; min-width: 4.4rem; mar
   font-size: 0.92rem; font-variant-numeric: oldstyle-nums tabular-nums; color: var(--stt-faint); }
 @media (max-width: 640px) { article.stt.stt-chrono .stt-when { min-width: 0; margin-right: 0.4rem; font-size: 0.85rem; } }
 @media print { .stt-when { display: none !important; } }
+/* 16 Dec 2026: in list order a dated entry shows its date after its name and label; in chronological order the date
+   stands before the title instead (above). */
+.stt-when-tail { margin-left: 0.3rem; font-size: 0.85em; font-variant-numeric: oldstyle-nums; color: var(--stt-faint);
+  white-space: nowrap; }
+article.stt.stt-chrono .stt-when-tail { display: none; }
 
 /* 16 Dec 2026: the note under the count in the margin block */
 .stt-info .stt-info-note { font-size: 0.9em; color: var(--stt-faint); }
