@@ -27,7 +27,7 @@ Several category names are working names and may still change.
 
 **III. Overpromises** (announced with fanfare; ran into fundamental limits, were mostly about the fanfare, or arrived with far less effect than promised):
 
-- **Performative proposals** – i.e. vaporware, PR stunts, sales or recruitment flyers, sacrificial budget items, talk of threats others might build, cautionary forecasts.
+- **Visions and performative proposals** – i.e. visionary schemes and cautionary forecasts, but also vaporware, PR stunts, sales or recruitment flyers, sacrificial budget items, and talk of threats others might build.
 - **Dead ends and science fictions** – i.e. technologies that have been fervently and often repeatedly pursued, but never borne fruit; likely because they are scientifically implausible.
 - **Underpowered impact** – i.e. technologies that arrived and persisted, but whose societal impacts proved more marginal than expected.
 
