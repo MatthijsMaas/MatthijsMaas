@@ -13,6 +13,11 @@
 .stt-info > p { width: auto; font-size: 1.05rem; line-height: 1.5; margin: 0.6rem 0 0.7rem; }
 /* The fold-outs sit under the primer as one wrapping row (24 Nov), so the intro is no taller than the primer and the
    figure starts higher. An open fold-out takes the full width of the column, and its text reads at the column's width. */
+/* 18 Dec 2026: the disclaimer in one line, unfolded; the other notes are on the Methods and sources page */
+.stt-disclaimer { margin: 0.9rem 0 0; padding: 0.4rem 0 0.4rem 0.75rem; border-left: 2px solid var(--stt-accent); font-size: 1.1rem; line-height: 1.45; max-width: 40rem; width: auto; }
+.stt-about-link { font-size: 1.05rem; margin-left: 0.95rem; }
+.stt-about-what { font-size: 0.95rem; color: var(--stt-faint); margin-left: -0.8rem; }
+.stt-fold-more { color: var(--stt-faint); }
 .stt-about { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 1.3rem; margin-top: 0.9rem; padding-top: 0.45rem; border-top: 1px solid var(--stt-rule); }
 .stt-about details.stt-fold { flex: 0 0 auto; }
 .stt-about details.stt-fold[open] { flex-basis: 100%; }
@@ -462,3 +467,24 @@ article.stt.stt-chrono .stt-when-tail { display: none; }
 
 /* 16 Dec 2026: the note under the count in the margin block */
 .stt-info .stt-info-note { font-size: 0.9em; color: var(--stt-faint); }
+
+/* ---- Methods and sources (the catalogue's subpage), 18 Dec 2026 ---- */
+.stt-methods { max-width: 46rem; }
+.stt-methods p, .stt-methods ul, .stt-methods ol, .stt-methods li, .stt-methods blockquote { width: auto; max-width: none; }
+.stt-methods > section { padding: 0; }
+.stt-methods-back { font-size: 1.05rem; margin: 0.6rem 0 0; }
+.stt-methods-back + h1 { margin-top: 1.2rem; }
+.stt-methods-lead p { font-size: 1.3rem; line-height: 1.5; }
+.stt-methods-lead p.stt-methods-meta { font-size: 1rem; color: var(--stt-faint); }
+.stt-methods-toc { margin: 1.4rem 0 0.4rem; padding: 0.5rem 0; border-top: 1px solid var(--stt-rule); border-bottom: 1px solid var(--stt-rule); }
+.stt-methods-toc ol { margin: 0; padding-left: 1.4rem; font-size: 1.1rem; line-height: 1.6; columns: 2; column-gap: 2rem; }
+.stt-method h2 { margin-top: 2.2rem; scroll-margin-top: 1rem; }
+.stt-method-body { font-size: 1.2rem; line-height: 1.5; }
+.stt-method-body p, .stt-method-body li { font-size: inherit; line-height: inherit; }
+.stt-method-body p { margin: 0.7rem 0; }
+.stt-method-body ul, .stt-method-body ol { padding-left: 1.3rem; margin: 0.6rem 0; }
+.stt-method-body li { margin: 0.35rem 0; }
+.stt-method-body h4 { font-size: 1.25rem; font-style: italic; font-weight: normal; margin: 1.2rem 0 0.3rem; }
+.stt-method-body blockquote { margin: 0.6rem 0 0.6rem 0.2rem; padding: 0 0 0 0.7rem; border-left: 2px solid var(--stt-rule); font-style: italic; }
+.stt-methods > .stt-methods-back:last-child { margin: 2.4rem 0 1rem; padding-top: 0.6rem; border-top: 1px solid var(--stt-rule); }
+@media (max-width: 760px) { .stt-methods-toc ol { columns: 1; } }
