@@ -488,3 +488,17 @@ article.stt.stt-chrono .stt-when-tail { display: none; }
 .stt-method-body blockquote { margin: 0.6rem 0 0.6rem 0.2rem; padding: 0 0 0 0.7rem; border-left: 2px solid var(--stt-rule); font-style: italic; }
 .stt-methods > .stt-methods-back:last-child { margin: 2.4rem 0 1rem; padding-top: 0.6rem; border-top: 1px solid var(--stt-rule); }
 @media (max-width: 760px) { .stt-methods-toc ol { columns: 1; } }
+
+/* ---- Pictures (draft, 18 Dec 2026): one per entry; loaded only when the entry is opened ---- */
+.stt-text::after { content: ""; display: block; clear: both; }
+.stt-pic { float: right; width: 42%; max-width: 15.5rem; margin: 0.3rem 0 0.6rem 1.1rem; padding: 0; }
+.stt-pic > a { display: block; }
+.stt-pic img { display: block; width: 100%; height: auto; background: var(--stt-wash); border-radius: 2px; }
+.stt-pic figcaption { float: none; clear: none; position: static; max-width: none; width: auto; margin: 0.3rem 0 0; font-size: 0.8rem; line-height: 1.35; color: var(--stt-faint); }
+.stt-pic figcaption a, .stt-pic-link a { color: inherit; }
+p.stt-pic-link { margin: 0.3rem 0 0; font-size: 0.92rem; color: var(--stt-faint); }
+/* a diagram: the full width of the text, above it; drawn on white, so it keeps a white ground in dark mode */
+.stt-pic.stt-pic-wide { float: none; width: 100%; max-width: 44rem; margin: 0.4rem 0 0.9rem; }
+.stt-pic.stt-pic-wide img { background: #fff; border: 1px solid var(--stt-rule); }
+@media (max-width: 640px) { .stt-pic { float: none; width: 100%; max-width: 24rem; margin: 0.35rem 0 0.75rem; } }
+@media print { .stt-pic, p.stt-pic-link { display: none !important; } }

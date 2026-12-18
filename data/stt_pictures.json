@@ -1,0 +1,88 @@
+{
+ "STT-0075": {
+  "alt": "A large bomber with a radiation symbol on its tail",
+  "caption": "The Convair NB-36H, which flew with a working reactor on board (c. 1956).",
+  "credit": "US Department of Defense, public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Convair_NB-36H.JPG\">Wikimedia Commons</a>",
+  "h": 234,
+  "large": "stt-0075-1200.webp",
+  "licence": "Public domain",
+  "lw": 1200,
+  "page": "https://commons.wikimedia.org/wiki/File:Convair_NB-36H.JPG",
+  "retrieved": "2026-12-14",
+  "small": "stt-0075-400.webp",
+  "w": 400
+ },
+ "STT-0325": {
+  "alt": "A 1970 magazine advertisement for the Picturephone",
+  "caption": "AT&T's advertisement for Picturephone service, 1970.",
+  "credit": "AT&amp;T Bell System advertisement, public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:AT%26T_Picturephone_Advertisement_1970.jpg\">Wikimedia Commons</a>",
+  "h": 263,
+  "large": "stt-0325-1200.webp",
+  "licence": "Public domain",
+  "lw": 676,
+  "page": "https://commons.wikimedia.org/wiki/File:AT%26T_Picturephone_Advertisement_1970.jpg",
+  "retrieved": "2026-12-14",
+  "small": "stt-0325-400.webp",
+  "w": 400
+ },
+ "STT-0353": {
+  "alt": "A small cargo ship with two tall cylinders on deck in place of sails",
+  "caption": "Anton Flettner's rotor ship Buckau, 1924.",
+  "credit": "Bain News Service (Library of Congress), public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Buckau_Flettner_Rotor_Ship_LOC_37764u.jpg\">Wikimedia Commons</a>",
+  "h": 289,
+  "large": "stt-0353-1200.webp",
+  "licence": "Public domain",
+  "lw": 1200,
+  "page": "https://commons.wikimedia.org/wiki/File:Buckau_Flettner_Rotor_Ship_LOC_37764u.jpg",
+  "retrieved": "2026-12-14",
+  "small": "stt-0353-400.webp",
+  "w": 400
+ },
+ "STT-0388": {
+  "alt": "A 1950s single-deck bus in a museum hall",
+  "caption": "Gyrobus G3 (1955), the only one left, in the Flemish tram and bus museum in Antwerp.",
+  "credit": "Vitaly Volkov, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Gyrobus_G3-1.jpg\">Wikimedia Commons</a>",
+  "h": 300,
+  "large": "stt-0388-1200.webp",
+  "licence": "CC BY 2.0",
+  "lw": 1200,
+  "page": "https://commons.wikimedia.org/wiki/File:Gyrobus_G3-1.jpg",
+  "retrieved": "2026-12-14",
+  "small": "stt-0388-400.webp",
+  "w": 400
+ },
+ "STT-0507": {
+  "link_only": true,
+  "page": "https://ntrs.nasa.gov/citations/19800023869",
+  "where": "Lockheed's drawings in the NASA report",
+  "why": "contractor material, with no open licence"
+ },
+ "STT-0556": {
+  "alt": "The first Aérotrain prototype on display at an exhibition",
+  "caption": "The first Aérotrain prototype, shown at the Foire de Paris in 2013.",
+  "credit": "Siren-Com, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:A%C3%A9rotrain_01_Foire_de_Paris_2013.jpg\">Wikimedia Commons</a>",
+  "h": 267,
+  "large": "stt-0556-1200.webp",
+  "licence": "CC BY-SA 3.0",
+  "lw": 1200,
+  "page": "https://commons.wikimedia.org/wiki/File:A%C3%A9rotrain_01_Foire_de_Paris_2013.jpg",
+  "retrieved": "2026-12-14",
+  "small": "stt-0556-400.webp",
+  "w": 400
+ },
+ "pending-nuclear-restraint": {
+  "alt": "Flow diagram of how far 74 states went towards nuclear weapons: 74 planned a reactor, 69 built one, 34 considered the bomb, 17 ran a programme and 10 built it; 9 are nuclear-armed today. The states that stopped are coloured by why: own decision, new regime, outside pressure, a partner pulling out, or force.",
+  "caption": "How far 74 states went towards nuclear weapons, and why those that stopped did so.",
+  "credit": "Figure: Matthijs Maas",
+  "for_card": "c-I-in-nuclear-restraint",
+  "h": 576,
+  "large": "pending-nuclear-restraint-1600.webp",
+  "licence": "Own work",
+  "lw": 1456,
+  "page": "",
+  "retrieved": "2026-12-18",
+  "small": "pending-nuclear-restraint-800.webp",
+  "w": 800,
+  "wide": true
+ }
+}
