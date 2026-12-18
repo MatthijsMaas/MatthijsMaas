@@ -464,6 +464,11 @@ article.stt.stt-chrono .stt-when { display: inline-block; min-width: 4.4rem; mar
 .stt-when-tail { margin-left: 0.3rem; font-size: 0.85em; font-variant-numeric: oldstyle-nums; color: var(--stt-faint);
   white-space: nowrap; }
 article.stt.stt-chrono .stt-when-tail { display: none; }
+/* 18 Dec 2026: 'what it offered', one line under the title, seen before the entry is opened. Upright and grey, on a
+   line of its own, so that it reads as neither a second label (italic, on the title's line) nor a heading. */
+.stt-offered { display: block; text-indent: 0; font-size: 0.95rem; line-height: 1.4; font-style: normal; font-weight: normal;
+  color: var(--stt-faint); margin: -0.1rem 0 0.25rem; max-width: 38rem; }
+article.stt.stt-chrono .stt-offered { margin-left: 4.4rem; }
 
 /* 16 Dec 2026: the note under the count in the margin block */
 .stt-info .stt-info-note { font-size: 0.9em; color: var(--stt-faint); }
