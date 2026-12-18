@@ -23,11 +23,17 @@
 <section class="stt-intro">
 <div class="stt-primer"><p>{{ $primer | safeHTML }}</p>
 <p class="stt-since" id="stt-since" hidden><span class="stt-newdot" aria-hidden="true"></span><span class="stt-sincetext"></span><button type="button" class="stt-newonly stt-sinceshow">Show these</button></p>
+{{- /* 18 Dec 2026: the seven fold-outs moved to /shorn-tech-tree/methods-and-sources/. Two things stay here, read from
+     the same files: the disclaimer's one line, unfolded, and the first part of 'How to read these'. */}}
+{{- $methods := site.GetPage "/shorn-tech-tree/methods-and-sources" }}
 {{- with site.GetPage "/shorn-tech-tree/about" }}
+{{- range sort (.Resources.ByType "page") "Name" }}{{ with .Params.line }}
+<p class="stt-disclaimer">{{ . }}</p>{{ end }}{{ end }}
 <div class="stt-about">
-{{- range sort (.Resources.ByType "page") "Name" }}
-<details class="stt-fold"><summary>{{ .Title }}</summary><div class="stt-fold-body">{{ .Content }}</div></details>
-{{- end }}
+{{- range sort (.Resources.ByType "page") "Name" }}{{ if in .RawContent "<!--more-->" }}
+<details class="stt-fold"><summary>{{ .Title }}</summary><div class="stt-fold-body">{{ .Summary }}{{ with $methods }}<p class="stt-fold-more"><a href="{{ .RelPermalink }}#how-to-read-these">More on reading the list</a>, with three exercises against hindsight.</p>{{ end }}</div></details>{{ end }}{{ end }}
+{{- with $methods }}
+<a class="stt-about-link" href="{{ .RelPermalink }}">{{ .Title }}</a><span class="stt-about-what">scope, category definitions, sources, disclaimers</span>{{ end }}
 </div>
 {{- end }}
 </div>
@@ -159,6 +165,7 @@ Updated {{ dateFormat "2 January 2006" $m.updated }}</p>
 <section id="changelog">
 <details class="stt-fold stt-changelog"><summary><h2>Changelog</h2></summary>
 <ul>
+<li>18 December 2026: the notes that stood as seven fold-outs at the top of this page now have a page of their own, <a href="methods-and-sources/">Methods and sources</a>: scope, category definitions, sources, disclaimers, further reading and acknowledgements. This page keeps the disclaimer in one line and a short ‘How to read these’.</li>
 <li>16 December 2026, third update: 11 entries now list the cases that were merged into them in the fourth round, which the page had left out, and 12 entries take the name or label they were given then. 25 sources that the master list holds but the page did not show are restored. An entry that has a date shows it after its name; a description that only repeated the name is left out (12 entries).</li>
 <li>16 December 2026, second update: 724 cases, after the review desk’s fifth round, which corrects names and texts. The entry on US high-speed rail under Steep plateaus is merged into ‘High-speed rail plans shelved again and again’, which now also covers Australia, Canada, Argentina, Brazil and Mexico; its old ID leads there. Three more entries now list the cases merged into them: prefabricated and factory-built housing, early grid-scale wind turbines, and electric cars. 36 entries have a new name or label (13 labels lose their ‘e.g.’), and three moved to another category.</li>
 <li>16 December 2026: a source is now shown once. A link in a description shows as plain text, since the same link stands under Sources, and a citation that closed a description is left out. Where a longer text cites sentence by sentence, the citations stay as links. A source that the text cited by name is listed under that name (‘DoD, 1980 (Internet Archive)’). There is now one tag, <em>arguably</em>. ‘Performative proposals’ is now ‘Visions and performative proposals’, with a definition that no longer presumes the proposals were insincere and that points to George Basalla’s ‘technological visions’; old links to the category still work. The count now says that the list’s 743 entries include 18 depressed innovation fields, which are not counted as cases.</li>

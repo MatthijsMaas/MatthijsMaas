@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{- /* Methods and sources (18 Dec 2026): the sections are the files in content/shorn-tech-tree/about/, which used to be
+     seven fold-outs at the top of the catalogue. One source: the catalogue's short 'How to read these' and its
+     disclaimer line, and the PDF edition, read the same files. */ -}}
+{{- $m := site.Data.shorn_tech_tree.meta -}}
+{{- $home := site.GetPage "/shorn-tech-tree" -}}
+<article class="stt stt-methods">
+<p class="stt-methods-back"><a href="{{ $home.RelPermalink }}">The Shorn Tech Tree</a></p>
+<h1>{{ .Title }}</h1>
+{{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
+<section class="stt-methods-lead">
+{{ .Content }}
+<p class="stt-methods-meta">Public draft v{{ $m.version }}, updated {{ dateFormat "2 January 2006" $m.updated }}. Cite as: Maas, M. (2026). <em>The Shorn Tech Tree{{ with $home.Params.subtitle }}: {{ . }}{{ end }}</em>, public draft v{{ $m.version }}. matthijsmaas.com/shorn-tech-tree/</p>
+</section>
+{{- with site.GetPage "/shorn-tech-tree/about" }}
+{{- $secs := sort (.Resources.ByType "page") "Name" }}
+<nav class="stt-methods-toc" aria-label="On this page"><ol>
+{{- range $secs }}<li><a href="#{{ .Title | urlize }}">{{ .Title }}</a></li>{{ end }}
+</ol></nav>
+{{- range $secs }}
+<section class="stt-method" id="{{ .Title | urlize }}">
+<h2>{{ .Title }}</h2>
+<div class="stt-method-body">{{ .Content }}</div>
+</section>
+{{- end }}
+{{- end }}
+<p class="stt-methods-back"><a href="{{ $home.RelPermalink }}">Back to the catalogue</a></p>
+</article>
+{{ end }}
