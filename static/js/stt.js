@@ -104,7 +104,7 @@
     var s = c.querySelector('summary'), body = c.querySelector('.stt-body'), text = s ? s.textContent : '';
     if (body) {
       var copy = body.cloneNode(true);
-      Array.prototype.forEach.call(copy.querySelectorAll('.stt-meta, .stt-sources'), function (m) { m.parentNode.removeChild(m); });
+      Array.prototype.forEach.call(copy.querySelectorAll('.stt-meta, .stt-sources, .stt-pic, .stt-pic-link'), function (m) { m.parentNode.removeChild(m); });
       text += ' ' + copy.textContent;
       Array.prototype.forEach.call(body.querySelectorAll('.stt-sources a[title]'), function (a) { text += ' ' + a.getAttribute('title'); });
     }
@@ -603,4 +603,14 @@
     } else { window.addEventListener('resize', sizeRails); }
     sizeRails();
   }
+
+  // 14 Dec 2026: an entry's picture gets its address only when the entry is opened, so the page loads no pictures
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d.open || !d.querySelectorAll) return;
+    Array.prototype.forEach.call(d.querySelectorAll('img[data-src]'), function (im) {
+      im.src = im.getAttribute('data-src');
+      im.removeAttribute('data-src');
+    });
+  }, true);
 })();
