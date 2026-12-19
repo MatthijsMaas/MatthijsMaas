@@ -104,7 +104,7 @@
     var s = c.querySelector('summary'), body = c.querySelector('.stt-body'), text = s ? s.textContent : '';
     if (body) {
       var copy = body.cloneNode(true);
-      Array.prototype.forEach.call(copy.querySelectorAll('.stt-meta, .stt-sources'), function (m) { m.parentNode.removeChild(m); });
+      Array.prototype.forEach.call(copy.querySelectorAll('.stt-meta, .stt-sources, .stt-pic, .stt-pic-link'), function (m) { m.parentNode.removeChild(m); });
       text += ' ' + copy.textContent;
       Array.prototype.forEach.call(body.querySelectorAll('.stt-sources a[title]'), function (a) { text += ' ' + a.getAttribute('title'); });
     }
@@ -254,6 +254,14 @@
       p.classList.toggle('stt-hidden', !n);
       if (cnt) cnt.textContent = nShown(p) || (n ? '(' + n + ')' : 0);
       if (filtering && n && p.tagName === 'DETAILS') p.open = true;
+    });
+    // Groups inside an entry (19 Dec 2026) are shut. A search that matches words inside a group opens it; a group
+    // opened this way shuts again once the search no longer matches it. A group opened by hand stays as it is.
+    each('li.stt-group > details', function (g) {
+      if (g._text === undefined) g._text = plainQuotes(g.textContent.toLowerCase());
+      var hit = !!state.q && g._text.indexOf(state.q) !== -1;
+      if (hit && !g.open) { g.open = true; g._bySearch = true; }
+      else if (!hit && g._bySearch) { g.open = false; g._bySearch = false; }
     });
     shapeMatrix();
     each('.stt-matrix tr[data-cat]', function (r) { r.classList.toggle('on', r.dataset.cat === state.cat); });
@@ -603,4 +611,14 @@
     } else { window.addEventListener('resize', sizeRails); }
     sizeRails();
   }
+
+  // 14 Dec 2026: an entry's picture gets its address only when the entry is opened, so the page loads no pictures
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d.open || !d.querySelectorAll) return;
+    Array.prototype.forEach.call(d.querySelectorAll('img[data-src]'), function (im) {
+      im.src = im.getAttribute('data-src');
+      im.removeAttribute('data-src');
+    });
+  }, true);
 })();
