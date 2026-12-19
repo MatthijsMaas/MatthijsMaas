@@ -3,24 +3,24 @@
   "version": "0.2",
   "date": "2026-12-10",
   "updated": "2026-12-19",
-  "n_cases": 782,
-  "n_entries": 800,
-  "n_own": 398,
+  "n_cases": 786,
+  "n_entries": 804,
+  "n_own": 397,
   "n_core": 545,
   "n_fields": 18,
   "n_dated": 8,
-  "n_desk": 316,
-  "n_unchecked": 184,
-  "n_text_own": 455,
+  "n_desk": 320,
+  "n_unchecked": 183,
+  "n_text_own": 454,
   "n_text_rewritten": 39,
-  "n_text_ai": 288,
+  "n_text_ai": 293,
   "n_found_agents": 19,
-  "n_milaero": 428,
+  "n_milaero": 430,
   "n_reserve": 259,
-  "n_list": 1041,
-  "n_candidates": 579,
-  "n_reviewed": 479,
-  "edition": "2026-12-19T19:54Z"
+  "n_list": 1045,
+  "n_candidates": 580,
+  "n_reviewed": 484,
+  "edition": "2026-12-19T21:13Z"
  },
  "tiers": [
   {
@@ -224,7 +224,7 @@
   {
    "cat": "crushed",
    "name": "Unpursued ideas",
-   "total": 102,
+   "total": 100,
    "cells": [
     {
      "g": "land",
@@ -236,7 +236,7 @@
     },
     {
      "g": "civair",
-     "n": 4,
+     "n": 3,
      "full": "Civil aircraft",
      "side": "civ",
      "first": true,
@@ -316,11 +316,11 @@
     },
     {
      "g": "energy",
-     "n": 2,
+     "n": 1,
      "full": "Energy",
      "side": "civ",
      "first": true,
-     "d": 8
+     "d": 7
     },
     {
      "g": "computing",
@@ -397,7 +397,7 @@
   {
    "cat": "abandoned",
    "name": "Abandoned development",
-   "total": 110,
+   "total": 109,
    "cells": [
     {
      "g": "land",
@@ -425,7 +425,7 @@
     },
     {
      "g": "civspace",
-     "n": 22,
+     "n": 21,
      "full": "Civil space systems & exploration",
      "side": "civ",
      "first": true,
@@ -570,7 +570,7 @@
   {
    "cat": "devhell",
    "name": "Repeatedly abandoned developments",
-   "total": 65,
+   "total": 67,
    "cells": [
     {
      "g": "land",
@@ -582,7 +582,7 @@
     },
     {
      "g": "civair",
-     "n": 5,
+     "n": 6,
      "full": "Civil aircraft",
      "side": "civ",
      "first": true,
@@ -662,7 +662,7 @@
     },
     {
      "g": "energy",
-     "n": 10,
+     "n": 11,
      "full": "Energy",
      "side": "civ",
      "first": true,
@@ -743,7 +743,7 @@
   {
    "cat": "forlorn",
    "name": "Forlorn prototypes",
-   "total": 131,
+   "total": 132,
    "cells": [
     {
      "g": "land",
@@ -763,7 +763,7 @@
     },
     {
      "g": "milair",
-     "n": 20,
+     "n": 21,
      "full": "Military aircraft",
      "side": "mil",
      "first": false,
@@ -1781,11 +1781,11 @@
   {
    "cat": "falsedawn",
    "name": "False dawns",
-   "total": 63,
+   "total": 66,
    "cells": [
     {
      "g": "land",
-     "n": 7,
+     "n": 8,
      "full": "Transport & land vehicles",
      "side": "civ",
      "first": true,
@@ -1809,11 +1809,11 @@
     },
     {
      "g": "civspace",
-     "n": 4,
+     "n": 5,
      "full": "Civil space systems & exploration",
      "side": "civ",
      "first": true,
-     "d": 9
+     "d": 10
     },
     {
      "g": "milspace",
@@ -1865,11 +1865,11 @@
     },
     {
      "g": "weapons",
-     "n": 2,
+     "n": 3,
      "full": "Other weapons & military systems",
      "side": "mil",
      "first": false,
-     "d": 8
+     "d": 9
     },
     {
      "g": "energy",
@@ -2300,7 +2300,7 @@
   {
    "cat": "underpowered",
    "name": "Underpowered impact",
-   "total": 57,
+   "total": 58,
    "cells": [
     {
      "g": "land",
@@ -2432,11 +2432,11 @@
     },
     {
      "g": "health",
-     "n": 6,
+     "n": 7,
      "full": "Health, medicine & biotechnology",
      "side": "civ",
      "first": false,
-     "d": 10
+     "d": 11
     },
     {
      "g": "enviro",
@@ -3203,28 +3203,28 @@
      "key": "crushed",
      "name": "Unpursued ideas",
      "slug": "unpursued-ideas",
-     "count": 102,
+     "count": 100,
      "counted": true
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 110,
+     "count": 109,
      "counted": true
     },
     {
      "key": "devhell",
      "name": "Repeatedly abandoned developments",
      "slug": "repeatedly-abandoned-developments",
-     "count": 65,
+     "count": 67,
      "counted": true
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 131,
+     "count": 132,
      "counted": true
     },
     {
@@ -3257,7 +3257,7 @@
    "fold": true,
    "short": "stalled or set aside for a long time, then taken up after all",
    "claim": "Ideas and technologies that stalled, or were set aside, for a long time before they took off. They speak to the view that a delayed technology arrives in the end.",
-   "count": 85,
+   "count": 88,
    "cats": [
     {
      "key": "overhanging",
@@ -3277,7 +3277,7 @@
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 63,
+     "count": 66,
      "counted": true
     }
    ]
@@ -3289,7 +3289,7 @@
    "fold": true,
    "short": "announced with fanfare; hit a wall, or delivered far less",
    "claim": "Proposals announced with much fanfare that ran into fundamental limits, were mostly about the fanfare, or arrived with far less effect than promised. Not every proposed technology was a serious plan to build something, and advocates err too.",
-   "count": 106,
+   "count": 107,
    "cats": [
     {
      "key": "performative",
@@ -3309,7 +3309,7 @@
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 57,
+     "count": 58,
      "counted": true
     }
    ]
@@ -3362,7 +3362,7 @@
    "definition": "Seeds that were never planted: technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "definition_html": "Seeds that were never planted: technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "def_line": 156,
-   "count": 102,
+   "count": 100,
    "counted": true,
    "domains": [
     {
@@ -3377,8 +3377,7 @@
      "ids": [
       "STT-0025",
       "STT-0311",
-      "STT-0507",
-      "STT-0024"
+      "STT-0507"
      ]
     },
     {
@@ -3510,8 +3509,7 @@
     {
      "name": "Energy",
      "ids": [
-      "STT-0592",
-      "STT-0189"
+      "STT-0592"
      ]
     },
     {
@@ -3563,7 +3561,7 @@
    "definition": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "definition_html": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "def_line": 248,
-   "count": 110,
+   "count": 109,
    "counted": true,
    "domains": [
     {
@@ -3617,7 +3615,6 @@
       "STT-0778",
       "STT-0779",
       "STT-0780",
-      "STT-0087",
       "STT-0091"
      ]
     },
@@ -3790,7 +3787,7 @@
    "definition": "Technologies that have seen sustained, continuous and costly attempts for development for decades, none of which has (to date) been carried through. They differ from abandoned development in that the work keeps being taken up again, and there are often still active programs.",
    "definition_html": "Technologies that have seen sustained, continuous and costly attempts for development for decades, none of which has (to date) been carried through. They differ from abandoned development in that the work keeps being taken up again, and there are often still active programs.",
    "def_line": 756,
-   "count": 65,
+   "count": 67,
    "counted": true,
    "domains": [
     {
@@ -3806,6 +3803,7 @@
     {
      "name": "Civil aircraft",
      "ids": [
+      "STT-0024",
       "STT-0164",
       "STT-0166",
       "STT-0167",
@@ -3868,6 +3866,7 @@
      "ids": [
       "STT-0187",
       "STT-0188",
+      "STT-0189",
       "STT-0190",
       "STT-0193",
       "STT-0194",
@@ -3949,7 +3948,7 @@
    "definition": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "definition_html": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "def_line": 518,
-   "count": 131,
+   "count": 132,
    "counted": true,
    "domains": [
     {
@@ -4021,6 +4020,7 @@
       "STT-0630",
       "STT-0631",
       "STT-0034",
+      "STT-0830",
       "STT-0240",
       "STT-0241",
       "STT-0242",
@@ -4653,7 +4653,7 @@
    "definition": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "definition_html": "Technologies that had a ‘false dawn’, initially failing and then dwindling in obscurity for (often) decades, before they later found another opportunity and eventually gained more traction, in different circumstances.",
    "def_line": 1155,
-   "count": 63,
+   "count": 66,
    "counted": true,
    "domains": [
     {
@@ -4665,7 +4665,8 @@
       "STT-0511",
       "STT-0340",
       "STT-0712",
-      "STT-0811"
+      "STT-0811",
+      "STT-0831"
      ]
     },
     {
@@ -4686,6 +4687,7 @@
     {
      "name": "Civil space systems & space exploration",
      "ids": [
+      "STT-0087",
       "STT-0318",
       "STT-0316",
       "STT-0713",
@@ -4714,6 +4716,7 @@
      "name": "Other weapons & military systems",
      "ids": [
       "STT-0714",
+      "STT-0832",
       "STT-0320"
      ]
     },
@@ -4993,7 +4996,7 @@
    "definition": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "definition_html": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "def_line": 1056,
-   "count": 57,
+   "count": 58,
    "counted": true,
    "domains": [
     {
@@ -5114,6 +5117,12 @@
       "STT-0377",
       "STT-0378",
       "STT-0207"
+     ]
+    },
+    {
+     "name": "Biotechnology & synthetic biology",
+     "ids": [
+      "STT-0833"
      ]
     },
     {
@@ -5477,28 +5486,28 @@
      "key": "crushed",
      "name": "Unpursued ideas",
      "slug": "unpursued-ideas",
-     "count": 102,
+     "count": 100,
      "counted": true
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 110,
+     "count": 109,
      "counted": true
     },
     {
      "key": "devhell",
      "name": "Repeatedly abandoned developments",
      "slug": "repeatedly-abandoned-developments",
-     "count": 65,
+     "count": 67,
      "counted": true
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 131,
+     "count": 132,
      "counted": true
     },
     {
@@ -5546,7 +5555,7 @@
      "key": "falsedawn",
      "name": "False dawns",
      "slug": "false-dawns",
-     "count": 63,
+     "count": 66,
      "counted": true
     }
    ]
@@ -5573,7 +5582,7 @@
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 57,
+     "count": 58,
      "counted": true
     }
    ]
@@ -5820,27 +5829,6 @@
    "added_at": "",
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-19T19:50Z"
-  },
-  "STT-0024": {
-   "id": "STT-0024",
-   "kind": "own",
-   "cat": "crushed",
-   "dom": "Civil aircraft",
-   "group": "civair",
-   "title": "‘Flying wing’ jetliners",
-   "label": "Northrop YB-49 adaptation",
-   "qualifier": "",
-   "desc_html": "",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "Aerospace Projects Review <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1642\" title=\"Northrop\">1</a> <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=342\" title=\"Aerospace Projects Review\">2</a>, <a href=\"https://up-ship.com/blog/?p=5393\" title=\"YB-49 adaptation\">Up Ship (Scott Lowther)</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs (revised after a source check)",
-   "by_line": "Written by me, revised after a source check",
-   "reviewed": "2026-12-16",
-   "added_at": "",
-   "changed_at": "2026-12-16T11:00Z",
-   "reviewed_at": "2026-12-16T11:00Z"
   },
   "STT-0025": {
    "id": "STT-0025",
@@ -7750,27 +7738,6 @@
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": "2026-12-15T13:40Z"
   },
-  "STT-0189": {
-   "id": "STT-0189",
-   "kind": "own",
-   "cat": "crushed",
-   "dom": "Energy",
-   "group": "energy",
-   "title": "Supercritical light-water reactors",
-   "label": "Generation IV concept, in development since the 1990s",
-   "qualifier": "",
-   "desc_html": "A light-water reactor run above water’s critical point (22.1 MPa, 374 °C), which would be simpler and more efficient than a boiling-water reactor and borrows from supercritical coal plants. Designs have been developed since the 1990s as one of the Generation IV concepts; it remains a concept, and fuel cladding that withstands supercritical water under neutron radiation is still a research problem.",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Supercritical_water_reactor\" title=\"supercritical light-water reactors\">Wikipedia</a>",
-   "sel": "Matthijs",
-   "text_by": "AI draft (a note under his line), approved by Matthijs",
-   "by_line": "Selected by me; description drafted with AI, kept by me",
-   "reviewed": "2026-12-19",
-   "added_at": "",
-   "changed_at": "2026-12-19T19:50Z",
-   "reviewed_at": "2026-12-19T19:50Z"
-  },
   "STT-0067": {
    "id": "STT-0067",
    "kind": "own",
@@ -8337,27 +8304,6 @@
    "added_at": "",
    "changed_at": "2026-12-19T19:54Z",
    "reviewed_at": "2026-11-25T12:00Z"
-  },
-  "STT-0087": {
-   "id": "STT-0087",
-   "kind": "own",
-   "cat": "abandoned",
-   "dom": "Civil space systems & space exploration",
-   "group": "civspace",
-   "title": "‘Space tug’",
-   "label": "",
-   "qualifier": "",
-   "desc_html": "",
-   "subs_html": "",
-   "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Orbital_Maneuvering_Vehicle\" title=\"space tug\">Wikipedia</a>",
-   "sel": "Matthijs",
-   "text_by": "Matthijs",
-   "by_line": "Selected and written by me",
-   "reviewed": "",
-   "added_at": "",
-   "changed_at": "",
-   "reviewed_at": ""
   },
   "STT-0088": {
    "id": "STT-0088",
@@ -10360,6 +10306,27 @@
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": "2026-12-15T13:40Z"
   },
+  "STT-0024": {
+   "id": "STT-0024",
+   "kind": "own",
+   "cat": "devhell",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "‘Flying wing’ jetliners",
+   "label": "Northrop YB-49 adaptation",
+   "qualifier": "",
+   "desc_html": "Northrop’s plan to turn its B-49 flying-wing bomber into an airliner: patent drawings show the centre section extended aft for passengers and an observation lounge in the tail, and a promotional film of 1948 shows a mock-up of the cabin. The idea has returned since, as in a Northrop Grumman concept for NASA’s Environmentally Responsible Aviation programme, and no such airliner has been built.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1642\" title=\"Northrop\">Aerospace Projects Review</a>; <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=342\" title=\"Aerospace Projects Review\">Aerospace Projects Review, on the later concept</a>; <a href=\"https://up-ship.com/blog/?p=5393\" title=\"YB-49 adaptation\">Up Ship (Scott Lowther)</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft (a note under his line), approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, kept by me",
+   "reviewed": "2026-12-19",
+   "added_at": "",
+   "changed_at": "2026-12-19T21:13Z",
+   "reviewed_at": "2026-12-16T11:00Z"
+  },
   "STT-0164": {
    "id": "STT-0164",
    "kind": "own",
@@ -11031,6 +10998,27 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0189": {
+   "id": "STT-0189",
+   "kind": "own",
+   "cat": "devhell",
+   "dom": "Energy",
+   "group": "energy",
+   "title": "Supercritical light-water reactors",
+   "label": "Generation IV concept, in development since the 1990s",
+   "qualifier": "arguably",
+   "desc_html": "A light-water reactor run above water’s critical point (22.1 MPa, 374 °C), which would be simpler and more efficient than a boiling-water reactor and borrows from supercritical coal plants. Designs have been developed since the 1990s as one of the Generation IV concepts; it remains a concept, and fuel cladding that withstands supercritical water under neutron radiation is still a research problem.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Supercritical_water_reactor\" title=\"supercritical light-water reactors\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft (a note under his line), approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, kept by me",
+   "reviewed": "2026-12-19",
+   "added_at": "",
+   "changed_at": "2026-12-19T21:13Z",
+   "reviewed_at": "2026-12-19T19:50Z"
   },
   "STT-0190": {
    "id": "STT-0190",
@@ -12885,6 +12873,27 @@
    "when_est": false,
    "offered": "Bombers that need no airfields.",
    "offered_ai": true
+  },
+  "STT-0830": {
+   "id": "STT-0830",
+   "kind": "candidate",
+   "cat": "forlorn",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Kyushu J7W1 Shinden, a canard pusher interceptor",
+   "label": "Imperial Japanese Navy, 1943-1945; three flights in August 1945",
+   "qualifier": "",
+   "desc_html": "An interceptor with its wing at the tail, a small foreplane at the nose and a pusher propeller behind, designed by Masayoshi Tsuruno of the navy’s aviation research department to catch B-29 bombers at high speed and altitude. Tried first as the MXY6 glider in January 1944, it was ordered into production that year, at a planned 30 a month from Kyushu and 120 from Nakajima. The first prototype flew three times, on 3, 6 and 8 August 1945, for about 45 minutes in all; it rolled to the right under the engine’s torque and vibrated, and ground tests had shown it overheating. It was shipped to the United States in October 1945 and is kept, unrestored, by the Smithsonian, which shows its cockpit and foreplanes; the airframes left in Japan were destroyed after the surrender. A jet version, the J7W2, did not pass preliminary design.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://oldmachinepress.com/2020/05/20/kyushu-j7w1-shinden-interceptor-fighter/\" title=\"Kyushu J7W1 Shinden, a canard pusher interceptor\">Old Machine Press</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-19",
+   "added_at": "2026-12-19T21:13Z",
+   "changed_at": "2026-12-19T21:13Z",
+   "reviewed_at": "2026-12-19T21:13Z"
   },
   "STT-0249": {
    "id": "STT-0249",
@@ -17863,6 +17872,27 @@
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-19T19:50Z"
   },
+  "STT-0831": {
+   "id": "STT-0831",
+   "kind": "candidate",
+   "cat": "falsedawn",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "Electric trucks in city delivery fleets",
+   "label": "US cities, about 1900 to the 1920s; the last retired in 1947",
+   "qualifier": "",
+   "desc_html": "Battery trucks that department stores, breweries, express companies and electric utilities bought to replace horses on short city rounds, where they were often cheaper and more reliable than the gasoline trucks of the time. By a German battery maker’s optimistic count for the end of 1913, electrics were about 3% of the US passenger-car market but almost 23% of the commercial-vehicle fleet, and in 1914 39% of the trucks in metropolitan New York were electric; in 1912, though, forty companies owned 40% of them, and fleets of fewer than five gained nothing by them. From 1912 the Hartford electric utility let owners buy trucks without batteries and supplied charged ones at its garages, billed by the mile; by 1916 such schemes served 200 vehicles in eight more cities, but no standard battery service emerged. The First World War multiplied the output of gasoline trucks, from about 11,000 a year in 1911 to 335,000 in 1919, although most trucks still drove daily routes shorter than 29 miles. Commonwealth Edison of Chicago ran electric trucks through the 1920s and retired its last in 1947; the authors conclude that the electric truck prepared the way for motorisation but could not meet the demand for one universal vehicle. Basalla has cheaper gasoline delivery vehicles displacing them by the mid-1920s.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://muse.jhu.edu/article/33781\" title=\"Electric trucks in city delivery fleets\">Project MUSE</a>, <a href=\"https://www.cambridge.org/core/books/evolution-of-technology/72D7695EE9A2BAFB75EFE648D4222A03\" title=\"Basalla\">Cambridge University Press</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-19",
+   "added_at": "2026-12-19T21:13Z",
+   "changed_at": "2026-12-19T21:13Z",
+   "reviewed_at": "2026-12-19T21:13Z"
+  },
   "STT-0502": {
    "id": "STT-0502",
    "kind": "candidate",
@@ -17967,6 +17997,27 @@
    "added_at": "",
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": ""
+  },
+  "STT-0087": {
+   "id": "STT-0087",
+   "kind": "own",
+   "cat": "falsedawn",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "‘Space tug’",
+   "label": "NASA Orbital Maneuvering Vehicle, 1984-1990",
+   "qualifier": "",
+   "desc_html": "A ‘space tug’</p><p class=\"stt-desc-ai\">NASA’s Orbital Maneuvering Vehicle, a reusable, remotely controlled tug of the 1980s for moving payloads around the Space Shuttle and the planned space station. TRW won the development contract in June 1986, with a first flight planned for 1991. The estimated development cost rose from about $400 million to $736.5 million; NASA cut back the design in 1989 and terminated the programme in June 1990, and a General Accounting Office report of the following month found that NASA had no firm need for the vehicle.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Orbital_Maneuvering_Vehicle\" title=\"space tug\">Wikipedia</a>; <a href=\"https://gao.justia.com/national-aeronautics-and-space-administration/1990/7/space-transportation-nsiad-90-192\" title=\"GAO, July 1990 (Justia&#x27;s copy)\">GAO, July 1990 (Justia’s copy)</a>; <a href=\"https://www3.nasa.gov/audience/formedia/archives/MP_Archive_90.html\" title=\"NASA&#x27;s press releases of 1990\">NASA’s press releases of 1990</a>",
+   "sel": "Matthijs",
+   "text_by": "Matthijs (revised after a source check)",
+   "by_line": "Written by me, revised after a source check; second paragraph drafted with AI, kept by me",
+   "reviewed": "2026-12-19",
+   "added_at": "",
+   "changed_at": "2026-12-19T21:13Z",
+   "reviewed_at": "2026-12-19T21:13Z"
   },
   "STT-0317": {
    "id": "STT-0317",
@@ -18156,6 +18207,27 @@
    "added_at": "2026-12-15T13:40Z",
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": "2026-12-15T13:40Z"
+  },
+  "STT-0832": {
+   "id": "STT-0832",
+   "kind": "candidate",
+   "cat": "falsedawn",
+   "dom": "Other weapons & military systems",
+   "group": "weapons",
+   "title": "Earthquake bombs",
+   "label": "Wallis’s ten-ton proposal, early in the Second World War; Tallboy and Grand Slam; the US T-12 ‘Cloudmaker’, designed 1944, on the B-36 from 1949 to 1958",
+   "qualifier": "",
+   "desc_html": "Barnes Wallis’s proposal for a bomb of about ten tonnes, dropped from 40,000 feet, that would bury itself some 130 feet deep and wreck its target by shock through the ground. It needed a six-engined ‘Victory Bomber’ that the RAF did not have, and Wallis was then little known. The Tallboy and Grand Slam bombs that followed were smaller and were never dropped from above 25,000 feet; they were used against V-weapon sites, the battleship Tirpitz and U-boat pens. The larger idea lapsed when nuclear weapons made it unnecessary.",
+   "subs_html": "<ul><li>The T-12 ‘Cloudmaker’ earthquake bomb (‘United States, designed 1944; on the B-36 from 1949 to 1958’): a nose-hardened earthquake bomb of 43,600 lb (about 20 tonnes), with 18,000 lb of tritonal, made to go deep into the ground before it exploded, against bunkers and viaducts that ordinary bombs could not reach. It was designed in 1944 and produced from 1944 to 1948; a converted B-29 carried it in tests, and modified B-36 bombers carried it in service from 1949 until the B-36 was withdrawn in 1958. Deep-penetrating bombs went on after it: the GBU-28 of 1991 and the 30,000 lb Massive Ordnance Penetrator, reported ready in 2011 (Earthquake bomb).</li></ul>",
+   "notes_html": "",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/T-12_Cloudmaker\" title=\"The T-12 &#x27;Cloudmaker&#x27; earthquake bomb\">1</a> <a href=\"https://en.wikipedia.org/wiki/Earthquake_bomb\" title=\"Earthquake bomb\">2</a>, <a href=\"https://www.military-history.org/back-to-the-drawing-board/seismic-bomb.htm\" title=\"Wallis&#x27;s ten-ton earthquake bomb\">military-history.org</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-19",
+   "added_at": "2026-12-19T21:13Z",
+   "changed_at": "2026-12-19T21:13Z",
+   "reviewed_at": "2026-12-19T21:13Z"
   },
   "STT-0321": {
    "id": "STT-0321",
@@ -21125,6 +21197,29 @@
    "added_at": "",
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-19T19:50Z"
+  },
+  "STT-0833": {
+   "id": "STT-0833",
+   "kind": "candidate",
+   "cat": "underpowered",
+   "dom": "Biotechnology & synthetic biology",
+   "group": "health",
+   "title": "Standard biological parts",
+   "label": "the BioBricks standard, proposed by Tom Knight at MIT, 2003; replaced by newer assembly methods",
+   "qualifier": "",
+   "desc_html": "A standard for genetic parts with matching ends, so that any two parts could be joined and the product joined again, proposed by Tom Knight in 2003 (<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4853029/\">Sands and Brent, 2016</a>); iGEM keeps a database of such parts. Variants followed, among them BglBricks and three-antibiotic assembly (2011), but by 2016 brick methods needed too much editing for constructions above 30 kbp and suited only laboratories with large libraries of defined parts. By a review of standards in 2020, advances in cloning and DNA synthesis have replaced BioBricks, and many early developments of the field never left the innovator stage.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4853029/\" title=\"Sands and Brent, 2016\">Sands and Brent, 2016</a> (NCBI); <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7202200/\" title=\"Standard biological parts (BioBricks)\">NCBI</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-19",
+   "added_at": "2026-12-19T21:13Z",
+   "changed_at": "2026-12-19T21:13Z",
+   "reviewed_at": "2026-12-19T21:13Z",
+   "offered": "Genetic parts made to a common standard, so that new biological functions could be assembled from a catalogue.",
+   "offered_ai": true
   },
   "STT-0711": {
    "id": "STT-0711",
