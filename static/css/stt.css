@@ -124,6 +124,15 @@ p.stt-catnone { grid-column: 1; grid-row: 2; width: auto; margin: 0.5rem 0 0; fo
 .stt-body p, .stt-body ul { font-size: 1.2rem; line-height: 1.65; margin: 0.2rem 0; width: auto; }
 .stt-body ul { padding-left: 1.2rem; }
 .stt-body li { margin: 0.2rem 0; }
+/* Groups inside an entry (19 Dec 2026): a sub-item that holds a list of its own. Where the list is long the export
+   writes the sub-item as a fold-out, shut until opened: its name, the number under it, and what the name means. */
+.stt-body ul ul { margin: 0.1rem 0 0.3rem; }
+.stt-body li.stt-group { list-style: none; margin-left: -1.2rem; }
+.stt-case li.stt-group > details > summary { font-size: inherit; line-height: inherit; margin-left: 1.2rem; padding-left: 0; text-indent: 0; list-style-position: outside; }
+.stt-case li.stt-group > details > summary:hover .stt-group-name { color: var(--stt-accent); }
+.stt-group-name { font-variant-caps: small-caps; letter-spacing: 0.02em; }
+.stt-group-n { color: var(--stt-faint); }
+.stt-body li.stt-group > details > ul { padding-left: 2.4rem; }
 .stt-body p.stt-meta { font-size: 0.98rem; line-height: 1.45; opacity: 0.8; margin: 0.15rem 0 0.1rem; }
 /* 11 Dec 2026: the sources stand under the entry's text, in the main column; authorship, review and ID go to the margin */
 .stt-body p.stt-sources { font-size: 0.98rem; line-height: 1.45; opacity: 0.8; margin: 0.45rem 0 0; }
@@ -393,6 +402,9 @@ a.button.stt-pdf-all { text-decoration: none; background: none; text-shadow: non
   .stt-case details > summary { list-style: none; margin-left: 0; font-size: 1.15rem; line-height: 1.45; }
   .stt-case details > summary::-webkit-details-marker { display: none; }
   .stt-case details > summary::marker { content: ""; }
+  .stt-body li.stt-group { margin-left: 0; list-style: disc; }
+  .stt-case li.stt-group > details > summary { display: block; margin-left: 0; font-size: inherit; line-height: inherit; }
+  .stt-body li.stt-group > details > ul { padding-left: 1.2rem; }
   .stt-newdot { display: none !important; }
   .stt-body { padding-left: 3mm; border-left: 0.6px solid #ccc; }
   .stt-body p, .stt-body li { width: auto; font-size: 1.05rem; line-height: 1.4; }
@@ -493,3 +505,17 @@ article.stt.stt-chrono .stt-offered { margin-left: 4.4rem; }
 .stt-method-body blockquote { margin: 0.6rem 0 0.6rem 0.2rem; padding: 0 0 0 0.7rem; border-left: 2px solid var(--stt-rule); font-style: italic; }
 .stt-methods > .stt-methods-back:last-child { margin: 2.4rem 0 1rem; padding-top: 0.6rem; border-top: 1px solid var(--stt-rule); }
 @media (max-width: 760px) { .stt-methods-toc ol { columns: 1; } }
+
+/* ---- Pictures (18 Dec 2026): at most one per entry; loaded only when the entry is opened ---- */
+.stt-text::after { content: ""; display: block; clear: both; }
+.stt-pic { float: right; width: 42%; max-width: 15.5rem; margin: 0.3rem 0 0.6rem 1.1rem; padding: 0; }
+.stt-pic > a { display: block; }
+.stt-pic img { display: block; width: 100%; height: auto; background: var(--stt-wash); border-radius: 2px; }
+.stt-pic figcaption { float: none; clear: none; position: static; max-width: none; width: auto; margin: 0.3rem 0 0; font-size: 0.8rem; line-height: 1.35; color: var(--stt-faint); }
+.stt-pic figcaption a, .stt-pic-link a { color: inherit; }
+p.stt-pic-link { margin: 0.3rem 0 0; font-size: 0.92rem; color: var(--stt-faint); }
+/* a diagram: the full width of the text, above it; drawn on white, so it keeps a white ground in dark mode */
+.stt-pic.stt-pic-wide { float: none; width: 100%; max-width: 44rem; margin: 0.4rem 0 0.9rem; }
+.stt-pic.stt-pic-wide img { background: #fff; border: 1px solid var(--stt-rule); }
+@media (max-width: 640px) { .stt-pic { float: none; width: 100%; max-width: 24rem; margin: 0.35rem 0 0.75rem; } }
+@media print { .stt-pic, p.stt-pic-link { display: none !important; } }
