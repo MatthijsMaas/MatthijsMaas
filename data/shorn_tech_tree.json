@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "0.2",
-  "date": "2026-12-10",
+  "version": "0.3",
+  "date": "2026-12-23",
   "updated": "2026-12-23",
   "n_cases": 808,
   "n_entries": 826,
@@ -20,7 +20,7 @@
   "n_list": 1044,
   "n_candidates": 547,
   "n_reviewed": 600,
-  "edition": "2026-12-23T11:01Z"
+  "edition": "2026-12-23T11:13Z"
  },
  "tiers": [
   {
@@ -12596,7 +12596,7 @@
    "desc_html": "Early-1960s Hughes concept for a hot-cycle ‘Helibus’: rotors driven by turbojet exhaust, no tail rotor, a door for each row of seats.",
    "subs_html": "<ul><li>Civilian V/STOL: ramjet helicopters (using tip jets in their rotor blades, rather than axial engines, to spin their blades)</li><li>Hughes XH-17 ‘Flying Crane’, a tip-jet heavy-lift helicopter (‘Kellett, then Hughes, for the US Air Force, 1946-1955; first flight 1952’): a heavy-lift helicopter for the US Air Force, meant to carry a 10,000 lb load, whose two-blade rotor of 130 ft, the largest ever used, was driven by air from its engines’ compressors expelled through burners at the blade tips. Kellett received the design contract in May 1946; Hughes bought the project and resumed work in March 1949, and it first flew on 16 September 1952. The rotor burners used so much fuel that its range was put at about 40 miles, they could be heard about 8 miles away, and the blades had a short fatigue life. In December 1952 the Air Force chose to spend its money on jet fighters and bombers, the Army declined to take it over, and on 17 August 1953 the Air Force cancelled it and its larger successor, the XH-28; test flights ended in December 1955, when the blades reached the end of their fatigue life, and the aircraft was scrapped.</li></ul>",
    "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">Check note</span> Tip jets did reach series production, though with compressed air rather than ramjets: 178 Sud-Ouest Djinn light helicopters, whose rotors were driven by air blown from the blade tips, were built in the 1950s, mainly for the French and West German armies (<a href=\"https://en.wikipedia.org/wiki/SNCASO_SO.1221_Djinn\">Wikipedia, ‘SNCASO SO.1221 Djinn’</a>).</p>",
-   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2998\" title=\"Civil-transport heavy helicopter\">Aerospace Projects Review</a>, Wikipedia <a href=\"https://en.wikipedia.org/wiki/Tip_jet\" title=\"tip jets\">1</a> <a href=\"https://en.wikipedia.org/wiki/SNCASO_SO.1221_Djinn\" title=\"Wikipedia, &#x27;SNCASO SO.1221 Djinn&#x27;\">2</a>, <a href=\"https://oldmachinepress.com/2018/11/20/hughes-kellett-xh-17-heavy-lift-helicopter/\" title=\"Hughes XH-17 &#x27;Flying Crane&#x27;, a tip-jet heavy-lift helicopter\">Old Machine Press</a>, <a href=\"https://en.wikipedia.org/wiki/LTV_XC-142\" title=\"LTV XC-142\">Wikipedia, LTV XC-142</a>",
+   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2998\" title=\"Civil-transport heavy helicopter\">Aerospace Projects Review</a>, Wikipedia <a href=\"https://en.wikipedia.org/wiki/Tip_jet\" title=\"tip jets\">1</a> <a href=\"https://en.wikipedia.org/wiki/SNCASO_SO.1221_Djinn\" title=\"Wikipedia, &#x27;SNCASO SO.1221 Djinn&#x27;\">2</a>, <a href=\"https://oldmachinepress.com/2018/11/20/hughes-kellett-xh-17-heavy-lift-helicopter/\" title=\"Hughes XH-17 &#x27;Flying Crane&#x27;, a tip-jet heavy-lift helicopter\">Old Machine Press</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs, from an AI draft",
    "by_line": "Selected by me; description by me, from an AI draft",
@@ -12680,13 +12680,13 @@
    "desc_html": "",
    "subs_html": "",
    "notes_html": "",
-   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Fairey_Rotodyne\" title=\"compound gyroplanes\">Wikipedia</a>; <a href=\"https://en.wikipedia.org/wiki/LTV_XC-142\" title=\"LTV XC-142\">Wikipedia, LTV XC-142</a>",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Fairey_Rotodyne\" title=\"compound gyroplanes\">Wikipedia</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs (split by Claude)",
    "by_line": "Written by me; split into its own entry by Claude, approved by me",
    "reviewed": "2026-12-03",
    "added_at": "2026-12-04T10:26Z",
-   "changed_at": "2026-12-23T11:01Z",
+   "changed_at": "2026-12-23T11:13Z",
    "reviewed_at": "2026-12-04T10:26Z"
   },
   "STT-0787": {
@@ -15347,7 +15347,7 @@
    "desc_html": "Civilian V/STOL: regular autogyros",
    "subs_html": "<ul><li>Autogyro eclipsed by the helicopter, later revived (‘Juan de la Cierva C-4 Autogiro (1923); autogyro decline from WWII; ultralight revival’): Rotorcraft with an unpowered, autorotating rotor, invented by Juan de la Cierva, whose C-4 Autogiro first flew in January 1923. Helicopters displaced it after World War Two government funding of helicopter development; interest later revived, chiefly in the ultralight market.</li></ul>",
    "notes_html": "<p class=\"stt-note\"><span class=\"stt-note-tag\">Check note</span> Built in series in the 1930s: 143 production Cierva C.30s were built under licence by Avro, Lioré-et-Olivier and Focke-Wulf from 1934, more than any other pre-war autogyro (<a href=\"https://en.wikipedia.org/wiki/Cierva_C.30\">Wikipedia, ‘Cierva C.30’</a>).</p>",
-   "sources_html": "<a href=\"https://archive.org/details/aerodigest2019unse/page/n179/mode/2up\" title=\"regular\">Internet Archive</a>; Wikipedia <a href=\"https://en.wikipedia.org/wiki/Wilford_Gyroplane\" title=\"autogyros\">1</a> <a href=\"https://en.wikipedia.org/wiki/Cierva_C.30\" title=\"Wikipedia, &#x27;Cierva C.30&#x27;\">2</a>; <a href=\"https://stripe.press/book/where-is-my-flying-car\" title=\"Hall, Where Is My Flying Car?\">Hall, Where Is My Flying Car?</a>; <a href=\"https://www.buildagyrocopter.com/windryder-rotorplane-speed-with-style/\" title=\"Autogyro eclipsed by the helicopter, later revived\">buildagyrocopter.com</a>; <a href=\"https://en.wikipedia.org/wiki/LTV_XC-142\" title=\"LTV XC-142\">Wikipedia, LTV XC-142</a>",
+   "sources_html": "<a href=\"https://archive.org/details/aerodigest2019unse/page/n179/mode/2up\" title=\"regular\">Internet Archive</a>; Wikipedia <a href=\"https://en.wikipedia.org/wiki/Wilford_Gyroplane\" title=\"autogyros\">1</a> <a href=\"https://en.wikipedia.org/wiki/Cierva_C.30\" title=\"Wikipedia, &#x27;Cierva C.30&#x27;\">2</a>; <a href=\"https://stripe.press/book/where-is-my-flying-car\" title=\"Hall, Where Is My Flying Car?\">Hall, Where Is My Flying Car?</a>; <a href=\"https://www.buildagyrocopter.com/windryder-rotorplane-speed-with-style/\" title=\"Autogyro eclipsed by the helicopter, later revived\">buildagyrocopter.com</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs (split by Claude)",
    "by_line": "Written by me; split into its own entry by Claude, approved by me",
@@ -18746,7 +18746,7 @@
    "desc_html": "VTOL aircraft using a tilt-rotor design; it took 70 years across numerous rejected proposals and abandoned attempts, because of inadequate financial backing, the onset of WWII, contingent accidents, and institutional opposition, before reaching limited mass production with the V-22 Osprey after three contested decades, which continues to have a mixed safety record.",
    "subs_html": "<ul><li>Military tiltrotor transport with protracted development (‘Bell Boeing V-22 Osprey (JVX programme), 1981–2007’): The V-22 Osprey, the first production tiltrotor, began under the 1981 JVX programme and first flew in 1989 but was fielded only in 2007. Delays came from cost growth from $2.5 billion to a projected $30 billion, Cheney’s 1989–1992 defunding attempts, prototype crashes and redesigns.</li><li>Forward-firing gun and missile armament for tiltrotor (‘V-22 nose gun / fuselage weapons pylon tests, 2014–2019’): Forward-firing armament for the V-22: a front-fuselage pylon for rockets and missiles, and a nose gun linked to a helmet-mounted sight, sought by the USMC and USAF. Bell Boeing self-funded firing tests in November 2014. By 2019 the USMC chose IDWS upgrades instead.</li></ul>",
    "notes_html": "",
-   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Canadair_CL-84_Dynavert\" title=\"VTOL\">1</a> <a href=\"https://en.wikipedia.org/wiki/SNECMA_Col%C3%A9opt%C3%A8re\" title=\"aircraft\">2</a> <a href=\"https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey\" title=\"Military tiltrotor transport with protracted development\">3</a>; <a href=\"https://en.wikipedia.org/wiki/V/STOL\" title=\"Wikipedia, V/STOL\">Wikipedia, V/STOL</a>; Aerospace Projects Review <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=220\" title=\"across\">1</a> <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=4817\" title=\"numerous\">2</a> <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=5157\" title=\"proposals\">3</a>; <a href=\"https://www.aahs-online.org/pubs/journals/files/632083.pdf\" title=\"abandoned attempts\">aahs-online.org</a>; <a href=\"https://www.amazon.com/Dream-Machine-Untold-History-Notorious/dp/1416562958\" title=\"three contested decades\">Amazon (book)</a>; <a href=\"http://ap.org/news-highlights/spotlights/2024/the-ospreys-safety-issues-spiked-over-five-years-and-caused-deaths-pilots-still-want-to-fly-it/\" title=\"mixed\">ap.org</a>",
+   "sources_html": "Wikipedia <a href=\"https://en.wikipedia.org/wiki/Canadair_CL-84_Dynavert\" title=\"VTOL\">1</a> <a href=\"https://en.wikipedia.org/wiki/SNECMA_Col%C3%A9opt%C3%A8re\" title=\"aircraft\">2</a> <a href=\"https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey\" title=\"Military tiltrotor transport with protracted development\">3</a>; <a href=\"https://en.wikipedia.org/wiki/V/STOL\" title=\"Wikipedia, V/STOL\">Wikipedia, V/STOL</a>; Aerospace Projects Review <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=220\" title=\"across\">1</a> <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=4817\" title=\"numerous\">2</a> <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=5157\" title=\"proposals\">3</a>; <a href=\"https://www.aahs-online.org/pubs/journals/files/632083.pdf\" title=\"abandoned attempts\">aahs-online.org</a>; <a href=\"https://www.amazon.com/Dream-Machine-Untold-History-Notorious/dp/1416562958\" title=\"three contested decades\">Amazon (book)</a>; <a href=\"http://ap.org/news-highlights/spotlights/2024/the-ospreys-safety-issues-spiked-over-five-years-and-caused-deaths-pilots-still-want-to-fly-it/\" title=\"mixed\">ap.org</a>; <a href=\"https://en.wikipedia.org/wiki/LTV_XC-142\" title=\"LTV XC-142\">Wikipedia, LTV XC-142</a>",
    "sel": "Matthijs",
    "text_by": "Matthijs",
    "by_line": "Selected and written by me",
