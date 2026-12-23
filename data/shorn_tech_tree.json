@@ -3,24 +3,24 @@
   "version": "0.3",
   "date": "2026-12-23",
   "updated": "2026-12-23",
-  "n_cases": 808,
-  "n_entries": 826,
+  "n_cases": 837,
+  "n_entries": 857,
   "n_own": 308,
-  "n_core": 558,
-  "n_fields": 18,
+  "n_core": 584,
+  "n_fields": 20,
   "n_dated": 156,
   "n_desk": 335,
   "n_unchecked": 113,
   "n_text_own": 358,
   "n_text_rewritten": 39,
-  "n_text_ai": 411,
+  "n_text_ai": 440,
   "n_found_agents": 24,
-  "n_milaero": 434,
-  "n_reserve": 236,
+  "n_milaero": 457,
+  "n_reserve": 207,
   "n_list": 1044,
   "n_candidates": 547,
-  "n_reviewed": 600,
-  "edition": "2026-12-23T11:13Z"
+  "n_reviewed": 629,
+  "edition": "2026-12-23T12:21Z"
  },
  "tiers": [
   {
@@ -224,7 +224,7 @@
   {
    "cat": "crushed",
    "name": "Unpursued ideas",
-   "total": 98,
+   "total": 99,
    "cells": [
     {
      "g": "land",
@@ -252,7 +252,7 @@
     },
     {
      "g": "civspace",
-     "n": 20,
+     "n": 21,
      "full": "Civil space systems & exploration",
      "side": "civ",
      "first": true,
@@ -397,7 +397,7 @@
   {
    "cat": "abandoned",
    "name": "Abandoned development",
-   "total": 112,
+   "total": 121,
    "cells": [
     {
      "g": "land",
@@ -409,27 +409,27 @@
     },
     {
      "g": "civair",
-     "n": 8,
+     "n": 10,
      "full": "Civil aircraft",
      "side": "civ",
      "first": true,
-     "d": 11
-    },
-    {
-     "g": "milair",
-     "n": 9,
-     "full": "Military aircraft",
-     "side": "mil",
-     "first": false,
      "d": 12
     },
     {
+     "g": "milair",
+     "n": 11,
+     "full": "Military aircraft",
+     "side": "mil",
+     "first": false,
+     "d": 13
+    },
+    {
      "g": "civspace",
-     "n": 24,
+     "n": 26,
      "full": "Civil space systems & exploration",
      "side": "civ",
      "first": true,
-     "d": 16
+     "d": 17
     },
     {
      "g": "milspace",
@@ -449,7 +449,7 @@
     },
     {
      "g": "naval",
-     "n": 9,
+     "n": 10,
      "full": "Naval (military)",
      "side": "mil",
      "first": false,
@@ -481,11 +481,11 @@
     },
     {
      "g": "weapons",
-     "n": 10,
+     "n": 11,
      "full": "Other weapons & military systems",
      "side": "mil",
      "first": false,
-     "d": 12
+     "d": 13
     },
     {
      "g": "energy",
@@ -497,11 +497,11 @@
     },
     {
      "g": "computing",
-     "n": 5,
+     "n": 6,
      "full": "Computing, digital & communications",
      "side": "civ",
      "first": false,
-     "d": 10
+     "d": 11
     },
     {
      "g": "build",
@@ -570,7 +570,7 @@
   {
    "cat": "devhell",
    "name": "Repeatedly abandoned developments",
-   "total": 67,
+   "total": 71,
    "cells": [
     {
      "g": "land",
@@ -582,7 +582,7 @@
     },
     {
      "g": "civair",
-     "n": 7,
+     "n": 8,
      "full": "Civil aircraft",
      "side": "civ",
      "first": true,
@@ -598,7 +598,7 @@
     },
     {
      "g": "civspace",
-     "n": 13,
+     "n": 14,
      "full": "Civil space systems & exploration",
      "side": "civ",
      "first": true,
@@ -606,11 +606,11 @@
     },
     {
      "g": "milspace",
-     "n": 2,
+     "n": 3,
      "full": "Military space systems",
      "side": "mil",
      "first": false,
-     "d": 8
+     "d": 9
     },
     {
      "g": "maritime",
@@ -646,11 +646,11 @@
     },
     {
      "g": "intel",
-     "n": 0,
+     "n": 1,
      "full": "Surveillance, intelligence & espionage",
      "side": "mil",
      "first": false,
-     "d": 0
+     "d": 7
     },
     {
      "g": "weapons",
@@ -743,11 +743,11 @@
   {
    "cat": "forlorn",
    "name": "Forlorn prototypes",
-   "total": 135,
+   "total": 143,
    "cells": [
     {
      "g": "land",
-     "n": 18,
+     "n": 19,
      "full": "Transport & land vehicles",
      "side": "civ",
      "first": true,
@@ -755,7 +755,7 @@
     },
     {
      "g": "civair",
-     "n": 22,
+     "n": 23,
      "full": "Civil aircraft",
      "side": "civ",
      "first": true,
@@ -763,19 +763,19 @@
     },
     {
      "g": "milair",
-     "n": 22,
+     "n": 27,
      "full": "Military aircraft",
      "side": "mil",
      "first": false,
-     "d": 16
+     "d": 17
     },
     {
      "g": "civspace",
-     "n": 5,
+     "n": 6,
      "full": "Civil space systems & exploration",
      "side": "civ",
      "first": true,
-     "d": 10
+     "d": 11
     },
     {
      "g": "milspace",
@@ -916,7 +916,7 @@
   {
    "cat": "withered",
    "name": "Withdrawn technologies",
-   "total": 133,
+   "total": 137,
    "cells": [
     {
      "g": "land",
@@ -968,11 +968,11 @@
     },
     {
      "g": "naval",
-     "n": 8,
+     "n": 9,
      "full": "Naval (military)",
      "side": "mil",
      "first": false,
-     "d": 11
+     "d": 12
     },
     {
      "g": "nuclear",
@@ -1000,7 +1000,7 @@
     },
     {
      "g": "weapons",
-     "n": 12,
+     "n": 13,
      "full": "Other weapons & military systems",
      "side": "mil",
      "first": false,
@@ -1016,7 +1016,7 @@
     },
     {
      "g": "computing",
-     "n": 12,
+     "n": 14,
      "full": "Computing, digital & communications",
      "side": "civ",
      "first": false,
@@ -2127,7 +2127,7 @@
   {
    "cat": "deadends",
    "name": "Dead ends and science fictions",
-   "total": 19,
+   "total": 20,
    "cells": [
     {
      "g": "land",
@@ -2211,11 +2211,11 @@
     },
     {
      "g": "weapons",
-     "n": 3,
+     "n": 4,
      "full": "Other weapons & military systems",
      "side": "mil",
      "first": false,
-     "d": 9
+     "d": 10
     },
     {
      "g": "energy",
@@ -2300,11 +2300,11 @@
   {
    "cat": "underpowered",
    "name": "Underpowered impact",
-   "total": 56,
+   "total": 58,
    "cells": [
     {
      "g": "land",
-     "n": 6,
+     "n": 7,
      "full": "Transport & land vehicles",
      "side": "civ",
      "first": true,
@@ -2416,11 +2416,11 @@
     },
     {
      "g": "industry",
-     "n": 1,
+     "n": 2,
      "full": "Industrial, manufacturing & materials",
      "side": "civ",
      "first": false,
-     "d": 7
+     "d": 8
     },
     {
      "g": "agri",
@@ -2473,7 +2473,7 @@
   {
    "cat": "darkmatter",
    "name": "Depressed innovation fields",
-   "total": 18,
+   "total": 20,
    "cells": [
     {
      "g": "land",
@@ -2485,11 +2485,11 @@
     },
     {
      "g": "civair",
-     "n": 1,
+     "n": 2,
      "full": "Civil aircraft",
      "side": "civ",
      "first": true,
-     "d": 7
+     "d": 8
     },
     {
      "g": "milair",
@@ -2605,7 +2605,7 @@
     },
     {
      "g": "health",
-     "n": 4,
+     "n": 5,
      "full": "Health, medicine & biotechnology",
      "side": "civ",
      "first": false,
@@ -3197,41 +3197,41 @@
    "fold": false,
    "short": "given up: the core cases, roughly in order of how far each got",
    "claim": "Technologies that were proposed, developed, built or used, and then given up. These make the strongest case that where technology ends up is not inevitable. Roughly in order of how far each got.",
-   "count": 558,
+   "count": 584,
    "cats": [
     {
      "key": "crushed",
      "name": "Unpursued ideas",
      "slug": "unpursued-ideas",
-     "count": 98,
+     "count": 99,
      "counted": true
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 112,
+     "count": 121,
      "counted": true
     },
     {
      "key": "devhell",
      "name": "Repeatedly abandoned developments",
      "slug": "repeatedly-abandoned-developments",
-     "count": 67,
+     "count": 71,
      "counted": true
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 135,
+     "count": 143,
      "counted": true
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 133,
+     "count": 137,
      "counted": true
     },
     {
@@ -3289,7 +3289,7 @@
    "fold": true,
    "short": "announced with fanfare; hit a wall, or delivered far less",
    "claim": "Proposals announced with much fanfare that ran into fundamental limits, were mostly about the fanfare, or arrived with far less effect than promised. Not every proposed technology was a serious plan to build something, and advocates err too.",
-   "count": 106,
+   "count": 109,
    "cats": [
     {
      "key": "performative",
@@ -3302,14 +3302,14 @@
      "key": "deadends",
      "name": "Dead ends and science fictions",
      "slug": "dead-ends-and-science-fictions",
-     "count": 19,
+     "count": 20,
      "counted": true
     },
     {
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 56,
+     "count": 58,
      "counted": true
     }
    ]
@@ -3327,7 +3327,7 @@
      "key": "darkmatter",
      "name": "Depressed innovation fields",
      "slug": "depressed-innovation-fields",
-     "count": 18,
+     "count": 20,
      "counted": false
     },
     {
@@ -3362,7 +3362,7 @@
    "definition": "Seeds that were never planted: technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "definition_html": "Seeds that were never planted: technologies that were proposed, theorized, and/or considered, and appeared within the competence of the developing actor, but which were never ultimately funded or pursued.",
    "def_line": 156,
-   "count": 98,
+   "count": 99,
    "counted": true,
    "domains": [
     {
@@ -3421,6 +3421,7 @@
       "STT-0583",
       "STT-0176",
       "STT-0773",
+      "STT-0861",
       "STT-0553"
      ]
     },
@@ -3559,7 +3560,7 @@
    "definition": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "definition_html": "Technologies that were researched and developed, sometimes at very large sunk costs, before being abandoned for reasons ranging from the technical to the political to budgetary.",
    "def_line": 248,
-   "count": 112,
+   "count": 121,
    "counted": true,
    "domains": [
     {
@@ -3568,8 +3569,10 @@
       "STT-0070",
       "STT-0071",
       "STT-0072",
+      "STT-0862",
       "STT-0073",
       "STT-0078",
+      "STT-0863",
       "STT-0593",
       "STT-0594",
       "STT-0777"
@@ -3584,6 +3587,8 @@
       "STT-0080",
       "STT-0081",
       "STT-0082",
+      "STT-0864",
+      "STT-0865",
       "STT-0084",
       "STT-0113",
       "STT-0595"
@@ -3600,7 +3605,9 @@
       "STT-0092",
       "STT-0094",
       "STT-0095",
+      "STT-0866",
       "STT-0596",
+      "STT-0867",
       "STT-0097",
       "STT-0098",
       "STT-0503",
@@ -3638,6 +3645,7 @@
       "STT-0119",
       "STT-0609",
       "STT-0120",
+      "STT-0868",
       "STT-0121",
       "STT-0610",
       "STT-0611",
@@ -3695,6 +3703,7 @@
       "STT-0129",
       "STT-0131",
       "STT-0132",
+      "STT-0869",
       "STT-0781"
      ]
     },
@@ -3709,6 +3718,7 @@
      "name": "Computing, digital & communications",
      "ids": [
       "STT-0137",
+      "STT-0870",
       "STT-0614",
       "STT-0615",
       "STT-0782",
@@ -3788,7 +3798,7 @@
    "definition": "Technologies that have seen sustained, continuous and costly attempts for development for decades, none of which has (to date) been carried through. They differ from abandoned development in that the work keeps being taken up again, and there are often still active programs.",
    "definition_html": "Technologies that have seen sustained, continuous and costly attempts for development for decades, none of which has (to date) been carried through. They differ from abandoned development in that the work keeps being taken up again, and there are often still active programs.",
    "def_line": 756,
-   "count": 67,
+   "count": 71,
    "counted": true,
    "domains": [
     {
@@ -3808,6 +3818,7 @@
       "STT-0166",
       "STT-0167",
       "STT-0168",
+      "STT-0880",
       "STT-0644",
       "STT-0024",
       "STT-0399"
@@ -3836,20 +3847,28 @@
       "STT-0499",
       "STT-0552",
       "STT-0500",
-      "STT-0144"
+      "STT-0144",
+      "STT-0881"
      ]
     },
     {
      "name": "Military space systems",
      "ids": [
       "STT-0181",
-      "STT-0554"
+      "STT-0554",
+      "STT-0882"
      ]
     },
     {
      "name": "Civil maritime",
      "ids": [
       "STT-0182"
+     ]
+    },
+    {
+     "name": "Surveillance, intelligence & espionage",
+     "ids": [
+      "STT-0883"
      ]
     },
     {
@@ -3949,7 +3968,7 @@
    "definition": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "definition_html": "Technologies that reached a functioning prototype, before being scrapped, never seeing full production and use.",
    "def_line": 518,
-   "count": 135,
+   "count": 143,
    "counted": true,
    "domains": [
     {
@@ -3961,6 +3980,7 @@
       "STT-0215",
       "STT-0217",
       "STT-0218",
+      "STT-0871",
       "STT-0219",
       "STT-0509",
       "STT-0620",
@@ -3990,6 +4010,7 @@
       "STT-0231",
       "STT-0233",
       "STT-0234",
+      "STT-0872",
       "STT-0083",
       "STT-0623",
       "STT-0624",
@@ -4015,10 +4036,15 @@
       "STT-0245",
       "STT-0246",
       "STT-0247",
+      "STT-0873",
+      "STT-0874",
+      "STT-0875",
+      "STT-0876",
       "STT-0236",
       "STT-0235",
       "STT-0225",
       "STT-0626",
+      "STT-0877",
       "STT-0627",
       "STT-0628",
       "STT-0629",
@@ -4036,7 +4062,8 @@
       "STT-0250",
       "STT-0632",
       "STT-0559",
-      "STT-0560"
+      "STT-0560",
+      "STT-0878"
      ]
     },
     {
@@ -4196,7 +4223,7 @@
    "definition": "Technologies that saw only (very) limited societal adoption or deployment before being (almost or entirely) phased out, without being replaced by a successor technology that obviously outperforms them.",
    "definition_html": "Technologies that saw only (very) limited societal adoption or deployment before being (almost or entirely) phased out, without being replaced by a successor technology that obviously outperforms them.",
    "def_line": 871,
-   "count": 133,
+   "count": 137,
    "counted": true,
    "domains": [
     {
@@ -4274,6 +4301,7 @@
       "STT-0417",
       "STT-0418",
       "STT-0419",
+      "STT-0884",
       "STT-0658",
       "STT-0659",
       "STT-0842"
@@ -4317,6 +4345,7 @@
       "STT-0662",
       "STT-0125",
       "STT-0801",
+      "STT-0885",
       "STT-0432"
      ]
     },
@@ -4344,6 +4373,8 @@
       "STT-0802",
       "STT-0362",
       "STT-0366",
+      "STT-0886",
+      "STT-0887",
       "STT-0844",
       "STT-0845",
       "STT-0846"
@@ -4945,7 +4976,7 @@
    "definition": "Technologies that were (once or even today) fervently pursued and sincerely expected, but which elude us to date, because they are based on scientific assumptions that are today overwhelmingly held to be incorrect or implausible (e.g. they violate the known laws of physics, or their main mechanisms have never been observed).",
    "definition_html": "Technologies that were (once or even today) fervently pursued and sincerely expected, but which elude us to date, because they are based on scientific assumptions that are today overwhelmingly held to be incorrect or implausible (e.g. they violate the known laws of physics, or their main mechanisms have never been observed).",
    "def_line": 712,
-   "count": 19,
+   "count": 20,
    "counted": true,
    "domains": [
     {
@@ -4980,6 +5011,7 @@
      "ids": [
       "STT-0151",
       "STT-0152",
+      "STT-0879",
       "STT-0639"
      ]
     },
@@ -5031,7 +5063,7 @@
    "definition": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "definition_html": "Technologies that were pioneered many decades ago, to anticipated significant impacts; and which have indeed arrived and stuck around, but which remain far more marginal in their usage than expected.",
    "def_line": 1056,
-   "count": 56,
+   "count": 58,
    "counted": true,
    "domains": [
     {
@@ -5040,6 +5072,7 @@
       "STT-0343",
       "STT-0344",
       "STT-0345",
+      "STT-0888",
       "STT-0700",
       "STT-0701",
       "STT-0216"
@@ -5130,7 +5163,8 @@
     {
      "name": "Industrial, manufacturing & materials",
      "ids": [
-      "STT-0371"
+      "STT-0371",
+      "STT-0889"
      ]
     },
     {
@@ -5194,12 +5228,13 @@
    "definition": "The ‘dark matter’ of lost innovation: fields where something depressed the innovation rate for broad classes of inventions, though it is hard to point at specific artifacts or projects that we were consequently denied.",
    "definition_html": "The ‘dark matter’ of lost innovation: fields where something depressed the innovation rate for broad classes of inventions, though it is hard to point at specific artifacts or projects that we were consequently denied.",
    "def_line": 1297,
-   "count": 18,
+   "count": 20,
    "counted": false,
    "domains": [
     {
      "name": "Civil aircraft",
      "ids": [
+      "STT-0891",
       "STT-0736"
      ]
     },
@@ -5237,6 +5272,7 @@
     {
      "name": "Health & medicine",
      "ids": [
+      "STT-0890",
       "STT-0735"
      ]
     },
@@ -5533,35 +5569,35 @@
      "key": "crushed",
      "name": "Unpursued ideas",
      "slug": "unpursued-ideas",
-     "count": 98,
+     "count": 99,
      "counted": true
     },
     {
      "key": "abandoned",
      "name": "Abandoned development",
      "slug": "abandoned-development",
-     "count": 112,
+     "count": 121,
      "counted": true
     },
     {
      "key": "devhell",
      "name": "Repeatedly abandoned developments",
      "slug": "repeatedly-abandoned-developments",
-     "count": 67,
+     "count": 71,
      "counted": true
     },
     {
      "key": "forlorn",
      "name": "Forlorn prototypes",
      "slug": "forlorn-prototypes",
-     "count": 135,
+     "count": 143,
      "counted": true
     },
     {
      "key": "withered",
      "name": "Withdrawn technologies",
      "slug": "withdrawn-technologies",
-     "count": 133,
+     "count": 137,
      "counted": true
     },
     {
@@ -5622,14 +5658,14 @@
      "key": "deadends",
      "name": "Dead ends and science fictions",
      "slug": "dead-ends-and-science-fictions",
-     "count": 19,
+     "count": 20,
      "counted": true
     },
     {
      "key": "underpowered",
      "name": "Underpowered impact",
      "slug": "underpowered-impact",
-     "count": 56,
+     "count": 58,
      "counted": true
     }
    ]
@@ -5642,7 +5678,7 @@
      "key": "darkmatter",
      "name": "Depressed innovation fields",
      "slug": "depressed-innovation-fields",
-     "count": 18,
+     "count": 20,
      "counted": false
     },
     {
@@ -6682,6 +6718,27 @@
    "added_at": "2026-12-19T19:50Z",
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-19T19:50Z"
+  },
+  "STT-0861": {
+   "id": "STT-0861",
+   "kind": "own",
+   "cat": "crushed",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Crew transport to captured/near-Earth asteroids",
+   "label": "Northrop piloted Eros flyby, 1966",
+   "qualifier": "",
+   "desc_html": "Paper concept dependent on a capture mission and mining economics that never materialised.",
+   "subs_html": "<ul><li>Crewed flyby of a near-Earth asteroid (‘Northrop piloted Eros flyby, 1966; SAIC, 1984; Shoemaker and Helin, 1978’): Six-man piloted flyby of asteroid Eros, proposed in March 1966 by Northrop Space Laboratories engineer Eugene Smith to prepare for crewed Mars missions, with an Apollo-like command module and a Ranger-like impact probe. It received little attention.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=2174\" title=\"Crew transport to captured/near-Earth asteroids\">Aerospace Projects Review</a>; <a href=\"https://spaceflighthistory.blogspot.com/2015/09/the-martian-adventure-to-mars-by-way-of.html\" title=\"Crewed flyby of a near-Earth asteroid\">spaceflighthistory (Blogspot)</a>; <a href=\"https://spaceflighthistory.blogspot.com/2020/02/visions-of-spaceflight-circa-2001-1984.html\" title=\"Spaceflight History, 2020\">Spaceflight History, 2020</a> (spaceflighthistory); <a href=\"https://spaceflighthistory.blogspot.com/2015/03/earth-approaching-asteroids-as-targets.html\" title=\"Spaceflight History, 2015\">Spaceflight History, 2015</a> (spaceflighthistory)",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-21",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0553": {
    "id": "STT-0553",
@@ -8048,6 +8105,27 @@
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": ""
   },
+  "STT-0862": {
+   "id": "STT-0862",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Blended wing-body airliners",
+   "label": "Horten Ho 229; Northrop YB-49; Boeing X-48; NASA PRSEUS, 2016; Airbus MAVERIC, 2019; Onera/DLR study; Airbus hydrogen BWB; JetZero",
+   "qualifier": "",
+   "desc_html": "20–30% efficiency gain configuration repeatedly studied since the 1920s but never produced commercially due to pressure-vessel, evacuation, and infrastructure obstacles.",
+   "subs_html": "<ul><li>Blended wing-body passenger airliner (‘BWB airliner; Onera/DLR medium-range study; Airbus hydrogen BWB concept; JetZero/Northrop Grumman KC-Z4’): Blended wing-body airliner merging lifting fuselage and wing, promising up to 30% lower fuel burn on long routes. Flown militarily (B-2, B-21); Onera/DLR found only 10% savings for medium-range airliners. Barriers: manufacturing, passenger layout, evacuation, lack of windows. JetZero/Northrop KC-Z4 tanker demonstrator under development.</li><li>Why blended wing-body airliners have not been built (‘Horten Ho 229; Northrop YB-49; NASA PRSEUS, 2016; Cranfield on NASA N3-X, 2017; Airbus MAVERIC, 2019; JetZero’): an engineer’s account of why flying wings and blended wing-bodies have stayed out of airline service, though flying prototypes existed in the 1940s. Germany’s Horten Ho 229 jet flying wing at the end of the Second World War and Northrop’s YB-49 bomber soon after it showed the control problems of a wing without a tail, which only computer control solved. The fuel saving is real but smaller than claimed: most studies give about 20%, and 30% on long routes, against JetZero’s 50%. The low wing leaves no room for engines under it; a pressurised cabin that is not a cylinder carries stresses up to ten times higher, which costs weight; the large composite parts would need still bigger autoclaves; and passengers would sit far from windows in an unfamiliar layout. A Cranfield study of 2017 put the purchase price of NASA’s N3-X design 11% to 37% above a conventional baseline and found the economic case crumbling once that premium passed 25%; with fuel at about 26% of airline costs in 2025, a fuel saving of 20-30% cuts operating costs by 5-8%. NASA’s PRSEUS project tested a stitched composite fuselage section at 80% scale, cured without an autoclave, in 2016, Airbus flew the subscale MAVERIC in 2019, and JetZero, assembling its aircraft at Scaled Composites in Mojave, aims first at a military tanker.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Blended_wing_body\" title=\"Aircraft design merging fuselage and wing\">Wikipedia</a>; <a href=\"https://jordanwtaylor2.substack.com/p/escaping-the-tyranny-of-the-tube\" title=\"Blended wing-body passenger airliner\">Incautious Optimism</a>; <a href=\"https://jordanwtaylor2.substack.com/p/angels-in-the-desert\" title=\"Why blended wing-body airliners have not been built\">Taylor, 2026</a> (Incautious Optimism)",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-17",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0073": {
    "id": "STT-0073",
    "kind": "own",
@@ -8089,6 +8167,27 @@
    "added_at": "",
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": ""
+  },
+  "STT-0863": {
+   "id": "STT-0863",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Sikorsky S-65 civil transport helicopter",
+   "label": "Sikorsky civilian S-65, 1962-early 1970s",
+   "qualifier": "",
+   "desc_html": "Proposed civil/heavy-lift derivative of the Sea Stallion, never developed beyond study.",
+   "subs_html": "<ul><li>Civilian compound passenger transport helicopter for airlines (‘Sikorsky civilian S-65, 1962–early 1970s’): Civilian airline passenger helicopter studied by Sikorsky from 1962 into the early 1970s. Configurations evolved from a civilianised CH-53 to a circular-fuselage design and, by 1968, a compound helicopter with stub-wing turboprops; a 1969 version was offered to the USAF for search and recovery.</li></ul>",
+   "notes_html": "",
+   "sources_html": "Aerospace Projects Review <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=1558\" title=\"CH-53 derivative concept\">1</a> <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=3794\" title=\"Civilian compound passenger transport helicopter for airlines\">2</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-10",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0593": {
    "id": "STT-0593",
@@ -8286,6 +8385,48 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0864": {
+   "id": "STT-0864",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Tailless tilt-wing tactical airlifter",
+   "label": "Boeing Advanced Theater Transport ‘Super Frog’, late 1990s-2003",
+   "qualifier": "",
+   "desc_html": "Four-engine STOL transport demonstrator-stage concept, never funded as USAF resists large turboprops and the SSTOL shortfall failed Army VTOL needs.",
+   "subs_html": "<ul><li>Tailless tilt-wing super-short-takeoff military airlifter (‘Boeing Advanced Theater Transport ‘Super Frog’ (late 1990s–2003)’): Four-engine, tailless tilt-wing turboprop airlifter with a forward-swept wing tilting to 45 degrees and externally blown flaps, unveiled by Boeing in May 2000 as an Advanced Theater Transport to replace the C-130, carrying 80,000 pounds from 750-foot strips. Remained in early design without prototype funding.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.flightglobal.com/boeings-tailless-super-frog-hops-on-to-the-drawing-board/23327.article\" title=\"Tailless tilt-wing tactical airlifter\">flightglobal.com</a>, <a href=\"https://www.globalsecurity.org/military/systems/aircraft/att.htm\" title=\"Tailless tilt-wing super-short-takeoff military airlifter\">GlobalSecurity.org</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
+  "STT-0865": {
+   "id": "STT-0865",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Tilt-wing VTOL transports (military)",
+   "label": "North American Aviation VTOL; Kaman K-16B",
+   "qualifier": "",
+   "desc_html": "A 1960s NAA VTOL transport never funded as US military VTOL transport requirements went unmet for decades.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.aerospaceprojectsreview.com/blog/?p=972\" title=\"North American Aviation tilt-wing concept\">Aerospace Projects Review</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-21",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0084": {
    "id": "STT-0084",
@@ -8526,6 +8667,27 @@
    "changed_at": "2026-12-16T11:00Z",
    "reviewed_at": "2026-12-16T11:00Z"
   },
+  "STT-0866": {
+   "id": "STT-0866",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Lifting-body research aircraft",
+   "label": "NASA M2-F1, HL-10, X-24",
+   "qualifier": "",
+   "desc_html": "1960s–70s lifting-body research that fed Shuttle design but never produced standalone aircraft.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Lifting_body\" title=\"Fuselage-as-wing reentry aircraft\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0596": {
    "id": "STT-0596",
    "kind": "own",
@@ -8546,6 +8708,27 @@
    "added_at": "2026-12-15T13:40Z",
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": "2026-12-15T13:40Z"
+  },
+  "STT-0867": {
+   "id": "STT-0867",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "SpaceX Mars transport and settlement plan",
+   "label": "SpaceX MCT / ITS / BFR / Starship Mars plan, 2005-2026",
+   "qualifier": "",
+   "desc_html": "12-m, 550 t-to-LEO design superseded by Starship/Super Heavy in 2017 because ITS was too large to finance incrementally.",
+   "subs_html": "<ul><li>Privately built crewed Mars settlement transport system (‘SpaceX Mars Colonial Transporter / Interplanetary Transport System / BFR / Starship Mars plan, 2005–2026’): SpaceX’s plan to land cargo and crews on Mars with a large reusable rocket (MCT, ITS, BFR, Starship) and grow a self-sustaining city. Elon Musk forecast crewed landings from 2020 onward, repeatedly postponed; in February 2026 SpaceX shifted priority to a Moon city.</li><li>Heavy-cargo Mars landing using a reusable refuelled rocket (‘SpaceX Starship Mars plan, c.2016–2026’): SpaceX’s plan to land Starship on Mars with payloads of up to 100 tons, far beyond the two-ton limit of Viking-derived aeroshells. Musk promised flights from 2026. After the xAI merger, SpaceX’s business shifted to orbital data centres and AI launches, leaving no Mars plan.</li><li>Commercial uncrewed heavy-cargo landings on Mars (‘SpaceX Starship Mars landings (planned 2026 and 2028 windows; dropped 2026)’): SpaceX planned to land five Starships on Mars in the 2026 window and twenty more in 2028, carrying large payloads to the surface at no taxpayer cost. In early 2026 SpaceX refocused on the Moon and orbital AI, abandoning the landings.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/ITS_launch_vehicle\" title=\"Original SpaceX Mars colonization rocket\">Wikipedia</a>, mceglowski (Substack) <a href=\"https://mceglowski.substack.com/p/musk-on-mars\" title=\"Privately built crewed Mars settlement transport system\">1</a> <a href=\"https://mceglowski.substack.com/p/how-should-we-think-about-starship\" title=\"Heavy-cargo Mars landing using a reusable refuelled rocket\">2</a> <a href=\"https://mceglowski.substack.com/p/trying-to-understand-freedom\" title=\"Commercial uncrewed heavy-cargo landings on Mars\">3</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0097": {
    "id": "STT-0097",
@@ -9616,6 +9799,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0868": {
+   "id": "STT-0868",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Naval (military)",
+   "group": "naval",
+   "title": "Supercavitating stealth small boat",
+   "label": "Juliet Marine ‘Ghost’",
+   "qualifier": "",
+   "desc_html": "Privately developed twin-tube cavitating vessel never adopted, with patent secrecy orders blocking foreign sales.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Juliet_Marine_Systems_Ghost\" title=\"Supercavitating SWATH stealth small boat\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0121": {
    "id": "STT-0121",
    "kind": "desk",
@@ -9944,6 +10148,27 @@
    "when_year": 2010,
    "when_est": false
   },
+  "STT-0869": {
+   "id": "STT-0869",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Other weapons & military systems",
+   "group": "weapons",
+   "title": "Articulated armoured assault train (Jacquet)",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "WWII French patent for hydraulically coupled tracked sections, never built; coordination and target-length problems.",
+   "subs_html": "<ul><li>Three-section articulated tracked assault vehicle (‘Jacquet ‘Train d’assaut’ (French patent FR992901), filed 1944, granted 1951’): Three-section articulated tracked armoured vehicle. Each section had its own tracks and turret, joined by hydraulically lockable spherical couplings to climb walls and bridge ditches. Patented by Victor-Barthélemy Jacquet in France (filed 1944, granted 1951). Never built; needed an estimated eight to ten crew.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://youtube.com/watch?v=jVZEX0B-1EA\" title=\"Articulated armoured &quot;tank trains&quot;\">YouTube</a>, <a href=\"https://tanks-encyclopedia.com/jacquet-assault-train/\" title=\"Three-section articulated tracked assault vehicle\">tanks-encyclopedia.com</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-18",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0781": {
    "id": "STT-0781",
    "kind": "candidate",
@@ -10052,6 +10277,27 @@
    "added_at": "",
    "changed_at": "",
    "reviewed_at": ""
+  },
+  "STT-0870": {
+   "id": "STT-0870",
+   "kind": "own",
+   "cat": "abandoned",
+   "dom": "Computing, digital & communications",
+   "group": "computing",
+   "title": "Sealed underwater data centre pods",
+   "label": "Microsoft Project Natick, 2013-2024; Highlander (China), 2020s",
+   "qualifier": "",
+   "desc_html": "2018 Orkney trial that achieved ~⅛ the failure rate of land facilities, abandoned in 2024 as Microsoft refocused on AI buildouts requiring power density and repairability.",
+   "subs_html": "<ul><li>Submerged nitrogen-filled underwater data centre pods (‘Microsoft Project Natick, 2013–2024’): Submerged nitrogen-filled underwater data centre pods. Microsoft began Project Natick in 2013 and in 2018 deployed a test system of 855 servers off Scotland, run unattended for 25 months with fewer failures than land servers. Microsoft confirmed in June 2024 it was no longer active.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Project_Natick\" title=\"Sealed underwater data centre pods\">Wikipedia</a>, <a href=\"https://www.datacenterdynamics.com/en/news/microsoft-confirms-project-natick-underwater-data-center-is-no-more/\" title=\"Submerged nitrogen-filled underwater data centre pods\">datacenterdynamics.com</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0614": {
    "id": "STT-0614",
@@ -10632,6 +10878,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0880": {
+   "id": "STT-0880",
+   "kind": "own",
+   "cat": "devhell",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Strut-braced and box-wing airliners",
+   "label": "Prandtl box wing, PARSIFAL, Lockheed; Boeing/NASA X-66A",
+   "qualifier": "arguably",
+   "desc_html": "Recent prototypes with unconventional wing configurations promising 10–30% fuel savings, but running into airport gate docking compatibility problems.",
+   "subs_html": "<ul><li><strong>Add in link</strong></li><li>Box-wing (Prandtl-plane) airliner (‘Prandtl box wing; Onera/DLR study; PARSIFAL project’): Box-wing (‘Prandtl wing’) airliner joining a low swept-back front wing and high forward-swept rear wing to cut induced drag. Onera/DLR studies discarded it after transonic shocks at the wing joints erased predicted 10% savings; the PARSIFAL design proposed 308 seats within 36-metre gate width.</li><li>Box-wing high-aspect-ratio fuel-efficient subsonic jetliner concept (‘Lockheed box-wing ‘environmentally responsible’ jetliner concept (NASA advanced airliner studies, years not given)’): High-efficiency subsonic jetliner concept by Lockheed, produced under NASA-encouraged advanced airliner studies. It used high-aspect-ratio box wings joined at the tips, replacing the conventional wing and tail, with very-high-bypass turbofans hung from the aft wing. It was aimed at fuel economy.</li><li>Strut-braced ultra-high-aspect-ratio airliner wing (‘Boeing/NASA X-66A Sustainable Flight Demonstrator (MD-90 conversion), c.2024–2025’): Transonic airliner wing braced by a forward-swept lifting strut, allowing an ultra-high-aspect-ratio wing. Boeing’s NASA X-66A converts an MD-90 airliner and was expected to fly later in the 2020s (status January 2025). Its 52m span requires folding wings for airport gates.</li><li>Forward-swept laminar-flow strut-braced airliner wing (‘Onera/DLR NLF forward-swept strut-braced wing study’): Forward-swept natural-laminar-flow wing for a medium-range airliner, studied by Onera and DLR, needing a strut brace against aeroelastic instability. Struts, engine placement and poor high-lift compatibility cut fuel savings to 3-4%; a 42-metre span reaching 9% exceeded gate limits.</li></ul>",
+   "notes_html": "",
+   "sources_html": "Incautious Optimism <a href=\"https://jordanwtaylor2.substack.com/p/going-for-the-big-wing\" title=\"Strut-braced and box-wing airliners\">1</a> <a href=\"https://jordanwtaylor2.substack.com/p/escaping-the-tyranny-of-the-tube\" title=\"Box-wing (Prandtl-plane) airliner\">2</a>, <a href=\"https://www.aerospaceprojectsreview.com/blog/?p=24\" title=\"Box-wing high-aspect-ratio fuel-efficient subsonic jetliner concept\">Aerospace Projects Review</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0644": {
    "id": "STT-0644",
    "kind": "candidate",
@@ -11051,6 +11318,27 @@
    "when_year": 1950,
    "when_est": false
   },
+  "STT-0881": {
+   "id": "STT-0881",
+   "kind": "own",
+   "cat": "devhell",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Suborbital point-to-point passenger rockets",
+   "label": "TsAGI Il-76-launched single-stage shuttle",
+   "qualifier": "",
+   "desc_html": "Long-discussed concept being revisited despite enormous regulatory and safety barriers.",
+   "subs_html": "<ul><li>Single-stage suborbital intercontinental passenger rocket vehicles (‘TsAGI Il-76-launched single-stage shuttle; suborbital hypersonic rocket-scramjet vehicle (years not given)’): TsAGI concepts for single-stage intercontinental passenger vehicles: a 50-tonne rocket shuttle air-launched from an Il-76, promising 1–1.5 hour flights, and a 100-tonne suborbital rocket-scramjet glider reaching Mach 20–21. Set aside because required fuel fractions (up to 85%) left payloads near 0.5–1.4%.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://angadh.com/externalwritings/1\" title=\"Suborbital point-to-point passenger rockets\">angadh.com</a>, <a href=\"https://link.springer.com/article/10.1007/s13272-020-00491-6\" title=\"Single-stage suborbital intercontinental passenger rocket vehicles\">Springer</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-21",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0181": {
    "id": "STT-0181",
    "kind": "own",
@@ -11092,6 +11380,27 @@
    "added_at": "2026-12-04T10:26Z",
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0882": {
+   "id": "STT-0882",
+   "kind": "own",
+   "cat": "devhell",
+   "dom": "Military space systems",
+   "group": "milspace",
+   "title": "Crewed military boost-glide spaceplane",
+   "label": "Boeing X-20 Dyna-Soar, 1957-1963; Dyna Soar pre-emptive and second-strike bomber variants, c. 1963",
+   "qualifier": "",
+   "desc_html": "1957–63 programme ($660M) cancelled in December 1963 just as construction began because unmanned satellites could perform reconnaissance more cheaply.",
+   "subs_html": "<ul><li>Crewed military lifting-reentry spaceplane (‘Boeing X-20 Dyna Soar (Model 844-2050E), 1959-1963’): Boeing’s manned delta-winged spaceplane for the US Air Force, developed from November 1959 for Titan IIIC launch, using lifting re-entry for nearly 2,000 miles of cross-range. McNamara cancelled it on 10 December 1963, first spaceframe 40 percent complete, because every proposed mission had cheaper alternatives.</li><li>Reusable winged military boost-glide spaceplane (‘X-20A Dyna-Soar (Boeing / US Air Force, 1957–1963)’): X-20 Dyna-Soar: single-pilot reusable delta-wing spaceplane with a refractory-metal hot structure, to be launched by Titan IIIC. Boeing built it for US Air Force from 1959; Defense Secretary McNamara cancelled it in December 1963, citing no immediate weapons mission, months before B-52 drop tests.</li><li>Crewed spaceplane for photographic reconnaissance (‘Dyna Soar reconnaissance variant, early 1960s’): One-man reconnaissance version of Dyna Soar proposed by Boeing, carrying high-resolution cameras and radar, including a 105-inch focal-length camera with a theoretical one-foot resolution, for 24-hour missions in 70-nautical-mile orbits before returning film and taped data to Earth.</li><li>Winged spaceplane variant as space-station crew ferry (‘X-20X (Dyna-Soar follow-on, proposed 1963)’): X-20X: proposed Dyna-Soar follow-on for space-station ferry missions, seating four passengers behind the pilot, with a transition-section payload bay and grappling arms for station docking. It was pushed as an alternative to Gemini as station ferry, ending with the X-20’s December 1963 cancellation.</li><li>Orbital and silo-launched spaceplane nuclear bombers (‘Dyna Soar pre-emptive and second-strike bomber variants, c. 1963’): Proposed operational Dyna Soar nuclear bombers from Boeing designers: three-crew pre-emptive vehicles carrying two hydrogen bombs from silos near Vandenberg, and an orbiting second-strike unit of ten unmanned 20-megaton bombers re-entering then flying by turbojet and terrain-mapping radar, with one crewed control vehicle.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Boeing_X-20_Dyna-Soar\" title=\"USAF manned boost-glide spaceplane\">Wikipedia</a>; <a href=\"https://www.amazon.com/Nuking-Moon-Intelligence-Schemes-Military/dp/0525505172\" title=\"Houghton, Nuking the Moon\">Houghton, Nuking the Moon</a> (Amazon); <a href=\"https://medium.com/war-is-boring/wondering-what-the-u-s-air-forces-secretive-spaceplane-can-do-history-offers-clues-9b5a30ea7084\" title=\"Crewed military lifting-reentry spaceplane\">Medium</a>; <a href=\"http://www.astronautix.com/d/dynasoar.html\" title=\"Reusable winged military boost-glide spaceplane\">Astronautix</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-21",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0182": {
    "id": "STT-0182",
@@ -11243,6 +11552,27 @@
    "added_at": "2026-12-19T19:50Z",
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-19T19:50Z"
+  },
+  "STT-0883": {
+   "id": "STT-0883",
+   "kind": "own",
+   "cat": "devhell",
+   "dom": "Surveillance, intelligence & espionage",
+   "group": "intel",
+   "title": "Multi-spectrum active concealment and cloaking",
+   "label": "Cephalopod-inspired active camouflage",
+   "qualifier": "",
+   "desc_html": "Broad family of stealth and cloaking concepts — radar stealth is operational since the 1980s but visible-light cloaking remains physically out of reach.",
+   "subs_html": "<ul><li>Active adaptive visual camouflage for military assets (‘Cephalopod-inspired active camouflage; optoelectronic camouflage sheets; Quantum Stealth (2011–2024)’): Adaptive camouflage that changes colour and pattern to match its background, modelled on cephalopod chromatophores. US university researchers built optoelectronic colour-matching sheets, South Korean researchers a colour-changing robot, and OLED projection was tested. In 2011 Naval Technology expected operational use within 5–10 years.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.sciencefocus.com/future-technology/the-genius-stealth-inventions-making-people-planes-and-cities-invisible\" title=\"Multi-spectrum active concealment and cloaking\">sciencefocus.com</a>, <a href=\"https://www.tandfonline.com/doi/full/10.1080/14751798.2024.2352271\" title=\"Active adaptive visual camouflage for military assets\">Taylor &amp; Francis</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0187": {
    "id": "STT-0187",
@@ -12038,6 +12368,27 @@
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": ""
   },
+  "STT-0871": {
+   "id": "STT-0871",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "Archimedes-screw-propelled vehicle",
+   "label": "",
+   "qualifier": "",
+   "desc_html": "Mud/swamp vehicles too slow on hard surfaces and destructive of terrain.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Screw-propelled_vehicle\" title=\"Archimedes-screw-propelled vehicle\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-15",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0219": {
    "id": "STT-0219",
    "kind": "desk",
@@ -12584,6 +12935,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0872": {
+   "id": "STT-0872",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Helicopter motorhomes",
+   "label": "Winnebago Heli-Home (with Orlando Helicopter Airways Helicamper), 1970s",
+   "qualifier": "",
+   "desc_html": "Helicopter-based recreational vehicle (e.g. ‘Winnebago Heli-Home’); surplus S-55/S-58 RV-conversion that sold ~6 units before the oil crisis ended it.",
+   "subs_html": "<ul><li>Helicopter converted into a flying motorhome (‘Winnebago Heli-Home (with Orlando Helicopter Airways Helicamper), 1970s’): Flying motorhome built on a decommissioned Sikorsky S-55 helicopter, developed in the 1970s by Winnebago with Orlando Helicopter Airways, fitted with HVAC, stove, refrigerator and generator. It barely passed prototype stage: the market was small, a pilot’s licence was required, and it cost around $300,000.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.smithsonianmag.com/air-space-magazine/the-flying-winnebago-3672/\" title=\"&#x27;Winnebago Heli-Home&#x27;\">Smithsonian</a>, <a href=\"https://www.rv.com/rv/trending-rvs/winnebago-once-designed-an-rv-that-was-a-helicopter/\" title=\"Helicopter converted into a flying motorhome\">rv.com</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-03",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0083": {
    "id": "STT-0083",
    "kind": "desk",
@@ -13024,6 +13396,90 @@
    "when_year": 1950,
    "when_est": false
   },
+  "STT-0873": {
+   "id": "STT-0873",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Hafner Rotachute",
+   "label": "Rotachute Mk I-V (AFEE, 1940-1943)",
+   "qualifier": "",
+   "desc_html": "WWII parachute-replacement rotorcraft, abandoned postwar in favour of conventional parachutes.",
+   "subs_html": "<ul><li>Steerable one-man rotor-glider replacing the parachute (‘Hafner Rotachute Mk I–V (AFEE, 1940–1943)’): Single-seat autorotating gyroglider developed by Raoul Hafner at the Airborne Forces Experimental Establishment from 1940 as a steerable parachute alternative for agents and coup de main troops. About twenty were built through Mk V; delivery to targets was unsolved, and troop gliders made it redundant.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Hafner_Rotachute\" title=\"One-man combat rotor kite\">Wikipedia</a>, <a href=\"https://www.dingeraviation.net/rota/hafnerrotas.html\" title=\"Steerable one-man rotor-glider replacing the parachute\">dingeraviation.net</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-17",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
+  "STT-0874": {
+   "id": "STT-0874",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Rotor-glider vehicles",
+   "label": "Hafner Rotabuggy; Australian ‘Fleep’; Hafner Rotatank",
+   "qualifier": "",
+   "desc_html": "WWII British Willys Jeep with rotor and tail, flown in 1943 then made redundant by the Hamilcar military glider.",
+   "subs_html": "<ul><li>Jeep converted into a towed rotor-glider (‘Hafner Rotabuggy (AFEE / R. Malcolm &amp; Co, 1942–1944)’): Jeep fitted with a detachable rotor and tail as an unpowered rotor-glider, proposed by Hafner in 1942 and built by R. Malcolm &amp; Co. Its only towed flight, September 1944, showed severe vibration and tail-heaviness; with D-Day past and Horsa gliders stockpiled, it was dropped.</li><li>Australian Jeep rotor-glider for jungle resupply (‘“Fleep”, Operation/Project Skyward (Australia, 1943)’): Australian Jeep-based rotor-glider (‘Operation Skyward’), begun March 1943 by J. Hartnet and John L. Watkins using Cierva C.30 rotor and tail parts, with new laminar-flow blades and engine-powered rotor spin-up. Cancelled before flight trials when New Guinea needs vanished and initial funds ran out.</li><li>Light tank flown as a rotor-glider (‘Hafner Rotatank (Valentine tank proposal, December 1942)’): Paper proposal by Raoul Hafner, December 1942, to fly a Valentine tank as a rotor-glider with a rotor over 46 metres across, towed by a Halifax itself towed by a Dakota. Hafner made it conditional on Rotabuggy success and never followed it up.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://plane-encyclopedia.com/ww2/uk/hafner-rotabuggy/\" title=\"Autorotating Jeep glider\">plane-encyclopedia.com</a>, <a href=\"https://www.dingeraviation.net/rota/hafnerrotas.html\" title=\"Jeep converted into a towed rotor-glider\">dingeraviation.net</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-16",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
+  "STT-0875": {
+   "id": "STT-0875",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Hovercraft-like air-cushion landing gear for aircraft",
+   "label": "Bell ACLS: Lake LA-4, XC-8A Puffalo; An-14",
+   "qualifier": "",
+   "desc_html": "Hovercraft-like landing gear too complex and heavy for routine ops.",
+   "subs_html": "<ul><li>Air-cushion landing gear on a military transport aircraft (‘Bell Aerospace / USAF XC-8A ‘Puffalo’ ACLS Buffalo, 1970–1977’): Air-cushion landing gear fitted by Bell Aerospace and the USAF Flight Dynamics Laboratory to a de Havilland Canada Buffalo (XC-8A), with costs shared with Canada from 1971. It was tested 1973–76 over sand, ice and cratered ground. The programme ended in March 1977 because the skirt’s service life needed extensive further research.</li><li>Air-cushion landing gear for fixed-wing aircraft (‘Bell Aerosystems ACLG on LA-4 ‘Lake’ amphibian, 1966–1967’): Air-cushion landing gear: a fan-inflated nylon-and-rubber bag under the fuselage forming a hovercraft-style cushion, allowing landings on rough ground, ice, water, sand or swamp. Developed by Bell Aerosystems; flight-tested on an LA-4 amphibian in August 1967, with Air Force contracts to study C-119 use.</li><li>Air-cushion triphibious light utility aircraft (‘Bell Aerospace LACTA (Light Air Cushion Triphibious Aircraft), early 1980s’): Eight-seat single-engine triphibious utility aircraft using air-cushion landing gear. Bell Aerospace proposed it in the early 1980s and transferred it to Bell Aerospace Canada, with partial Canadian federal subsidy. A Lake LA-4 was modified, perhaps never flown. The project was abandoned as too complex and costly.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.jstor.org/stable/44722845\" title=\"Air-cushion landing skirts on aircraft\">JSTOR</a>, <a href=\"https://ingeniumcanada.org/channel/articles/a-puffalo-a-puffalo-my-kingdom-for-a-puffalo-part-2\" title=\"Air-cushion landing gear on a military transport aircraft\">ingeniumcanada.org</a>, <a href=\"https://time.com/archive/6635171/aeronautics-landing-without-wheels/\" title=\"Air-cushion landing gear for fixed-wing aircraft\">TIME</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-14",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
+  "STT-0876": {
+   "id": "STT-0876",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Hypersonic shockwave-riding aircraft",
+   "label": "Nonweiler Waverider (1951)",
+   "qualifier": "",
+   "desc_html": "Hypersonic class limited by thermal management, propulsion and materials.",
+   "subs_html": "<ul><li>Crewed waverider spaceplanes using shock-wave compression lift (‘Nonweiler Waverider (1951); Armstrong Whitworth Waverider (1960); Hawker Siddeley Waverider (1960, 1971)’): Manned spaceplane designs using compression lift, riding their own shock wave to improve lift-to-drag ratio and reduce re-entry heating. Originated by Terence Nonweiler (Queen’s University, Belfast) in 1951; studied by Armstrong Whitworth and Hawker Siddeley (1960, 1971), including Blue Streak-launched two-crew versions.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Waverider\" title=\"Hypersonic shockwave-riding aircraft\">Wikipedia</a>, <a href=\"http://www.astronautix.com/w/waveriders.html#:~:text=The%20Nonweiler%20Waverider%20of%20the%201950%60s%20was,Terence%20R%20F%20Nonweiler%2C%20of%20Queen\" title=\"Crewed waverider spaceplanes using shock-wave compression lift\">Astronautix</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-13",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0236": {
    "id": "STT-0236",
    "kind": "desk",
@@ -13107,6 +13563,27 @@
    "added_at": "2026-12-15T13:40Z",
    "changed_at": "2026-12-16T11:00Z",
    "reviewed_at": "2026-12-15T13:40Z"
+  },
+  "STT-0877": {
+   "id": "STT-0877",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Military aircraft",
+   "group": "milair",
+   "title": "Rocket-boosted runway-free fighter launch",
+   "label": "NATO/Soviet ZeLL F-100/F-84/MiG-19; German and US rocket-assisted take-off, 1940s-1950s",
+   "qualifier": "",
+   "desc_html": "1950s nuclear-strike dispersion programmes killed before any operational squadron formed by complexity, pilot risk, and survivable basing alternatives.",
+   "subs_html": "<ul><li>Rocket-assisted take-off as a runway-free option (‘German and US rocket-assisted take-off, 1940s-1950s’): Hall notes that RATO was developed by the German military in the Second World War and by the US afterwards to the point of complete workability, letting a regular aeroplane take off from the back of a truck with no runway, and asks why it was essentially abandoned while the military spent many billions on VTOL aircraft.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Zero-length_launch\" title=\"Rocket-boosted runway-free fighter launch\">Wikipedia</a>, <a href=\"https://stripe.press/book/where-is-my-flying-car\" title=\"Rocket-assisted take-off as a runway-free option\">stripe.press</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-13",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0627": {
    "id": "STT-0627",
@@ -13394,6 +13871,27 @@
    "added_at": "2026-12-04T10:26Z",
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-04T10:26Z"
+  },
+  "STT-0878": {
+   "id": "STT-0878",
+   "kind": "own",
+   "cat": "forlorn",
+   "dom": "Civil space systems & space exploration",
+   "group": "civspace",
+   "title": "Robotic balloons in the Venus atmosphere",
+   "label": "Martin Marietta Buoyant Venus Station, 1967; Vega 1 and 2, 1985; HAVOC (High Altitude Venus Operational Concept); Geoffrey Landis, STAIF 2003",
+   "qualifier": "",
+   "desc_html": "NASA-commissioned Martin Marietta study for a balloon platform floating in Venus’s middle atmosphere, never funded because of corrosive sulfuric acid clouds and balloon-material limits.",
+   "subs_html": "<ul><li>Balloon aerostats in Venus’s atmosphere (‘Soviet Vega 1 and 2 balloons with French-made helium envelopes, 1985’): Two Soviet Vega probes released French-made helium balloons into Venus’s atmosphere in 1985. The balloons cruised at 54 km for about two days and covered about 10,000 km before their batteries ran down. They were the first aircraft flown beyond Earth.</li><li>Crewed airship mission to Venus’s upper atmosphere (‘HAVOC (High Altitude Venus Operational Concept)’): Crewed Venus mission architecture (HAVOC): a two-person crew enters the atmosphere behind a heat shield, inflates an airship half the Hindenburg’s length at about 80 km, cruises near 60 km on solar power and batteries, and returns to orbit by Pegasus-style rocket.</li><li>Floating human settlements in the Venus atmosphere (‘Geoffrey Landis, STAIF 2003’): Floating human settlements just above Venus’s sulfuric-acid clouds, argued by Geoffrey Landis in a brief paper for the February 2003 Space Technology and Applications International Forum to be the best place for an off-Earth settlement; breathable air would be a lifting gas there.</li><li>Balloons and blimps for exploring Titan (‘Science Applications Inc. study for NASA, 1983’): Advanced Titan missions with floating balloon and blimp stations, one launching a rocket into the haze, from a six-month Science Applications Inc. study for NASA (1983). The Solar System Exploration Committee’s 1986 report ranked them below Mars and comet sample return.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://ntrs.nasa.gov/citations/19670023059\" title=\"Buoyant atmospheric Venus exploration platform\">NASA NTRS</a>, <a href=\"https://mceglowski.substack.com/p/why-not-venus\" title=\"Balloon aerostats in Venus&#x27;s atmosphere\">mceglowski (Substack)</a>, spaceflighthistory (Blogspot) <a href=\"https://spaceflighthistory.blogspot.com/2020/08/venus-is-best-place-in-solar-system-to.html\" title=\"Floating human settlements in the Venus atmosphere\">1</a> <a href=\"https://spaceflighthistory.blogspot.com/2015/10/touring-titan-by-blimp-buoy-1983.html\" title=\"Balloons and blimps for exploring Titan\">2</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-21",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0251": {
    "id": "STT-0251",
@@ -15868,6 +16366,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0884": {
+   "id": "STT-0884",
+   "kind": "own",
+   "cat": "withered",
+   "dom": "Naval (military)",
+   "group": "naval",
+   "title": "Military surface-effect ships",
+   "label": "1960s onwards; 1970s air-cushion aircraft carrier studies",
+   "qualifier": "",
+   "desc_html": "1960s-onwards trapped-air-cushion ships limited by structural stress and rough-sea performance.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Surface_effect_ship\" title=\"Air-cushion-walled ship\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-04",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0658": {
    "id": "STT-0658",
    "kind": "own",
@@ -16279,6 +16798,27 @@
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-19T19:50Z"
   },
+  "STT-0885": {
+   "id": "STT-0885",
+   "kind": "own",
+   "cat": "withered",
+   "dom": "Other weapons & military systems",
+   "group": "weapons",
+   "title": "Stealthy air-launched cruise missiles",
+   "label": "AGM-129 ACM; Lockheed Senior Prom",
+   "qualifier": "",
+   "desc_html": "General Dynamics’ competition-winning ACM, plagued by quality and cost issues, deliveries cut short and all retired by 2012.",
+   "subs_html": "",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/AGM-129_ACM\" title=\"Stealth nuclear air-launched cruise missile\">Wikipedia</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0432": {
    "id": "STT-0432",
    "kind": "own",
@@ -16684,6 +17224,48 @@
    "when_show": "2010–2017",
    "when_year": 2010,
    "when_est": false
+  },
+  "STT-0886": {
+   "id": "STT-0886",
+   "kind": "own",
+   "cat": "withered",
+   "dom": "Computing, digital & communications",
+   "group": "computing",
+   "title": "Transputer parallel-processing microprocessor",
+   "label": "Inmos Transputer (T212, T414, T800, T9000) and Occam, 1978-1994",
+   "qualifier": "",
+   "desc_html": "Purpose-built parallel CPU overtaken by faster superscalar single-CPU designs and the failed T9000 successor.",
+   "subs_html": "<ul><li>Parallel transputer microprocessor backed by UK state (‘Inmos transputer (Bristol/Newport), late 1970s–1980s’): Parallel-processing microprocessor developed by Inmos, a Bristol firm with a Newport plant, funded with millions of pounds of public money under a late-1970s Labour semiconductor strategy. A 1980s Conservative government withdrew support, and Inmos was sold to a Franco-Italian company, later part of STMicroelectronics.</li><li>Parallel-computing microprocessor with built-in inter-chip links (‘Inmos Transputer (T212, T414, T800) and Occam, 1978-1987’): Microprocessor conceived by Iann Barron at Inmos, designed under David May, as a building block for parallel systems: on-chip memory, four high-speed serial links, mostly hardware process scheduling, and its own language, Occam. First silicon shipped 1984; T212, T414 and T800 reached production.</li><li>Transputer parallel-processing microprocessor architecture (‘Inmos Transputer, T800 and T9000 (c.1978–1994); ST20 derivative’): Radically new microprocessor architecture developed by Inmos, a British company founded by Iann Barron and Richard Petritz with state funding. Work stalled after the 1984 sale to cash-poor Thorn-EMI; under SGS-Thomson the ambitious T9000 successor ran late, was outperformed by RISC designs, and was cancelled.</li><li>Parallel-processing microprocessor with compact stack architecture (‘Inmos Transputer (T212, T414 1985, T800 1987)’): Inmos’s Transputer, a microprocessor designed for parallel processing, produced in T2, T4 (1985) and T8 (1987) series. It used a three-register evaluation stack for fast process switching, single-byte instructions with prefixes for code density, formally verified microcode, and an early IEEE 754 floating-point unit.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://en.wikipedia.org/wiki/Transputer\" title=\"Parallel computer with on-chip communication\">Wikipedia</a>, <a href=\"https://edconway.substack.com/cp/122880378\" title=\"Parallel transputer microprocessor backed by UK state\">edconway (Substack)</a>, thechipletter (Substack) <a href=\"https://thechipletter.substack.com/p/inmos-and-the-transputer-part-1-parallel\" title=\"Parallel-computing microprocessor with built-in inter-chip links\">1</a> <a href=\"https://thechipletter.substack.com/p/inmos-and-the-transputer-part-2-politics\" title=\"Transputer parallel-processing microprocessor architecture\">2</a> <a href=\"https://thechipletter.substack.com/p/inmos-and-the-transputer-instruction\" title=\"Parallel-processing microprocessor with compact stack architecture\">3</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
+  "STT-0887": {
+   "id": "STT-0887",
+   "kind": "own",
+   "cat": "withered",
+   "dom": "Computing, digital & communications",
+   "group": "computing",
+   "title": "Mid-range minicomputers and their proprietary architectures",
+   "label": "DEC PDP-11 / VAX, Data General, Prime, Wang, IBM System/36; mid-1960s to mid-1980s",
+   "qualifier": "",
+   "desc_html": "Displaced by microprocessor PCs and workstations, with even DEC’s Alpha unable to save the segment.",
+   "subs_html": "<ul><li>Mid-sized minicomputers and their proprietary architectures (‘DEC PDP-11 / VAX, Data General, Prime, Wang, IBM System/36; mid-1960s to mid-1980s; DEC absorbed by Compaq 1997’): General-purpose, refrigerator-sized computers popular from the mid-1960s to mid-1980s, built by DEC, Data General, Prime, Wang and almost 100 firms. Displaced by desktop PCs and datacentres; low unit volumes starved CISC architectures like VAX of investment; makers failed to pivot.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://thechipletter.substack.com/p/why-are-there-no-minicomputers-any\" title=\"Mid-tier minicomputer category\">thechipletter (Substack)</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0844": {
    "id": "STT-0844",
@@ -20906,6 +21488,27 @@
    "changed_at": "",
    "reviewed_at": ""
   },
+  "STT-0879": {
+   "id": "STT-0879",
+   "kind": "own",
+   "cat": "deadends",
+   "dom": "Other weapons & military systems",
+   "group": "weapons",
+   "title": "Romanian tank-melting laser legend",
+   "label": "Coandă’s laser, Romania, 1968",
+   "qualifier": "",
+   "desc_html": "Debunked story that took root after the 1968 Warsaw Pact invasion of Czechoslovakia, that Romania had a secret tank-melting laser (built around a real 1968 photo of a physicist at Bucharest’s Institute of Atomic Physics).",
+   "subs_html": "<ul><li>Legendary vehicle-mounted tank-melting laser weapon (‘Romania’s ‘Coandă’s laser’, 1968’): Legendary Romanian laser weapon, attributed to Henri Coandă, said to have halted Soviet tanks by melting their armour after the 1968 Warsaw Pact invasion of Czechoslovakia. No verified witnesses, photographs, schematics or military records exist; the invasion of Romania never came.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.laserwars.net/p/romania-laser-weapon-cold-war-legend\" title=\"&#x27;tank-melting lasers&#x27;\">Laser Wars</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-22",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0639": {
    "id": "STT-0639",
    "kind": "candidate",
@@ -21207,6 +21810,27 @@
    "added_at": "",
    "changed_at": "2026-12-15T13:40Z",
    "reviewed_at": ""
+  },
+  "STT-0888": {
+   "id": "STT-0888",
+   "kind": "own",
+   "cat": "underpowered",
+   "dom": "Transport & land vehicles",
+   "group": "land",
+   "title": "Magnetic-levitation high-speed rail",
+   "label": "Transrapid; SCMaglev; US maglev programmes, 1970s-2012",
+   "qualifier": "",
+   "desc_html": "Proven 500+ km/h technology blocked by infrastructure incompatibility, $50–100M/mile costs, and the 2006 Emsland crash.",
+   "subs_html": "<ul><li>US federal maglev train development programmes (‘FRA maglev research (1970s); National Maglev Initiative (1990); Maglev Deployment Program (TEA-21, 1998); Northeast Maglev’): US federal programmes to develop magnetic-levitation trains: FRA research in the early 1970s, abandoned 1975; the 1990 National Maglev Initiative, with $725 million allocated in 1991; and the 1998 Maglev Deployment Program, whose $950 million was never allocated. Baltimore–Washington project still in development (2023).</li><li>Pittsburgh experimental maglev line for export industry (‘Maglev Inc Pittsburgh Airport–Greensburg maglev, 1990–2012’): Experimental maglev line linking Pittsburgh Airport, downtown Pittsburgh and Greensburg, proposed by Maglev Inc from 1990 and selected under the federal Maglev Deployment Program, aiming to manufacture and export maglev trains. Environmental review finished 2010; folded 2012 after failing to secure funding.</li><li>Las Vegas–Southern California Transrapid maglev line (‘California-Nevada Super Speed Train Commission maglev, 1988–2012’): Transrapid maglev line between Las Vegas and Orange County, pursued from 1988 by the California Nevada Super Speed Train Commission with regional political support. Environmental review began in 2004 but was apparently never completed, possibly for lack of funding; dead by 2012.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.theguardian.com/technology/2018/may/29/maglev-magnetic-levitation-domestic-travel\" title=\"Magnetic-levitation high-speed rail\">The Guardian</a>, <a href=\"https://www.construction-physics.com/p/the-long-sad-history-of-american-971\" title=\"US federal maglev train development programmes\">Construction Physics</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-15",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0700": {
    "id": "STT-0700",
@@ -22004,6 +22628,27 @@
    "changed_at": "2026-12-23T11:01Z",
    "reviewed_at": ""
   },
+  "STT-0889": {
+   "id": "STT-0889",
+   "kind": "own",
+   "cat": "underpowered",
+   "dom": "Industrial, manufacturing & materials",
+   "group": "industry",
+   "title": "Highly automated (‘lights-out’) factories",
+   "label": "IBM keyboard plant; GM under Roger Smith; Volkswagen Halle 54; Adidas Speedfactory",
+   "qualifier": "arguably",
+   "desc_html": "The dream of human-free factories, defeated by edge cases and quality judgments.",
+   "subs_html": "<ul><li>Fully automated lights-out factories (‘IBM Texas keyboard plant (1980); GE Virginia bulb factory (early 1990s–2010); Fanuc, Philips plants’): Fully automated factories needing no human presence, so lights can be switched off. IBM’s 1980 Texas keyboard plant closed because its fixed tooling could not adapt to product variations. Fanuc and Philips run such plants; wider adoption faces technology bottlenecks, cost and regulatory pushback.</li><li>Robot-based highly automated final assembly of cars (Volkswagen Halle 54) (‘Volkswagen Halle 54 (Hall 54), Wolfsburg, opened 1983; final-assembly automation level 25 percent’): Volkswagen opened Halle 54 in 1983 with robotic final assembly at 25 percent automation, against a world average under 5 percent. The system proved inflexible and its calculated economic advantages were consumed by unplanned costs.</li><li>Highly automated assembly stations and material-flow systems in German manufacturing (‘Highly automated assembly and material-flow systems, German capital-goods firms, surveyed 1999’): In a 1999 survey of German capital-goods firms, 35 percent of high-automation users had partially or completely removed it or planned to, apparently mainly over inflexibility; those that cut back did not simply return to pre-automation methods.</li><li>Robotic micro-factories for sports shoes near Western markets (‘Adidas Speedfactory, Ansbach (Germany) and Atlanta (USA), opened 2016-2018 (sources differ), closure announced November 2019’): Adidas Speedfactories combined a small human workforce with 3-D printing, robotic arms and computerised knitting to make running shoes. Adidas announced that production at both plants would end by April 2020 at the latest.</li><li>General Motors’ ‘factory of the future’ (‘robot assembly under Roger Smith; scaled back from 1986’): General Motors’ drive in the 1980s, under Roger Smith, to assemble cars with robots and driverless carts. In November 1986 the Christian Science Monitor reported the company scaling back: the Saturn plant in Tennessee, budgeted at up to 3.5 billion dollars, would start with about half the planned jobs, and the ‘GM10’ cars had given up robot carriers for a conventional line because of faults in the software and the vehicles. Looking back in 1999, WardsAuto named the Poletown plant in Detroit as where the push began, and wrote of robots that painted each other, of cancelled orders for robots and guided vehicles worth hundreds of millions of dollars, and of Toyota’s lean production, with little automation, as the model that mattered.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.assemblymag.com/articles/94982-lights-out-automation-fact-or-fiction\" title=\"fully automated (&#x27;lights-out&#x27;) factories\">assemblymag.com</a>; <a href=\"https://luxresearchinc.com/blog/lights-out-manufacturing-still-a-moonshot-or-a-closer-reality/\" title=\"Fully automated lights-out factories\">luxresearchinc.com</a>; <a href=\"https://www.isi.fraunhofer.de/content/dam/isi/dokumente/modernisierung-produktion/erhebung1999/pi22e.pdf\" title=\"Robot-based highly automated final assembly of cars (Volkswagen Halle 54)\">isi.fraunhofer.de</a>; <a href=\"https://zeitgeschichte-digital.de/doks/frontdoor/deliver/index/docId/1495/file/ZF_1_2014_56_76_Hessler.pdf\" title=\"zeitgeschichte-digital.de, 2014\">zeitgeschichte-digital.de, 2014</a>; <a href=\"https://techcrunch.com/2019/11/11/adidas-backpedals-on-robotic-factories/\" title=\"Robotic micro-factories for sports shoes near Western markets\">techcrunch.com</a>; <a href=\"https://www.cfo.com/news/adidas-to-close-robot-staffed-speedfactories/657199/\" title=\"cfo.com, 2019\">cfo.com, 2019</a>; <a href=\"https://www.csmonitor.com/1986/1117/ftech.html\" title=\"General Motors&#x27; &#x27;factory of the future&#x27;\">csmonitor.com</a>; <a href=\"https://www.wardsauto.com/news/archive-wards--factory-of-the-future-is-history/763180/\" title=\"WardsAuto, 1999\">WardsAuto, 1999</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-13",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0372": {
    "id": "STT-0372",
    "kind": "own",
@@ -22379,6 +23024,27 @@
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-19T19:50Z"
   },
+  "STT-0891": {
+   "id": "STT-0891",
+   "kind": "own",
+   "cat": "darkmatter",
+   "dom": "Civil aircraft",
+   "group": "civair",
+   "title": "Liability collapse of US general aviation",
+   "label": "Cessna and Piper",
+   "qualifier": "",
+   "desc_html": "Article on how insurance costs jumped from $51 to $70,000 per plane and broke Cessna and Piper, with caveats about aviation risk.",
+   "subs_html": "<ul><li>US private-plane sales before and after 1980 (‘Cessna and Piper; 35,000 planes sold in 1946, about 700 piston planes a year now’): Hall dates the collapse of the private-plane industry to around 1980, after a 1960s boom and a recovery from the energy-crisis dip around 1970, and attributes it almost wholly to the surge in product-liability lawsuits: Cessna stopped making piston planes in 1986, citing product liability, and Piper went bankrupt in 1991. A record 35,000 general aviation planes were sold in 1946; today about 700 new piston aeroplanes, 400 turboprops and 400 private jets are sold a year, at more than ten times the prices of the 1970s. The General Aviation Revitalization Act of 1994, limiting liability to planes 18 years old or less, helped only slightly.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://worksinprogress.co/issue/planes-claims-and-automobiles/\" title=\"Liability collapse of US general aviation\">Works in Progress</a>, <a href=\"https://stripe.press/book/where-is-my-flying-car\" title=\"US private-plane sales before and after 1980\">stripe.press</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-12",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
+  },
   "STT-0736": {
    "id": "STT-0736",
    "kind": "split",
@@ -22525,6 +23191,27 @@
    "added_at": "2026-12-15T13:40Z",
    "changed_at": "2026-12-19T19:50Z",
    "reviewed_at": "2026-12-15T13:40Z"
+  },
+  "STT-0890": {
+   "id": "STT-0890",
+   "kind": "own",
+   "cat": "darkmatter",
+   "dom": "Health & medicine",
+   "group": "health",
+   "title": "Liability “chilling effect” on medical-implant innovation",
+   "label": "Vitek and Dow Corning bankruptcies",
+   "qualifier": "",
+   "desc_html": "Pol Econ paper on how product liability risk from medical-implant polymer suppliers suppressed downstream innovation.",
+   "subs_html": "<ul><li>Medical implants after the materials suppliers withdrew (‘Vitek and Dow Corning bankruptcies; Biomaterials Access Assurance Act, 1998; Galasso and Luo, 2022’): when problems with Vitek’s and Dow Corning’s implants emerged in the late 1980s and early 1990s and litigation drove both into bankruptcy, claimants turned to the makers of the raw materials (DuPont, Dow Chemical, Corning and others), and many of them stopped selling to any maker of medical implants. Against other medical devices, Galasso and Luo (2022) find 0.1 to 0.4 fewer FDA applications in implant product codes and about 0.3 to 0.5 fewer patents a year in implant classes; patenting returned to its pre-1990 level after Congress passed the Biomaterials Access Assurance Act in 1998.</li></ul>",
+   "notes_html": "",
+   "sources_html": "<a href=\"https://www.aeaweb.org/articles?id=10.1257%2Fpol.20190757\" title=\"Liability &quot;chilling effect&quot; on innovation\">aeaweb.org</a>, <a href=\"https://mattsclancy.substack.com/p/how-to-impede-technological-progress\" title=\"Medical implants after the materials suppliers withdrew\">mattsclancy (Substack)</a>",
+   "sel": "Matthijs",
+   "text_by": "AI draft, approved by Matthijs",
+   "by_line": "Selected by me; description drafted with AI, approved by me",
+   "reviewed": "2026-12-14",
+   "added_at": "2026-12-23T12:21Z",
+   "changed_at": "2026-12-23T12:21Z",
+   "reviewed_at": "2026-12-23T12:21Z"
   },
   "STT-0735": {
    "id": "STT-0735",
